@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local logs, temporary and pending files
+logs/
+data/pending/
+data/.*.tmp
+*.tmp
+
+# Large debugging copies of SerpApi responses (no secrets, but bulky)
+data/raw_responses/
+
+# Local backups made before upgrades
+backups/
+
+# Editor / tool settings
+.claude/

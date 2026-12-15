@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-08 12:04:07",
+  "raw_rows": 21305,
+  "cleaned_rows": 17121,
+  "duplicates_removed": 4119,
+  "invalid_removed": 65,
+  "missing_values_raw": {
+    "collection_date": 0,
+    "collection_time": 0,
+    "airline": 0,
+    "origin": 0,
+    "destination": 0,
+    "travel_date": 0,
+    "advance_days": 0,
+    "flight_number": 0,
+    "aircraft": 55,
+    "departure_time": 0,
+    "arrival_time": 0,
+    "duration_minutes": 0,
+    "stops": 0,
+    "total_fare": 65,
+    "currency": 0,
+    "source": 0
+  },
+  "cleaning_steps": [
+    {
+      "step": "invalid_provenance",
+      "rule": "data_type/source do not match (real vs synthetic)",
+      "rows_before": 21305,
+      "removed": 0,
+      "rows_after": 21305
+    },
+    {
+      "step": "missing_critical_fields",
+      "rule": "a critical field is empty: collection_date, collection_time, airline, origin, destination, travel_date, advance_days, total_fare, currency, source (airline/collection_time: real rows only)",
+      "rows_before": 21305,
+      "removed": 65,
+      "rows_after": 21240
+    },
+    {
+      "step": "invalid_dates",
+      "rule": "collection_date/travel_date not YYYY-MM-DD or time not HH:MM:SS",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "inconsistent_advance_days",
+      "rule": "advance_days is not travel_date - collection_date",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "non_numeric_fare",
+      "rule": "total_fare is not a number",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "nonpositive_fare",
+      "rule": "total_fare is zero or negative",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "unsupported_currency",
+      "rule": "currency not in INR (never converted)",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "invalid_airport_code",
+      "rule": "origin/destination not a 3-letter IATA code",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "route_not_configured",
+      "rule": "route not in config.ROUTES",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "window_not_configured",
+      "rule": "advance_days not in config.BOOKING_WINDOWS",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "departure_date_mismatch",
+      "rule": "departure date differs from travel_date",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "duplicate_observation_id",
+      "rule": "same stored observation appears twice",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "same_day_snapshot_duplicate",
+      "rule": "same flight, travel date and fare already observed that day",
+      "rows_before": 21240,
+      "removed": 4119,
+      "rows_after": 17121
+    }
+  ],
+  "provenance": {
+    "real_observations": 15621,
+    "synthetic_estimates": 1500,
+    "real_collection_dates": 20,
+    "synthetic_dates": 60
+  }
+}

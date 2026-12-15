@@ -1,0 +1,110 @@
+{
+  "methodology_version": "2.0",
+  "calculated_at": "2026-12-08 12:04:07",
+  "source": "Google Flights data accessed through SerpApi",
+  "formula": "Index = Current Representative Fare / Base Representative Fare x 100",
+  "base_date": "2026-10-18",
+  "base_periods": {
+    "daily": "2026-10-18",
+    "weekly": "2026-W42",
+    "monthly": "2026-10"
+  },
+  "base_index": 100,
+  "cell_definition": "route x booking window (one-way economy, INR total fare)",
+  "cell_representative_fare": {
+    "daily": "median of the day's deduplicated observations",
+    "weekly": "median of daily cell medians in the ISO week (Mon-Sun)",
+    "monthly": "median of daily cell medians in the calendar month"
+  },
+  "aggregation": "unweighted geometric mean (Jevons) of cell relatives over the fixed base basket",
+  "weighting": "unweighted - no credible route weights configured",
+  "min_observations_per_cell": 3,
+  "min_basket_coverage": 0.75,
+  "basket_cells": [
+    "BLR-HYD T+1",
+    "BLR-HYD T+15",
+    "BLR-HYD T+30",
+    "BLR-HYD T+45",
+    "BLR-HYD T+7",
+    "BOM-BLR T+1",
+    "BOM-BLR T+15",
+    "BOM-BLR T+30",
+    "BOM-BLR T+45",
+    "BOM-BLR T+7",
+    "DEL-BLR T+1",
+    "DEL-BLR T+15",
+    "DEL-BLR T+30",
+    "DEL-BLR T+45",
+    "DEL-BLR T+7",
+    "DEL-BOM T+1",
+    "DEL-BOM T+15",
+    "DEL-BOM T+30",
+    "DEL-BOM T+45",
+    "DEL-BOM T+7",
+    "DEL-CCU T+1",
+    "DEL-CCU T+15",
+    "DEL-CCU T+30",
+    "DEL-CCU T+45",
+    "DEL-CCU T+7"
+  ],
+  "cells_without_base_data": [],
+  "routes": [
+    "DEL-BOM",
+    "DEL-BLR",
+    "BOM-BLR",
+    "DEL-CCU",
+    "BLR-HYD"
+  ],
+  "booking_windows": [
+    "T+1",
+    "T+7",
+    "T+15",
+    "T+30",
+    "T+45"
+  ],
+  "collection_dates": [
+    "2026-09-27",
+    "2026-10-04",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-10",
+    "2026-10-16",
+    "2026-10-17",
+    "2026-10-18",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-23",
+    "2026-10-24",
+    "2026-10-25",
+    "2026-10-26",
+    "2026-11-01",
+    "2026-11-17",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-12-08"
+  ],
+  "observations_used": 15621,
+  "synthetic_estimates_available": 1500,
+  "first_real_collection": "2026-09-27",
+  "series": {
+    "real": "Real SerpApi observations only",
+    "reference": "Continuous reference index including synthetic interpolated estimates (not live data)"
+  },
+  "synthetic_method": "Missing (date, route, window) cells between real collection dates are filled by linear interpolation of the neighbouring real daily medians; before the first / after the last real date of a cell the nearest real median is carried flat (no day limit); days before the first real collection are pre-collection estimates. Used only in the 'reference' series; the 'real' series ignores them.",
+  "periods": {
+    "daily": {
+      "real": 20,
+      "reference": 80
+    },
+    "weekly": {
+      "real": 9,
+      "reference": 13
+    },
+    "monthly": {
+      "real": 4,
+      "reference": 4
+    }
+  },
+  "disclaimer": "Academic prototype based on Google Flights data accessed through SerpApi for five domestic routes. Not an official Consumer Price Index and not adopted by any government agency."
+}

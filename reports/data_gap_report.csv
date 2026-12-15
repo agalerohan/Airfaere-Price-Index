@@ -1,0 +1,2001 @@
+date,origin,destination,advance_days,real_observation_count,synthetic_observation_count,estimation_method,estimated_total_fare,warning_or_status
+2026-09-20,DEL,BOM,1,0,1,pre_collection_carry_backward,9047.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BOM,1,0,1,pre_collection_carry_backward,9047.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BOM,1,0,1,pre_collection_carry_backward,9047.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BOM,1,0,1,pre_collection_carry_backward,9047.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BOM,1,0,1,pre_collection_carry_backward,9047.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BOM,1,0,1,pre_collection_carry_backward,9047.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BOM,1,0,1,pre_collection_carry_backward,9047.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BOM,1,52,0,none (real data),,real
+2026-09-28,DEL,BOM,1,0,1,linear_interpolation,9045.00,synthetic estimate (not live data)
+2026-09-29,DEL,BOM,1,0,1,linear_interpolation,9043.00,synthetic estimate (not live data)
+2026-09-30,DEL,BOM,1,0,1,linear_interpolation,9041.00,synthetic estimate (not live data)
+2026-10-01,DEL,BOM,1,0,1,linear_interpolation,9039.00,synthetic estimate (not live data)
+2026-10-02,DEL,BOM,1,0,1,linear_interpolation,9037.00,synthetic estimate (not live data)
+2026-10-03,DEL,BOM,1,0,1,linear_interpolation,9035.00,synthetic estimate (not live data)
+2026-10-04,DEL,BOM,1,55,0,none (real data),,real
+2026-10-05,DEL,BOM,1,55,0,none (real data),,real
+2026-10-06,DEL,BOM,1,58,0,none (real data),,real
+2026-10-07,DEL,BOM,1,0,1,linear_interpolation,7438.75,synthetic estimate (not live data)
+2026-10-08,DEL,BOM,1,0,1,linear_interpolation,7446.50,synthetic estimate (not live data)
+2026-10-09,DEL,BOM,1,0,1,linear_interpolation,7454.25,synthetic estimate (not live data)
+2026-10-10,DEL,BOM,1,30,0,none (real data),,real
+2026-10-11,DEL,BOM,1,0,1,linear_interpolation,7385.50,synthetic estimate (not live data)
+2026-10-12,DEL,BOM,1,0,1,linear_interpolation,7309.00,synthetic estimate (not live data)
+2026-10-13,DEL,BOM,1,0,1,linear_interpolation,7232.50,synthetic estimate (not live data)
+2026-10-14,DEL,BOM,1,0,1,linear_interpolation,7156.00,synthetic estimate (not live data)
+2026-10-15,DEL,BOM,1,0,1,linear_interpolation,7079.50,synthetic estimate (not live data)
+2026-10-16,DEL,BOM,1,29,0,none (real data),,real
+2026-10-17,DEL,BOM,1,31,0,none (real data),,real
+2026-10-18,DEL,BOM,1,31,0,none (real data),,real
+2026-10-19,DEL,BOM,1,31,0,none (real data),,real
+2026-10-20,DEL,BOM,1,33,0,none (real data),,real
+2026-10-21,DEL,BOM,1,37,0,none (real data),,real
+2026-10-22,DEL,BOM,1,0,1,linear_interpolation,7014.00,synthetic estimate (not live data)
+2026-10-23,DEL,BOM,1,52,0,none (real data),,real
+2026-10-24,DEL,BOM,1,55,0,none (real data),,real
+2026-10-25,DEL,BOM,1,84,0,none (real data),,real
+2026-10-26,DEL,BOM,1,95,0,none (real data),,real
+2026-10-27,DEL,BOM,1,0,1,linear_interpolation,6908.00,synthetic estimate (not live data)
+2026-10-28,DEL,BOM,1,0,1,linear_interpolation,6970.00,synthetic estimate (not live data)
+2026-10-29,DEL,BOM,1,0,1,linear_interpolation,7032.00,synthetic estimate (not live data)
+2026-10-30,DEL,BOM,1,0,1,linear_interpolation,7094.00,synthetic estimate (not live data)
+2026-10-31,DEL,BOM,1,0,1,linear_interpolation,7156.00,synthetic estimate (not live data)
+2026-11-01,DEL,BOM,1,59,0,none (real data),,real
+2026-11-02,DEL,BOM,1,0,1,linear_interpolation,8284.62,synthetic estimate (not live data)
+2026-11-03,DEL,BOM,1,0,1,linear_interpolation,9351.25,synthetic estimate (not live data)
+2026-11-04,DEL,BOM,1,0,1,linear_interpolation,10417.88,synthetic estimate (not live data)
+2026-11-05,DEL,BOM,1,0,1,linear_interpolation,11484.50,synthetic estimate (not live data)
+2026-11-06,DEL,BOM,1,0,1,linear_interpolation,12551.12,synthetic estimate (not live data)
+2026-11-07,DEL,BOM,1,0,1,linear_interpolation,13617.75,synthetic estimate (not live data)
+2026-11-08,DEL,BOM,1,0,1,linear_interpolation,14684.38,synthetic estimate (not live data)
+2026-11-09,DEL,BOM,1,0,1,linear_interpolation,15751.00,synthetic estimate (not live data)
+2026-11-10,DEL,BOM,1,0,1,linear_interpolation,16817.62,synthetic estimate (not live data)
+2026-11-11,DEL,BOM,1,0,1,linear_interpolation,17884.25,synthetic estimate (not live data)
+2026-11-12,DEL,BOM,1,0,1,linear_interpolation,18950.88,synthetic estimate (not live data)
+2026-11-13,DEL,BOM,1,0,1,linear_interpolation,20017.50,synthetic estimate (not live data)
+2026-11-14,DEL,BOM,1,0,1,linear_interpolation,21084.12,synthetic estimate (not live data)
+2026-11-15,DEL,BOM,1,0,1,linear_interpolation,22150.75,synthetic estimate (not live data)
+2026-11-16,DEL,BOM,1,0,1,linear_interpolation,23217.38,synthetic estimate (not live data)
+2026-11-17,DEL,BOM,1,79,0,none (real data),,real
+2026-11-18,DEL,BOM,1,0,1,linear_interpolation,23877.50,synthetic estimate (not live data)
+2026-11-19,DEL,BOM,1,0,1,linear_interpolation,23471.00,synthetic estimate (not live data)
+2026-11-20,DEL,BOM,1,0,1,linear_interpolation,23064.50,synthetic estimate (not live data)
+2026-11-21,DEL,BOM,1,0,1,linear_interpolation,22658.00,synthetic estimate (not live data)
+2026-11-22,DEL,BOM,1,0,1,linear_interpolation,22251.50,synthetic estimate (not live data)
+2026-11-23,DEL,BOM,1,66,0,none (real data),,real
+2026-11-24,DEL,BOM,1,63,0,none (real data),,real
+2026-11-25,DEL,BOM,1,0,1,linear_interpolation,22770.71,synthetic estimate (not live data)
+2026-11-26,DEL,BOM,1,0,1,linear_interpolation,22901.43,synthetic estimate (not live data)
+2026-11-27,DEL,BOM,1,0,1,linear_interpolation,23032.14,synthetic estimate (not live data)
+2026-11-28,DEL,BOM,1,0,1,linear_interpolation,23162.86,synthetic estimate (not live data)
+2026-11-29,DEL,BOM,1,0,1,linear_interpolation,23293.57,synthetic estimate (not live data)
+2026-11-30,DEL,BOM,1,0,1,linear_interpolation,23424.29,synthetic estimate (not live data)
+2026-12-01,DEL,BOM,1,0,1,linear_interpolation,23555.00,synthetic estimate (not live data)
+2026-12-02,DEL,BOM,1,0,1,linear_interpolation,23685.71,synthetic estimate (not live data)
+2026-12-03,DEL,BOM,1,0,1,linear_interpolation,23816.43,synthetic estimate (not live data)
+2026-12-04,DEL,BOM,1,0,1,linear_interpolation,23947.14,synthetic estimate (not live data)
+2026-12-05,DEL,BOM,1,0,1,linear_interpolation,24077.86,synthetic estimate (not live data)
+2026-12-06,DEL,BOM,1,0,1,linear_interpolation,24208.57,synthetic estimate (not live data)
+2026-12-07,DEL,BOM,1,0,1,linear_interpolation,24339.29,synthetic estimate (not live data)
+2026-12-08,DEL,BOM,1,58,0,none (real data),,real
+2026-09-20,DEL,BOM,7,0,1,pre_collection_carry_backward,11954.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BOM,7,0,1,pre_collection_carry_backward,11954.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BOM,7,0,1,pre_collection_carry_backward,11954.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BOM,7,0,1,pre_collection_carry_backward,11954.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BOM,7,0,1,pre_collection_carry_backward,11954.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BOM,7,0,1,pre_collection_carry_backward,11954.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BOM,7,0,1,pre_collection_carry_backward,11954.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BOM,7,60,0,none (real data),,real
+2026-09-28,DEL,BOM,7,0,1,linear_interpolation,11191.00,synthetic estimate (not live data)
+2026-09-29,DEL,BOM,7,0,1,linear_interpolation,10427.50,synthetic estimate (not live data)
+2026-09-30,DEL,BOM,7,0,1,linear_interpolation,9664.00,synthetic estimate (not live data)
+2026-10-01,DEL,BOM,7,0,1,linear_interpolation,8900.50,synthetic estimate (not live data)
+2026-10-02,DEL,BOM,7,0,1,linear_interpolation,8137.00,synthetic estimate (not live data)
+2026-10-03,DEL,BOM,7,0,1,linear_interpolation,7373.50,synthetic estimate (not live data)
+2026-10-04,DEL,BOM,7,54,0,none (real data),,real
+2026-10-05,DEL,BOM,7,50,0,none (real data),,real
+2026-10-06,DEL,BOM,7,52,0,none (real data),,real
+2026-10-07,DEL,BOM,7,0,1,linear_interpolation,6878.50,synthetic estimate (not live data)
+2026-10-08,DEL,BOM,7,0,1,linear_interpolation,6968.00,synthetic estimate (not live data)
+2026-10-09,DEL,BOM,7,0,1,linear_interpolation,7057.50,synthetic estimate (not live data)
+2026-10-10,DEL,BOM,7,9,0,none (real data),,real
+2026-10-11,DEL,BOM,7,0,1,linear_interpolation,7150.17,synthetic estimate (not live data)
+2026-10-12,DEL,BOM,7,0,1,linear_interpolation,7153.33,synthetic estimate (not live data)
+2026-10-13,DEL,BOM,7,0,1,linear_interpolation,7156.50,synthetic estimate (not live data)
+2026-10-14,DEL,BOM,7,0,1,linear_interpolation,7159.67,synthetic estimate (not live data)
+2026-10-15,DEL,BOM,7,0,1,linear_interpolation,7162.83,synthetic estimate (not live data)
+2026-10-16,DEL,BOM,7,31,0,none (real data),,real
+2026-10-17,DEL,BOM,7,30,0,none (real data),,real
+2026-10-18,DEL,BOM,7,40,0,none (real data),,real
+2026-10-19,DEL,BOM,7,32,0,none (real data),,real
+2026-10-20,DEL,BOM,7,36,0,none (real data),,real
+2026-10-21,DEL,BOM,7,39,0,none (real data),,real
+2026-10-22,DEL,BOM,7,0,1,linear_interpolation,6846.00,synthetic estimate (not live data)
+2026-10-23,DEL,BOM,7,56,0,none (real data),,real
+2026-10-24,DEL,BOM,7,57,0,none (real data),,real
+2026-10-25,DEL,BOM,7,64,0,none (real data),,real
+2026-10-26,DEL,BOM,7,91,0,none (real data),,real
+2026-10-27,DEL,BOM,7,0,1,linear_interpolation,6628.83,synthetic estimate (not live data)
+2026-10-28,DEL,BOM,7,0,1,linear_interpolation,6640.67,synthetic estimate (not live data)
+2026-10-29,DEL,BOM,7,0,1,linear_interpolation,6652.50,synthetic estimate (not live data)
+2026-10-30,DEL,BOM,7,0,1,linear_interpolation,6664.33,synthetic estimate (not live data)
+2026-10-31,DEL,BOM,7,0,1,linear_interpolation,6676.17,synthetic estimate (not live data)
+2026-11-01,DEL,BOM,7,54,0,none (real data),,real
+2026-11-02,DEL,BOM,7,0,1,linear_interpolation,6840.25,synthetic estimate (not live data)
+2026-11-03,DEL,BOM,7,0,1,linear_interpolation,6992.50,synthetic estimate (not live data)
+2026-11-04,DEL,BOM,7,0,1,linear_interpolation,7144.75,synthetic estimate (not live data)
+2026-11-05,DEL,BOM,7,0,1,linear_interpolation,7297.00,synthetic estimate (not live data)
+2026-11-06,DEL,BOM,7,0,1,linear_interpolation,7449.25,synthetic estimate (not live data)
+2026-11-07,DEL,BOM,7,0,1,linear_interpolation,7601.50,synthetic estimate (not live data)
+2026-11-08,DEL,BOM,7,0,1,linear_interpolation,7753.75,synthetic estimate (not live data)
+2026-11-09,DEL,BOM,7,0,1,linear_interpolation,7906.00,synthetic estimate (not live data)
+2026-11-10,DEL,BOM,7,0,1,linear_interpolation,8058.25,synthetic estimate (not live data)
+2026-11-11,DEL,BOM,7,0,1,linear_interpolation,8210.50,synthetic estimate (not live data)
+2026-11-12,DEL,BOM,7,0,1,linear_interpolation,8362.75,synthetic estimate (not live data)
+2026-11-13,DEL,BOM,7,0,1,linear_interpolation,8515.00,synthetic estimate (not live data)
+2026-11-14,DEL,BOM,7,0,1,linear_interpolation,8667.25,synthetic estimate (not live data)
+2026-11-15,DEL,BOM,7,0,1,linear_interpolation,8819.50,synthetic estimate (not live data)
+2026-11-16,DEL,BOM,7,0,1,linear_interpolation,8971.75,synthetic estimate (not live data)
+2026-11-17,DEL,BOM,7,97,0,none (real data),,real
+2026-11-18,DEL,BOM,7,0,1,linear_interpolation,8893.00,synthetic estimate (not live data)
+2026-11-19,DEL,BOM,7,0,1,linear_interpolation,8662.00,synthetic estimate (not live data)
+2026-11-20,DEL,BOM,7,0,1,linear_interpolation,8431.00,synthetic estimate (not live data)
+2026-11-21,DEL,BOM,7,0,1,linear_interpolation,8200.00,synthetic estimate (not live data)
+2026-11-22,DEL,BOM,7,0,1,linear_interpolation,7969.00,synthetic estimate (not live data)
+2026-11-23,DEL,BOM,7,57,0,none (real data),,real
+2026-11-24,DEL,BOM,7,65,0,none (real data),,real
+2026-11-25,DEL,BOM,7,0,1,linear_interpolation,7258.43,synthetic estimate (not live data)
+2026-11-26,DEL,BOM,7,0,1,linear_interpolation,7286.86,synthetic estimate (not live data)
+2026-11-27,DEL,BOM,7,0,1,linear_interpolation,7315.29,synthetic estimate (not live data)
+2026-11-28,DEL,BOM,7,0,1,linear_interpolation,7343.71,synthetic estimate (not live data)
+2026-11-29,DEL,BOM,7,0,1,linear_interpolation,7372.14,synthetic estimate (not live data)
+2026-11-30,DEL,BOM,7,0,1,linear_interpolation,7400.57,synthetic estimate (not live data)
+2026-12-01,DEL,BOM,7,0,1,linear_interpolation,7429.00,synthetic estimate (not live data)
+2026-12-02,DEL,BOM,7,0,1,linear_interpolation,7457.43,synthetic estimate (not live data)
+2026-12-03,DEL,BOM,7,0,1,linear_interpolation,7485.86,synthetic estimate (not live data)
+2026-12-04,DEL,BOM,7,0,1,linear_interpolation,7514.29,synthetic estimate (not live data)
+2026-12-05,DEL,BOM,7,0,1,linear_interpolation,7542.71,synthetic estimate (not live data)
+2026-12-06,DEL,BOM,7,0,1,linear_interpolation,7571.14,synthetic estimate (not live data)
+2026-12-07,DEL,BOM,7,0,1,linear_interpolation,7599.57,synthetic estimate (not live data)
+2026-12-08,DEL,BOM,7,61,0,none (real data),,real
+2026-09-20,DEL,BOM,15,0,1,pre_collection_carry_backward,6582.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BOM,15,0,1,pre_collection_carry_backward,6582.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BOM,15,0,1,pre_collection_carry_backward,6582.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BOM,15,0,1,pre_collection_carry_backward,6582.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BOM,15,0,1,pre_collection_carry_backward,6582.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BOM,15,0,1,pre_collection_carry_backward,6582.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BOM,15,0,1,pre_collection_carry_backward,6582.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BOM,15,54,0,none (real data),,real
+2026-09-28,DEL,BOM,15,0,1,linear_interpolation,6645.00,synthetic estimate (not live data)
+2026-09-29,DEL,BOM,15,0,1,linear_interpolation,6708.00,synthetic estimate (not live data)
+2026-09-30,DEL,BOM,15,0,1,linear_interpolation,6771.00,synthetic estimate (not live data)
+2026-10-01,DEL,BOM,15,0,1,linear_interpolation,6834.00,synthetic estimate (not live data)
+2026-10-02,DEL,BOM,15,0,1,linear_interpolation,6897.00,synthetic estimate (not live data)
+2026-10-03,DEL,BOM,15,0,1,linear_interpolation,6960.00,synthetic estimate (not live data)
+2026-10-04,DEL,BOM,15,53,0,none (real data),,real
+2026-10-05,DEL,BOM,15,56,0,none (real data),,real
+2026-10-06,DEL,BOM,15,57,0,none (real data),,real
+2026-10-07,DEL,BOM,15,0,1,linear_interpolation,7083.75,synthetic estimate (not live data)
+2026-10-08,DEL,BOM,15,0,1,linear_interpolation,7317.50,synthetic estimate (not live data)
+2026-10-09,DEL,BOM,15,0,1,linear_interpolation,7551.25,synthetic estimate (not live data)
+2026-10-10,DEL,BOM,15,34,0,none (real data),,real
+2026-10-11,DEL,BOM,15,0,1,linear_interpolation,7658.33,synthetic estimate (not live data)
+2026-10-12,DEL,BOM,15,0,1,linear_interpolation,7531.67,synthetic estimate (not live data)
+2026-10-13,DEL,BOM,15,0,1,linear_interpolation,7405.00,synthetic estimate (not live data)
+2026-10-14,DEL,BOM,15,0,1,linear_interpolation,7278.33,synthetic estimate (not live data)
+2026-10-15,DEL,BOM,15,0,1,linear_interpolation,7151.67,synthetic estimate (not live data)
+2026-10-16,DEL,BOM,15,33,0,none (real data),,real
+2026-10-17,DEL,BOM,15,31,0,none (real data),,real
+2026-10-18,DEL,BOM,15,34,0,none (real data),,real
+2026-10-19,DEL,BOM,15,36,0,none (real data),,real
+2026-10-20,DEL,BOM,15,35,0,none (real data),,real
+2026-10-21,DEL,BOM,15,40,0,none (real data),,real
+2026-10-22,DEL,BOM,15,0,1,linear_interpolation,6914.00,synthetic estimate (not live data)
+2026-10-23,DEL,BOM,15,60,0,none (real data),,real
+2026-10-24,DEL,BOM,15,52,0,none (real data),,real
+2026-10-25,DEL,BOM,15,57,0,none (real data),,real
+2026-10-26,DEL,BOM,15,94,0,none (real data),,real
+2026-10-27,DEL,BOM,15,0,1,linear_interpolation,8015.58,synthetic estimate (not live data)
+2026-10-28,DEL,BOM,15,0,1,linear_interpolation,8610.17,synthetic estimate (not live data)
+2026-10-29,DEL,BOM,15,0,1,linear_interpolation,9204.75,synthetic estimate (not live data)
+2026-10-30,DEL,BOM,15,0,1,linear_interpolation,9799.33,synthetic estimate (not live data)
+2026-10-31,DEL,BOM,15,0,1,linear_interpolation,10393.92,synthetic estimate (not live data)
+2026-11-01,DEL,BOM,15,58,0,none (real data),,real
+2026-11-02,DEL,BOM,15,0,1,linear_interpolation,10750.09,synthetic estimate (not live data)
+2026-11-03,DEL,BOM,15,0,1,linear_interpolation,10511.69,synthetic estimate (not live data)
+2026-11-04,DEL,BOM,15,0,1,linear_interpolation,10273.28,synthetic estimate (not live data)
+2026-11-05,DEL,BOM,15,0,1,linear_interpolation,10034.88,synthetic estimate (not live data)
+2026-11-06,DEL,BOM,15,0,1,linear_interpolation,9796.47,synthetic estimate (not live data)
+2026-11-07,DEL,BOM,15,0,1,linear_interpolation,9558.06,synthetic estimate (not live data)
+2026-11-08,DEL,BOM,15,0,1,linear_interpolation,9319.66,synthetic estimate (not live data)
+2026-11-09,DEL,BOM,15,0,1,linear_interpolation,9081.25,synthetic estimate (not live data)
+2026-11-10,DEL,BOM,15,0,1,linear_interpolation,8842.84,synthetic estimate (not live data)
+2026-11-11,DEL,BOM,15,0,1,linear_interpolation,8604.44,synthetic estimate (not live data)
+2026-11-12,DEL,BOM,15,0,1,linear_interpolation,8366.03,synthetic estimate (not live data)
+2026-11-13,DEL,BOM,15,0,1,linear_interpolation,8127.62,synthetic estimate (not live data)
+2026-11-14,DEL,BOM,15,0,1,linear_interpolation,7889.22,synthetic estimate (not live data)
+2026-11-15,DEL,BOM,15,0,1,linear_interpolation,7650.81,synthetic estimate (not live data)
+2026-11-16,DEL,BOM,15,0,1,linear_interpolation,7412.41,synthetic estimate (not live data)
+2026-11-17,DEL,BOM,15,76,0,none (real data),,real
+2026-11-18,DEL,BOM,15,0,1,linear_interpolation,7175.33,synthetic estimate (not live data)
+2026-11-19,DEL,BOM,15,0,1,linear_interpolation,7176.67,synthetic estimate (not live data)
+2026-11-20,DEL,BOM,15,0,1,linear_interpolation,7178.00,synthetic estimate (not live data)
+2026-11-21,DEL,BOM,15,0,1,linear_interpolation,7179.33,synthetic estimate (not live data)
+2026-11-22,DEL,BOM,15,0,1,linear_interpolation,7180.67,synthetic estimate (not live data)
+2026-11-23,DEL,BOM,15,64,0,none (real data),,real
+2026-11-24,DEL,BOM,15,66,0,none (real data),,real
+2026-11-25,DEL,BOM,15,0,1,linear_interpolation,7219.43,synthetic estimate (not live data)
+2026-11-26,DEL,BOM,15,0,1,linear_interpolation,7250.86,synthetic estimate (not live data)
+2026-11-27,DEL,BOM,15,0,1,linear_interpolation,7282.29,synthetic estimate (not live data)
+2026-11-28,DEL,BOM,15,0,1,linear_interpolation,7313.71,synthetic estimate (not live data)
+2026-11-29,DEL,BOM,15,0,1,linear_interpolation,7345.14,synthetic estimate (not live data)
+2026-11-30,DEL,BOM,15,0,1,linear_interpolation,7376.57,synthetic estimate (not live data)
+2026-12-01,DEL,BOM,15,0,1,linear_interpolation,7408.00,synthetic estimate (not live data)
+2026-12-02,DEL,BOM,15,0,1,linear_interpolation,7439.43,synthetic estimate (not live data)
+2026-12-03,DEL,BOM,15,0,1,linear_interpolation,7470.86,synthetic estimate (not live data)
+2026-12-04,DEL,BOM,15,0,1,linear_interpolation,7502.29,synthetic estimate (not live data)
+2026-12-05,DEL,BOM,15,0,1,linear_interpolation,7533.71,synthetic estimate (not live data)
+2026-12-06,DEL,BOM,15,0,1,linear_interpolation,7565.14,synthetic estimate (not live data)
+2026-12-07,DEL,BOM,15,0,1,linear_interpolation,7596.57,synthetic estimate (not live data)
+2026-12-08,DEL,BOM,15,56,0,none (real data),,real
+2026-09-20,DEL,BOM,30,0,1,pre_collection_carry_backward,6963.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BOM,30,0,1,pre_collection_carry_backward,6963.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BOM,30,0,1,pre_collection_carry_backward,6963.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BOM,30,0,1,pre_collection_carry_backward,6963.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BOM,30,0,1,pre_collection_carry_backward,6963.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BOM,30,0,1,pre_collection_carry_backward,6963.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BOM,30,0,1,pre_collection_carry_backward,6963.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BOM,30,63,0,none (real data),,real
+2026-09-28,DEL,BOM,30,0,1,linear_interpolation,6984.43,synthetic estimate (not live data)
+2026-09-29,DEL,BOM,30,0,1,linear_interpolation,7005.86,synthetic estimate (not live data)
+2026-09-30,DEL,BOM,30,0,1,linear_interpolation,7027.29,synthetic estimate (not live data)
+2026-10-01,DEL,BOM,30,0,1,linear_interpolation,7048.71,synthetic estimate (not live data)
+2026-10-02,DEL,BOM,30,0,1,linear_interpolation,7070.14,synthetic estimate (not live data)
+2026-10-03,DEL,BOM,30,0,1,linear_interpolation,7091.57,synthetic estimate (not live data)
+2026-10-04,DEL,BOM,30,63,0,none (real data),,real
+2026-10-05,DEL,BOM,30,60,0,none (real data),,real
+2026-10-06,DEL,BOM,30,58,0,none (real data),,real
+2026-10-07,DEL,BOM,30,0,1,linear_interpolation,7336.25,synthetic estimate (not live data)
+2026-10-08,DEL,BOM,30,0,1,linear_interpolation,7394.50,synthetic estimate (not live data)
+2026-10-09,DEL,BOM,30,0,1,linear_interpolation,7452.75,synthetic estimate (not live data)
+2026-10-10,DEL,BOM,30,35,0,none (real data),,real
+2026-10-11,DEL,BOM,30,0,1,linear_interpolation,9916.67,synthetic estimate (not live data)
+2026-10-12,DEL,BOM,30,0,1,linear_interpolation,12322.33,synthetic estimate (not live data)
+2026-10-13,DEL,BOM,30,0,1,linear_interpolation,14728.00,synthetic estimate (not live data)
+2026-10-14,DEL,BOM,30,0,1,linear_interpolation,17133.67,synthetic estimate (not live data)
+2026-10-15,DEL,BOM,30,0,1,linear_interpolation,19539.33,synthetic estimate (not live data)
+2026-10-16,DEL,BOM,30,41,0,none (real data),,real
+2026-10-17,DEL,BOM,30,36,0,none (real data),,real
+2026-10-18,DEL,BOM,30,45,0,none (real data),,real
+2026-10-19,DEL,BOM,30,39,0,none (real data),,real
+2026-10-20,DEL,BOM,30,29,0,none (real data),,real
+2026-10-21,DEL,BOM,30,36,0,none (real data),,real
+2026-10-22,DEL,BOM,30,0,1,linear_interpolation,8215.50,synthetic estimate (not live data)
+2026-10-23,DEL,BOM,30,61,0,none (real data),,real
+2026-10-24,DEL,BOM,30,59,0,none (real data),,real
+2026-10-25,DEL,BOM,30,69,0,none (real data),,real
+2026-10-26,DEL,BOM,30,91,0,none (real data),,real
+2026-10-27,DEL,BOM,30,0,1,linear_interpolation,7621.50,synthetic estimate (not live data)
+2026-10-28,DEL,BOM,30,0,1,linear_interpolation,7605.00,synthetic estimate (not live data)
+2026-10-29,DEL,BOM,30,0,1,linear_interpolation,7588.50,synthetic estimate (not live data)
+2026-10-30,DEL,BOM,30,0,1,linear_interpolation,7572.00,synthetic estimate (not live data)
+2026-10-31,DEL,BOM,30,0,1,linear_interpolation,7555.50,synthetic estimate (not live data)
+2026-11-01,DEL,BOM,30,67,0,none (real data),,real
+2026-11-02,DEL,BOM,30,0,1,linear_interpolation,7516.69,synthetic estimate (not live data)
+2026-11-03,DEL,BOM,30,0,1,linear_interpolation,7494.38,synthetic estimate (not live data)
+2026-11-04,DEL,BOM,30,0,1,linear_interpolation,7472.06,synthetic estimate (not live data)
+2026-11-05,DEL,BOM,30,0,1,linear_interpolation,7449.75,synthetic estimate (not live data)
+2026-11-06,DEL,BOM,30,0,1,linear_interpolation,7427.44,synthetic estimate (not live data)
+2026-11-07,DEL,BOM,30,0,1,linear_interpolation,7405.12,synthetic estimate (not live data)
+2026-11-08,DEL,BOM,30,0,1,linear_interpolation,7382.81,synthetic estimate (not live data)
+2026-11-09,DEL,BOM,30,0,1,linear_interpolation,7360.50,synthetic estimate (not live data)
+2026-11-10,DEL,BOM,30,0,1,linear_interpolation,7338.19,synthetic estimate (not live data)
+2026-11-11,DEL,BOM,30,0,1,linear_interpolation,7315.88,synthetic estimate (not live data)
+2026-11-12,DEL,BOM,30,0,1,linear_interpolation,7293.56,synthetic estimate (not live data)
+2026-11-13,DEL,BOM,30,0,1,linear_interpolation,7271.25,synthetic estimate (not live data)
+2026-11-14,DEL,BOM,30,0,1,linear_interpolation,7248.94,synthetic estimate (not live data)
+2026-11-15,DEL,BOM,30,0,1,linear_interpolation,7226.62,synthetic estimate (not live data)
+2026-11-16,DEL,BOM,30,0,1,linear_interpolation,7204.31,synthetic estimate (not live data)
+2026-11-17,DEL,BOM,30,72,0,none (real data),,real
+2026-11-18,DEL,BOM,30,0,1,linear_interpolation,7164.42,synthetic estimate (not live data)
+2026-11-19,DEL,BOM,30,0,1,linear_interpolation,7146.83,synthetic estimate (not live data)
+2026-11-20,DEL,BOM,30,0,1,linear_interpolation,7129.25,synthetic estimate (not live data)
+2026-11-21,DEL,BOM,30,0,1,linear_interpolation,7111.67,synthetic estimate (not live data)
+2026-11-22,DEL,BOM,30,0,1,linear_interpolation,7094.08,synthetic estimate (not live data)
+2026-11-23,DEL,BOM,30,62,0,none (real data),,real
+2026-11-24,DEL,BOM,30,61,0,none (real data),,real
+2026-11-25,DEL,BOM,30,0,1,linear_interpolation,7281.43,synthetic estimate (not live data)
+2026-11-26,DEL,BOM,30,0,1,linear_interpolation,7223.86,synthetic estimate (not live data)
+2026-11-27,DEL,BOM,30,0,1,linear_interpolation,7166.29,synthetic estimate (not live data)
+2026-11-28,DEL,BOM,30,0,1,linear_interpolation,7108.71,synthetic estimate (not live data)
+2026-11-29,DEL,BOM,30,0,1,linear_interpolation,7051.14,synthetic estimate (not live data)
+2026-11-30,DEL,BOM,30,0,1,linear_interpolation,6993.57,synthetic estimate (not live data)
+2026-12-01,DEL,BOM,30,0,1,linear_interpolation,6936.00,synthetic estimate (not live data)
+2026-12-02,DEL,BOM,30,0,1,linear_interpolation,6878.43,synthetic estimate (not live data)
+2026-12-03,DEL,BOM,30,0,1,linear_interpolation,6820.86,synthetic estimate (not live data)
+2026-12-04,DEL,BOM,30,0,1,linear_interpolation,6763.29,synthetic estimate (not live data)
+2026-12-05,DEL,BOM,30,0,1,linear_interpolation,6705.71,synthetic estimate (not live data)
+2026-12-06,DEL,BOM,30,0,1,linear_interpolation,6648.14,synthetic estimate (not live data)
+2026-12-07,DEL,BOM,30,0,1,linear_interpolation,6590.57,synthetic estimate (not live data)
+2026-12-08,DEL,BOM,30,56,0,none (real data),,real
+2026-09-20,DEL,BOM,45,0,1,pre_collection_carry_backward,7423.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BOM,45,0,1,pre_collection_carry_backward,7423.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BOM,45,0,1,pre_collection_carry_backward,7423.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BOM,45,0,1,pre_collection_carry_backward,7423.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BOM,45,0,1,pre_collection_carry_backward,7423.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BOM,45,0,1,pre_collection_carry_backward,7423.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BOM,45,0,1,pre_collection_carry_backward,7423.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BOM,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-09-28,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-09-29,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-09-30,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-01,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-02,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-03,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-04,DEL,BOM,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-05,DEL,BOM,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-06,DEL,BOM,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-07,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-08,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-09,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-10,DEL,BOM,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-11,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-12,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-13,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-14,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-15,DEL,BOM,45,0,1,nearest_carry_backward,7423.00,synthetic estimate (not live data)
+2026-10-16,DEL,BOM,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-17,DEL,BOM,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-18,DEL,BOM,45,38,0,none (real data),,real
+2026-10-19,DEL,BOM,45,39,0,none (real data),,real
+2026-10-20,DEL,BOM,45,37,0,none (real data),,real
+2026-10-21,DEL,BOM,45,39,0,none (real data),,real
+2026-10-22,DEL,BOM,45,0,1,linear_interpolation,7180.50,synthetic estimate (not live data)
+2026-10-23,DEL,BOM,45,60,0,none (real data),,real
+2026-10-24,DEL,BOM,45,64,0,none (real data),,real
+2026-10-25,DEL,BOM,45,63,0,none (real data),,real
+2026-10-26,DEL,BOM,45,89,0,none (real data),,real
+2026-10-27,DEL,BOM,45,0,1,linear_interpolation,6873.17,synthetic estimate (not live data)
+2026-10-28,DEL,BOM,45,0,1,linear_interpolation,7006.33,synthetic estimate (not live data)
+2026-10-29,DEL,BOM,45,0,1,linear_interpolation,7139.50,synthetic estimate (not live data)
+2026-10-30,DEL,BOM,45,0,1,linear_interpolation,7272.67,synthetic estimate (not live data)
+2026-10-31,DEL,BOM,45,0,1,linear_interpolation,7405.83,synthetic estimate (not live data)
+2026-11-01,DEL,BOM,45,63,0,none (real data),,real
+2026-11-02,DEL,BOM,45,0,1,linear_interpolation,7495.81,synthetic estimate (not live data)
+2026-11-03,DEL,BOM,45,0,1,linear_interpolation,7452.62,synthetic estimate (not live data)
+2026-11-04,DEL,BOM,45,0,1,linear_interpolation,7409.44,synthetic estimate (not live data)
+2026-11-05,DEL,BOM,45,0,1,linear_interpolation,7366.25,synthetic estimate (not live data)
+2026-11-06,DEL,BOM,45,0,1,linear_interpolation,7323.06,synthetic estimate (not live data)
+2026-11-07,DEL,BOM,45,0,1,linear_interpolation,7279.88,synthetic estimate (not live data)
+2026-11-08,DEL,BOM,45,0,1,linear_interpolation,7236.69,synthetic estimate (not live data)
+2026-11-09,DEL,BOM,45,0,1,linear_interpolation,7193.50,synthetic estimate (not live data)
+2026-11-10,DEL,BOM,45,0,1,linear_interpolation,7150.31,synthetic estimate (not live data)
+2026-11-11,DEL,BOM,45,0,1,linear_interpolation,7107.12,synthetic estimate (not live data)
+2026-11-12,DEL,BOM,45,0,1,linear_interpolation,7063.94,synthetic estimate (not live data)
+2026-11-13,DEL,BOM,45,0,1,linear_interpolation,7020.75,synthetic estimate (not live data)
+2026-11-14,DEL,BOM,45,0,1,linear_interpolation,6977.56,synthetic estimate (not live data)
+2026-11-15,DEL,BOM,45,0,1,linear_interpolation,6934.38,synthetic estimate (not live data)
+2026-11-16,DEL,BOM,45,0,1,linear_interpolation,6891.19,synthetic estimate (not live data)
+2026-11-17,DEL,BOM,45,69,0,none (real data),,real
+2026-11-18,DEL,BOM,45,0,1,linear_interpolation,6812.67,synthetic estimate (not live data)
+2026-11-19,DEL,BOM,45,0,1,linear_interpolation,6777.33,synthetic estimate (not live data)
+2026-11-20,DEL,BOM,45,0,1,linear_interpolation,6742.00,synthetic estimate (not live data)
+2026-11-21,DEL,BOM,45,0,1,linear_interpolation,6706.67,synthetic estimate (not live data)
+2026-11-22,DEL,BOM,45,0,1,linear_interpolation,6671.33,synthetic estimate (not live data)
+2026-11-23,DEL,BOM,45,62,0,none (real data),,real
+2026-11-24,DEL,BOM,45,60,0,none (real data),,real
+2026-11-25,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-11-26,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-11-27,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-11-28,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-11-29,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-11-30,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-01,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-02,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-03,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-04,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-05,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-06,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-07,DEL,BOM,45,0,1,linear_interpolation,6636.00,synthetic estimate (not live data)
+2026-12-08,DEL,BOM,45,49,0,none (real data),,real
+2026-09-20,DEL,BLR,1,0,1,pre_collection_carry_backward,9665.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BLR,1,0,1,pre_collection_carry_backward,9665.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BLR,1,0,1,pre_collection_carry_backward,9665.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BLR,1,0,1,pre_collection_carry_backward,9665.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BLR,1,0,1,pre_collection_carry_backward,9665.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BLR,1,0,1,pre_collection_carry_backward,9665.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BLR,1,0,1,pre_collection_carry_backward,9665.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BLR,1,35,0,none (real data),,real
+2026-09-28,DEL,BLR,1,0,1,linear_interpolation,10824.57,synthetic estimate (not live data)
+2026-09-29,DEL,BLR,1,0,1,linear_interpolation,11984.14,synthetic estimate (not live data)
+2026-09-30,DEL,BLR,1,0,1,linear_interpolation,13143.71,synthetic estimate (not live data)
+2026-10-01,DEL,BLR,1,0,1,linear_interpolation,14303.29,synthetic estimate (not live data)
+2026-10-02,DEL,BLR,1,0,1,linear_interpolation,15462.86,synthetic estimate (not live data)
+2026-10-03,DEL,BLR,1,0,1,linear_interpolation,16622.43,synthetic estimate (not live data)
+2026-10-04,DEL,BLR,1,45,0,none (real data),,real
+2026-10-05,DEL,BLR,1,36,0,none (real data),,real
+2026-10-06,DEL,BLR,1,37,0,none (real data),,real
+2026-10-07,DEL,BLR,1,0,1,linear_interpolation,9932.50,synthetic estimate (not live data)
+2026-10-08,DEL,BLR,1,0,1,linear_interpolation,10523.00,synthetic estimate (not live data)
+2026-10-09,DEL,BLR,1,0,1,linear_interpolation,11113.50,synthetic estimate (not live data)
+2026-10-10,DEL,BLR,1,23,0,none (real data),,real
+2026-10-11,DEL,BLR,1,0,1,linear_interpolation,11472.00,synthetic estimate (not live data)
+2026-10-12,DEL,BLR,1,0,1,linear_interpolation,11240.00,synthetic estimate (not live data)
+2026-10-13,DEL,BLR,1,0,1,linear_interpolation,11008.00,synthetic estimate (not live data)
+2026-10-14,DEL,BLR,1,0,1,linear_interpolation,10776.00,synthetic estimate (not live data)
+2026-10-15,DEL,BLR,1,0,1,linear_interpolation,10544.00,synthetic estimate (not live data)
+2026-10-16,DEL,BLR,1,25,0,none (real data),,real
+2026-10-17,DEL,BLR,1,24,0,none (real data),,real
+2026-10-18,DEL,BLR,1,28,0,none (real data),,real
+2026-10-19,DEL,BLR,1,24,0,none (real data),,real
+2026-10-20,DEL,BLR,1,25,0,none (real data),,real
+2026-10-21,DEL,BLR,1,34,0,none (real data),,real
+2026-10-22,DEL,BLR,1,0,1,linear_interpolation,12368.00,synthetic estimate (not live data)
+2026-10-23,DEL,BLR,1,39,0,none (real data),,real
+2026-10-24,DEL,BLR,1,43,0,none (real data),,real
+2026-10-25,DEL,BLR,1,82,0,none (real data),,real
+2026-10-26,DEL,BLR,1,60,0,none (real data),,real
+2026-10-27,DEL,BLR,1,0,1,linear_interpolation,11527.17,synthetic estimate (not live data)
+2026-10-28,DEL,BLR,1,0,1,linear_interpolation,11454.33,synthetic estimate (not live data)
+2026-10-29,DEL,BLR,1,0,1,linear_interpolation,11381.50,synthetic estimate (not live data)
+2026-10-30,DEL,BLR,1,0,1,linear_interpolation,11308.67,synthetic estimate (not live data)
+2026-10-31,DEL,BLR,1,0,1,linear_interpolation,11235.83,synthetic estimate (not live data)
+2026-11-01,DEL,BLR,1,42,0,none (real data),,real
+2026-11-02,DEL,BLR,1,0,1,linear_interpolation,12029.88,synthetic estimate (not live data)
+2026-11-03,DEL,BLR,1,0,1,linear_interpolation,12896.75,synthetic estimate (not live data)
+2026-11-04,DEL,BLR,1,0,1,linear_interpolation,13763.62,synthetic estimate (not live data)
+2026-11-05,DEL,BLR,1,0,1,linear_interpolation,14630.50,synthetic estimate (not live data)
+2026-11-06,DEL,BLR,1,0,1,linear_interpolation,15497.38,synthetic estimate (not live data)
+2026-11-07,DEL,BLR,1,0,1,linear_interpolation,16364.25,synthetic estimate (not live data)
+2026-11-08,DEL,BLR,1,0,1,linear_interpolation,17231.12,synthetic estimate (not live data)
+2026-11-09,DEL,BLR,1,0,1,linear_interpolation,18098.00,synthetic estimate (not live data)
+2026-11-10,DEL,BLR,1,0,1,linear_interpolation,18964.88,synthetic estimate (not live data)
+2026-11-11,DEL,BLR,1,0,1,linear_interpolation,19831.75,synthetic estimate (not live data)
+2026-11-12,DEL,BLR,1,0,1,linear_interpolation,20698.62,synthetic estimate (not live data)
+2026-11-13,DEL,BLR,1,0,1,linear_interpolation,21565.50,synthetic estimate (not live data)
+2026-11-14,DEL,BLR,1,0,1,linear_interpolation,22432.38,synthetic estimate (not live data)
+2026-11-15,DEL,BLR,1,0,1,linear_interpolation,23299.25,synthetic estimate (not live data)
+2026-11-16,DEL,BLR,1,0,1,linear_interpolation,24166.12,synthetic estimate (not live data)
+2026-11-17,DEL,BLR,1,49,0,none (real data),,real
+2026-11-18,DEL,BLR,1,0,1,linear_interpolation,24537.67,synthetic estimate (not live data)
+2026-11-19,DEL,BLR,1,0,1,linear_interpolation,24042.33,synthetic estimate (not live data)
+2026-11-20,DEL,BLR,1,0,1,linear_interpolation,23547.00,synthetic estimate (not live data)
+2026-11-21,DEL,BLR,1,0,1,linear_interpolation,23051.67,synthetic estimate (not live data)
+2026-11-22,DEL,BLR,1,0,1,linear_interpolation,22556.33,synthetic estimate (not live data)
+2026-11-23,DEL,BLR,1,37,0,none (real data),,real
+2026-11-24,DEL,BLR,1,38,0,none (real data),,real
+2026-11-25,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-11-26,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-11-27,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-11-28,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-11-29,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-11-30,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-01,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-02,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-03,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-04,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-05,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-06,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-07,DEL,BLR,1,0,1,linear_interpolation,22061.00,synthetic estimate (not live data)
+2026-12-08,DEL,BLR,1,42,0,none (real data),,real
+2026-09-20,DEL,BLR,7,0,1,pre_collection_carry_backward,13327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BLR,7,0,1,pre_collection_carry_backward,13327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BLR,7,0,1,pre_collection_carry_backward,13327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BLR,7,0,1,pre_collection_carry_backward,13327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BLR,7,0,1,pre_collection_carry_backward,13327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BLR,7,0,1,pre_collection_carry_backward,13327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BLR,7,0,1,pre_collection_carry_backward,13327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BLR,7,43,0,none (real data),,real
+2026-09-28,DEL,BLR,7,0,1,linear_interpolation,12878.14,synthetic estimate (not live data)
+2026-09-29,DEL,BLR,7,0,1,linear_interpolation,12429.29,synthetic estimate (not live data)
+2026-09-30,DEL,BLR,7,0,1,linear_interpolation,11980.43,synthetic estimate (not live data)
+2026-10-01,DEL,BLR,7,0,1,linear_interpolation,11531.57,synthetic estimate (not live data)
+2026-10-02,DEL,BLR,7,0,1,linear_interpolation,11082.71,synthetic estimate (not live data)
+2026-10-03,DEL,BLR,7,0,1,linear_interpolation,10633.86,synthetic estimate (not live data)
+2026-10-04,DEL,BLR,7,39,0,none (real data),,real
+2026-10-05,DEL,BLR,7,38,0,none (real data),,real
+2026-10-06,DEL,BLR,7,39,0,none (real data),,real
+2026-10-07,DEL,BLR,7,0,1,linear_interpolation,9459.25,synthetic estimate (not live data)
+2026-10-08,DEL,BLR,7,0,1,linear_interpolation,9778.50,synthetic estimate (not live data)
+2026-10-09,DEL,BLR,7,0,1,linear_interpolation,10097.75,synthetic estimate (not live data)
+2026-10-10,DEL,BLR,7,23,0,none (real data),,real
+2026-10-11,DEL,BLR,7,0,1,linear_interpolation,10585.50,synthetic estimate (not live data)
+2026-10-12,DEL,BLR,7,0,1,linear_interpolation,10754.00,synthetic estimate (not live data)
+2026-10-13,DEL,BLR,7,0,1,linear_interpolation,10922.50,synthetic estimate (not live data)
+2026-10-14,DEL,BLR,7,0,1,linear_interpolation,11091.00,synthetic estimate (not live data)
+2026-10-15,DEL,BLR,7,0,1,linear_interpolation,11259.50,synthetic estimate (not live data)
+2026-10-16,DEL,BLR,7,24,0,none (real data),,real
+2026-10-17,DEL,BLR,7,23,0,none (real data),,real
+2026-10-18,DEL,BLR,7,41,0,none (real data),,real
+2026-10-19,DEL,BLR,7,31,0,none (real data),,real
+2026-10-20,DEL,BLR,7,25,0,none (real data),,real
+2026-10-21,DEL,BLR,7,36,0,none (real data),,real
+2026-10-22,DEL,BLR,7,0,1,linear_interpolation,10311.00,synthetic estimate (not live data)
+2026-10-23,DEL,BLR,7,42,0,none (real data),,real
+2026-10-24,DEL,BLR,7,41,0,none (real data),,real
+2026-10-25,DEL,BLR,7,52,0,none (real data),,real
+2026-10-26,DEL,BLR,7,46,0,none (real data),,real
+2026-10-27,DEL,BLR,7,0,1,linear_interpolation,10134.58,synthetic estimate (not live data)
+2026-10-28,DEL,BLR,7,0,1,linear_interpolation,10125.67,synthetic estimate (not live data)
+2026-10-29,DEL,BLR,7,0,1,linear_interpolation,10116.75,synthetic estimate (not live data)
+2026-10-30,DEL,BLR,7,0,1,linear_interpolation,10107.83,synthetic estimate (not live data)
+2026-10-31,DEL,BLR,7,0,1,linear_interpolation,10098.92,synthetic estimate (not live data)
+2026-11-01,DEL,BLR,7,32,0,none (real data),,real
+2026-11-02,DEL,BLR,7,0,1,linear_interpolation,10173.94,synthetic estimate (not live data)
+2026-11-03,DEL,BLR,7,0,1,linear_interpolation,10257.88,synthetic estimate (not live data)
+2026-11-04,DEL,BLR,7,0,1,linear_interpolation,10341.81,synthetic estimate (not live data)
+2026-11-05,DEL,BLR,7,0,1,linear_interpolation,10425.75,synthetic estimate (not live data)
+2026-11-06,DEL,BLR,7,0,1,linear_interpolation,10509.69,synthetic estimate (not live data)
+2026-11-07,DEL,BLR,7,0,1,linear_interpolation,10593.62,synthetic estimate (not live data)
+2026-11-08,DEL,BLR,7,0,1,linear_interpolation,10677.56,synthetic estimate (not live data)
+2026-11-09,DEL,BLR,7,0,1,linear_interpolation,10761.50,synthetic estimate (not live data)
+2026-11-10,DEL,BLR,7,0,1,linear_interpolation,10845.44,synthetic estimate (not live data)
+2026-11-11,DEL,BLR,7,0,1,linear_interpolation,10929.38,synthetic estimate (not live data)
+2026-11-12,DEL,BLR,7,0,1,linear_interpolation,11013.31,synthetic estimate (not live data)
+2026-11-13,DEL,BLR,7,0,1,linear_interpolation,11097.25,synthetic estimate (not live data)
+2026-11-14,DEL,BLR,7,0,1,linear_interpolation,11181.19,synthetic estimate (not live data)
+2026-11-15,DEL,BLR,7,0,1,linear_interpolation,11265.12,synthetic estimate (not live data)
+2026-11-16,DEL,BLR,7,0,1,linear_interpolation,11349.06,synthetic estimate (not live data)
+2026-11-17,DEL,BLR,7,52,0,none (real data),,real
+2026-11-18,DEL,BLR,7,0,1,linear_interpolation,11613.83,synthetic estimate (not live data)
+2026-11-19,DEL,BLR,7,0,1,linear_interpolation,11794.67,synthetic estimate (not live data)
+2026-11-20,DEL,BLR,7,0,1,linear_interpolation,11975.50,synthetic estimate (not live data)
+2026-11-21,DEL,BLR,7,0,1,linear_interpolation,12156.33,synthetic estimate (not live data)
+2026-11-22,DEL,BLR,7,0,1,linear_interpolation,12337.17,synthetic estimate (not live data)
+2026-11-23,DEL,BLR,7,41,0,none (real data),,real
+2026-11-24,DEL,BLR,7,40,0,none (real data),,real
+2026-11-25,DEL,BLR,7,0,1,linear_interpolation,11044.36,synthetic estimate (not live data)
+2026-11-26,DEL,BLR,7,0,1,linear_interpolation,11157.71,synthetic estimate (not live data)
+2026-11-27,DEL,BLR,7,0,1,linear_interpolation,11271.07,synthetic estimate (not live data)
+2026-11-28,DEL,BLR,7,0,1,linear_interpolation,11384.43,synthetic estimate (not live data)
+2026-11-29,DEL,BLR,7,0,1,linear_interpolation,11497.79,synthetic estimate (not live data)
+2026-11-30,DEL,BLR,7,0,1,linear_interpolation,11611.14,synthetic estimate (not live data)
+2026-12-01,DEL,BLR,7,0,1,linear_interpolation,11724.50,synthetic estimate (not live data)
+2026-12-02,DEL,BLR,7,0,1,linear_interpolation,11837.86,synthetic estimate (not live data)
+2026-12-03,DEL,BLR,7,0,1,linear_interpolation,11951.21,synthetic estimate (not live data)
+2026-12-04,DEL,BLR,7,0,1,linear_interpolation,12064.57,synthetic estimate (not live data)
+2026-12-05,DEL,BLR,7,0,1,linear_interpolation,12177.93,synthetic estimate (not live data)
+2026-12-06,DEL,BLR,7,0,1,linear_interpolation,12291.29,synthetic estimate (not live data)
+2026-12-07,DEL,BLR,7,0,1,linear_interpolation,12404.64,synthetic estimate (not live data)
+2026-12-08,DEL,BLR,7,41,0,none (real data),,real
+2026-09-20,DEL,BLR,15,0,1,pre_collection_carry_backward,9469.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BLR,15,0,1,pre_collection_carry_backward,9469.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BLR,15,0,1,pre_collection_carry_backward,9469.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BLR,15,0,1,pre_collection_carry_backward,9469.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BLR,15,0,1,pre_collection_carry_backward,9469.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BLR,15,0,1,pre_collection_carry_backward,9469.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BLR,15,0,1,pre_collection_carry_backward,9469.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BLR,15,40,0,none (real data),,real
+2026-09-28,DEL,BLR,15,0,1,linear_interpolation,9527.71,synthetic estimate (not live data)
+2026-09-29,DEL,BLR,15,0,1,linear_interpolation,9586.43,synthetic estimate (not live data)
+2026-09-30,DEL,BLR,15,0,1,linear_interpolation,9645.14,synthetic estimate (not live data)
+2026-10-01,DEL,BLR,15,0,1,linear_interpolation,9703.86,synthetic estimate (not live data)
+2026-10-02,DEL,BLR,15,0,1,linear_interpolation,9762.57,synthetic estimate (not live data)
+2026-10-03,DEL,BLR,15,0,1,linear_interpolation,9821.29,synthetic estimate (not live data)
+2026-10-04,DEL,BLR,15,42,0,none (real data),,real
+2026-10-05,DEL,BLR,15,42,0,none (real data),,real
+2026-10-06,DEL,BLR,15,43,0,none (real data),,real
+2026-10-07,DEL,BLR,15,0,1,linear_interpolation,12958.00,synthetic estimate (not live data)
+2026-10-08,DEL,BLR,15,0,1,linear_interpolation,14778.00,synthetic estimate (not live data)
+2026-10-09,DEL,BLR,15,0,1,linear_interpolation,16598.00,synthetic estimate (not live data)
+2026-10-10,DEL,BLR,15,27,0,none (real data),,real
+2026-10-11,DEL,BLR,15,0,1,linear_interpolation,17123.00,synthetic estimate (not live data)
+2026-10-12,DEL,BLR,15,0,1,linear_interpolation,15828.00,synthetic estimate (not live data)
+2026-10-13,DEL,BLR,15,0,1,linear_interpolation,14533.00,synthetic estimate (not live data)
+2026-10-14,DEL,BLR,15,0,1,linear_interpolation,13238.00,synthetic estimate (not live data)
+2026-10-15,DEL,BLR,15,0,1,linear_interpolation,11943.00,synthetic estimate (not live data)
+2026-10-16,DEL,BLR,15,23,0,none (real data),,real
+2026-10-17,DEL,BLR,15,27,0,none (real data),,real
+2026-10-18,DEL,BLR,15,26,0,none (real data),,real
+2026-10-19,DEL,BLR,15,25,0,none (real data),,real
+2026-10-20,DEL,BLR,15,26,0,none (real data),,real
+2026-10-21,DEL,BLR,15,29,0,none (real data),,real
+2026-10-22,DEL,BLR,15,0,1,linear_interpolation,10094.50,synthetic estimate (not live data)
+2026-10-23,DEL,BLR,15,41,0,none (real data),,real
+2026-10-24,DEL,BLR,15,33,0,none (real data),,real
+2026-10-25,DEL,BLR,15,44,0,none (real data),,real
+2026-10-26,DEL,BLR,15,49,0,none (real data),,real
+2026-10-27,DEL,BLR,15,0,1,linear_interpolation,15891.17,synthetic estimate (not live data)
+2026-10-28,DEL,BLR,15,0,1,linear_interpolation,17358.33,synthetic estimate (not live data)
+2026-10-29,DEL,BLR,15,0,1,linear_interpolation,18825.50,synthetic estimate (not live data)
+2026-10-30,DEL,BLR,15,0,1,linear_interpolation,20292.67,synthetic estimate (not live data)
+2026-10-31,DEL,BLR,15,0,1,linear_interpolation,21759.83,synthetic estimate (not live data)
+2026-11-01,DEL,BLR,15,31,0,none (real data),,real
+2026-11-02,DEL,BLR,15,0,1,linear_interpolation,22424.50,synthetic estimate (not live data)
+2026-11-03,DEL,BLR,15,0,1,linear_interpolation,21622.00,synthetic estimate (not live data)
+2026-11-04,DEL,BLR,15,0,1,linear_interpolation,20819.50,synthetic estimate (not live data)
+2026-11-05,DEL,BLR,15,0,1,linear_interpolation,20017.00,synthetic estimate (not live data)
+2026-11-06,DEL,BLR,15,0,1,linear_interpolation,19214.50,synthetic estimate (not live data)
+2026-11-07,DEL,BLR,15,0,1,linear_interpolation,18412.00,synthetic estimate (not live data)
+2026-11-08,DEL,BLR,15,0,1,linear_interpolation,17609.50,synthetic estimate (not live data)
+2026-11-09,DEL,BLR,15,0,1,linear_interpolation,16807.00,synthetic estimate (not live data)
+2026-11-10,DEL,BLR,15,0,1,linear_interpolation,16004.50,synthetic estimate (not live data)
+2026-11-11,DEL,BLR,15,0,1,linear_interpolation,15202.00,synthetic estimate (not live data)
+2026-11-12,DEL,BLR,15,0,1,linear_interpolation,14399.50,synthetic estimate (not live data)
+2026-11-13,DEL,BLR,15,0,1,linear_interpolation,13597.00,synthetic estimate (not live data)
+2026-11-14,DEL,BLR,15,0,1,linear_interpolation,12794.50,synthetic estimate (not live data)
+2026-11-15,DEL,BLR,15,0,1,linear_interpolation,11992.00,synthetic estimate (not live data)
+2026-11-16,DEL,BLR,15,0,1,linear_interpolation,11189.50,synthetic estimate (not live data)
+2026-11-17,DEL,BLR,15,46,0,none (real data),,real
+2026-11-18,DEL,BLR,15,0,1,linear_interpolation,10382.50,synthetic estimate (not live data)
+2026-11-19,DEL,BLR,15,0,1,linear_interpolation,10378.00,synthetic estimate (not live data)
+2026-11-20,DEL,BLR,15,0,1,linear_interpolation,10373.50,synthetic estimate (not live data)
+2026-11-21,DEL,BLR,15,0,1,linear_interpolation,10369.00,synthetic estimate (not live data)
+2026-11-22,DEL,BLR,15,0,1,linear_interpolation,10364.50,synthetic estimate (not live data)
+2026-11-23,DEL,BLR,15,41,0,none (real data),,real
+2026-11-24,DEL,BLR,15,41,0,none (real data),,real
+2026-11-25,DEL,BLR,15,0,1,linear_interpolation,10450.93,synthetic estimate (not live data)
+2026-11-26,DEL,BLR,15,0,1,linear_interpolation,10559.86,synthetic estimate (not live data)
+2026-11-27,DEL,BLR,15,0,1,linear_interpolation,10668.79,synthetic estimate (not live data)
+2026-11-28,DEL,BLR,15,0,1,linear_interpolation,10777.71,synthetic estimate (not live data)
+2026-11-29,DEL,BLR,15,0,1,linear_interpolation,10886.64,synthetic estimate (not live data)
+2026-11-30,DEL,BLR,15,0,1,linear_interpolation,10995.57,synthetic estimate (not live data)
+2026-12-01,DEL,BLR,15,0,1,linear_interpolation,11104.50,synthetic estimate (not live data)
+2026-12-02,DEL,BLR,15,0,1,linear_interpolation,11213.43,synthetic estimate (not live data)
+2026-12-03,DEL,BLR,15,0,1,linear_interpolation,11322.36,synthetic estimate (not live data)
+2026-12-04,DEL,BLR,15,0,1,linear_interpolation,11431.29,synthetic estimate (not live data)
+2026-12-05,DEL,BLR,15,0,1,linear_interpolation,11540.21,synthetic estimate (not live data)
+2026-12-06,DEL,BLR,15,0,1,linear_interpolation,11649.14,synthetic estimate (not live data)
+2026-12-07,DEL,BLR,15,0,1,linear_interpolation,11758.07,synthetic estimate (not live data)
+2026-12-08,DEL,BLR,15,40,0,none (real data),,real
+2026-09-20,DEL,BLR,30,0,1,pre_collection_carry_backward,10030.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BLR,30,0,1,pre_collection_carry_backward,10030.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BLR,30,0,1,pre_collection_carry_backward,10030.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BLR,30,0,1,pre_collection_carry_backward,10030.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BLR,30,0,1,pre_collection_carry_backward,10030.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BLR,30,0,1,pre_collection_carry_backward,10030.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BLR,30,0,1,pre_collection_carry_backward,10030.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BLR,30,40,0,none (real data),,real
+2026-09-28,DEL,BLR,30,0,1,linear_interpolation,10057.14,synthetic estimate (not live data)
+2026-09-29,DEL,BLR,30,0,1,linear_interpolation,10084.29,synthetic estimate (not live data)
+2026-09-30,DEL,BLR,30,0,1,linear_interpolation,10111.43,synthetic estimate (not live data)
+2026-10-01,DEL,BLR,30,0,1,linear_interpolation,10138.57,synthetic estimate (not live data)
+2026-10-02,DEL,BLR,30,0,1,linear_interpolation,10165.71,synthetic estimate (not live data)
+2026-10-03,DEL,BLR,30,0,1,linear_interpolation,10192.86,synthetic estimate (not live data)
+2026-10-04,DEL,BLR,30,41,0,none (real data),,real
+2026-10-05,DEL,BLR,30,41,0,none (real data),,real
+2026-10-06,DEL,BLR,30,40,0,none (real data),,real
+2026-10-07,DEL,BLR,30,0,1,linear_interpolation,10919.50,synthetic estimate (not live data)
+2026-10-08,DEL,BLR,30,0,1,linear_interpolation,11592.00,synthetic estimate (not live data)
+2026-10-09,DEL,BLR,30,0,1,linear_interpolation,12264.50,synthetic estimate (not live data)
+2026-10-10,DEL,BLR,30,25,0,none (real data),,real
+2026-10-11,DEL,BLR,30,0,1,linear_interpolation,14627.50,synthetic estimate (not live data)
+2026-10-12,DEL,BLR,30,0,1,linear_interpolation,16318.00,synthetic estimate (not live data)
+2026-10-13,DEL,BLR,30,0,1,linear_interpolation,18008.50,synthetic estimate (not live data)
+2026-10-14,DEL,BLR,30,0,1,linear_interpolation,19699.00,synthetic estimate (not live data)
+2026-10-15,DEL,BLR,30,0,1,linear_interpolation,21389.50,synthetic estimate (not live data)
+2026-10-16,DEL,BLR,30,25,0,none (real data),,real
+2026-10-17,DEL,BLR,30,26,0,none (real data),,real
+2026-10-18,DEL,BLR,30,32,0,none (real data),,real
+2026-10-19,DEL,BLR,30,31,0,none (real data),,real
+2026-10-20,DEL,BLR,30,25,0,none (real data),,real
+2026-10-21,DEL,BLR,30,26,0,none (real data),,real
+2026-10-22,DEL,BLR,30,0,1,linear_interpolation,14336.00,synthetic estimate (not live data)
+2026-10-23,DEL,BLR,30,38,0,none (real data),,real
+2026-10-24,DEL,BLR,30,47,0,none (real data),,real
+2026-10-25,DEL,BLR,30,63,0,none (real data),,real
+2026-10-26,DEL,BLR,30,69,0,none (real data),,real
+2026-10-27,DEL,BLR,30,0,1,linear_interpolation,12584.50,synthetic estimate (not live data)
+2026-10-28,DEL,BLR,30,0,1,linear_interpolation,12364.00,synthetic estimate (not live data)
+2026-10-29,DEL,BLR,30,0,1,linear_interpolation,12143.50,synthetic estimate (not live data)
+2026-10-30,DEL,BLR,30,0,1,linear_interpolation,11923.00,synthetic estimate (not live data)
+2026-10-31,DEL,BLR,30,0,1,linear_interpolation,11702.50,synthetic estimate (not live data)
+2026-11-01,DEL,BLR,30,42,0,none (real data),,real
+2026-11-02,DEL,BLR,30,0,1,linear_interpolation,11467.31,synthetic estimate (not live data)
+2026-11-03,DEL,BLR,30,0,1,linear_interpolation,11452.62,synthetic estimate (not live data)
+2026-11-04,DEL,BLR,30,0,1,linear_interpolation,11437.94,synthetic estimate (not live data)
+2026-11-05,DEL,BLR,30,0,1,linear_interpolation,11423.25,synthetic estimate (not live data)
+2026-11-06,DEL,BLR,30,0,1,linear_interpolation,11408.56,synthetic estimate (not live data)
+2026-11-07,DEL,BLR,30,0,1,linear_interpolation,11393.88,synthetic estimate (not live data)
+2026-11-08,DEL,BLR,30,0,1,linear_interpolation,11379.19,synthetic estimate (not live data)
+2026-11-09,DEL,BLR,30,0,1,linear_interpolation,11364.50,synthetic estimate (not live data)
+2026-11-10,DEL,BLR,30,0,1,linear_interpolation,11349.81,synthetic estimate (not live data)
+2026-11-11,DEL,BLR,30,0,1,linear_interpolation,11335.12,synthetic estimate (not live data)
+2026-11-12,DEL,BLR,30,0,1,linear_interpolation,11320.44,synthetic estimate (not live data)
+2026-11-13,DEL,BLR,30,0,1,linear_interpolation,11305.75,synthetic estimate (not live data)
+2026-11-14,DEL,BLR,30,0,1,linear_interpolation,11291.06,synthetic estimate (not live data)
+2026-11-15,DEL,BLR,30,0,1,linear_interpolation,11276.38,synthetic estimate (not live data)
+2026-11-16,DEL,BLR,30,0,1,linear_interpolation,11261.69,synthetic estimate (not live data)
+2026-11-17,DEL,BLR,30,54,0,none (real data),,real
+2026-11-18,DEL,BLR,30,0,1,linear_interpolation,11194.33,synthetic estimate (not live data)
+2026-11-19,DEL,BLR,30,0,1,linear_interpolation,11141.67,synthetic estimate (not live data)
+2026-11-20,DEL,BLR,30,0,1,linear_interpolation,11089.00,synthetic estimate (not live data)
+2026-11-21,DEL,BLR,30,0,1,linear_interpolation,11036.33,synthetic estimate (not live data)
+2026-11-22,DEL,BLR,30,0,1,linear_interpolation,10983.67,synthetic estimate (not live data)
+2026-11-23,DEL,BLR,30,41,0,none (real data),,real
+2026-11-24,DEL,BLR,30,42,0,none (real data),,real
+2026-11-25,DEL,BLR,30,0,1,linear_interpolation,11355.43,synthetic estimate (not live data)
+2026-11-26,DEL,BLR,30,0,1,linear_interpolation,11277.86,synthetic estimate (not live data)
+2026-11-27,DEL,BLR,30,0,1,linear_interpolation,11200.29,synthetic estimate (not live data)
+2026-11-28,DEL,BLR,30,0,1,linear_interpolation,11122.71,synthetic estimate (not live data)
+2026-11-29,DEL,BLR,30,0,1,linear_interpolation,11045.14,synthetic estimate (not live data)
+2026-11-30,DEL,BLR,30,0,1,linear_interpolation,10967.57,synthetic estimate (not live data)
+2026-12-01,DEL,BLR,30,0,1,linear_interpolation,10890.00,synthetic estimate (not live data)
+2026-12-02,DEL,BLR,30,0,1,linear_interpolation,10812.43,synthetic estimate (not live data)
+2026-12-03,DEL,BLR,30,0,1,linear_interpolation,10734.86,synthetic estimate (not live data)
+2026-12-04,DEL,BLR,30,0,1,linear_interpolation,10657.29,synthetic estimate (not live data)
+2026-12-05,DEL,BLR,30,0,1,linear_interpolation,10579.71,synthetic estimate (not live data)
+2026-12-06,DEL,BLR,30,0,1,linear_interpolation,10502.14,synthetic estimate (not live data)
+2026-12-07,DEL,BLR,30,0,1,linear_interpolation,10424.57,synthetic estimate (not live data)
+2026-12-08,DEL,BLR,30,40,0,none (real data),,real
+2026-09-20,DEL,BLR,45,0,1,pre_collection_carry_backward,11247.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,BLR,45,0,1,pre_collection_carry_backward,11247.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,BLR,45,0,1,pre_collection_carry_backward,11247.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,BLR,45,0,1,pre_collection_carry_backward,11247.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,BLR,45,0,1,pre_collection_carry_backward,11247.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,BLR,45,0,1,pre_collection_carry_backward,11247.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,BLR,45,0,1,pre_collection_carry_backward,11247.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-09-28,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-09-29,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-09-30,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-01,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-02,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-03,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-04,DEL,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-05,DEL,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-06,DEL,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-07,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-08,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-09,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-10,DEL,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-11,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-12,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-13,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-14,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-15,DEL,BLR,45,0,1,nearest_carry_backward,11247.00,synthetic estimate (not live data)
+2026-10-16,DEL,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-17,DEL,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-18,DEL,BLR,45,25,0,none (real data),,real
+2026-10-19,DEL,BLR,45,25,0,none (real data),,real
+2026-10-20,DEL,BLR,45,23,0,none (real data),,real
+2026-10-21,DEL,BLR,45,24,0,none (real data),,real
+2026-10-22,DEL,BLR,45,0,1,linear_interpolation,11561.00,synthetic estimate (not live data)
+2026-10-23,DEL,BLR,45,39,0,none (real data),,real
+2026-10-24,DEL,BLR,45,39,0,none (real data),,real
+2026-10-25,DEL,BLR,45,58,0,none (real data),,real
+2026-10-26,DEL,BLR,45,53,0,none (real data),,real
+2026-10-27,DEL,BLR,45,0,1,linear_interpolation,10672.00,synthetic estimate (not live data)
+2026-10-28,DEL,BLR,45,0,1,linear_interpolation,10834.00,synthetic estimate (not live data)
+2026-10-29,DEL,BLR,45,0,1,linear_interpolation,10996.00,synthetic estimate (not live data)
+2026-10-30,DEL,BLR,45,0,1,linear_interpolation,11158.00,synthetic estimate (not live data)
+2026-10-31,DEL,BLR,45,0,1,linear_interpolation,11320.00,synthetic estimate (not live data)
+2026-11-01,DEL,BLR,45,40,0,none (real data),,real
+2026-11-02,DEL,BLR,45,0,1,linear_interpolation,11546.75,synthetic estimate (not live data)
+2026-11-03,DEL,BLR,45,0,1,linear_interpolation,11611.50,synthetic estimate (not live data)
+2026-11-04,DEL,BLR,45,0,1,linear_interpolation,11676.25,synthetic estimate (not live data)
+2026-11-05,DEL,BLR,45,0,1,linear_interpolation,11741.00,synthetic estimate (not live data)
+2026-11-06,DEL,BLR,45,0,1,linear_interpolation,11805.75,synthetic estimate (not live data)
+2026-11-07,DEL,BLR,45,0,1,linear_interpolation,11870.50,synthetic estimate (not live data)
+2026-11-08,DEL,BLR,45,0,1,linear_interpolation,11935.25,synthetic estimate (not live data)
+2026-11-09,DEL,BLR,45,0,1,linear_interpolation,12000.00,synthetic estimate (not live data)
+2026-11-10,DEL,BLR,45,0,1,linear_interpolation,12064.75,synthetic estimate (not live data)
+2026-11-11,DEL,BLR,45,0,1,linear_interpolation,12129.50,synthetic estimate (not live data)
+2026-11-12,DEL,BLR,45,0,1,linear_interpolation,12194.25,synthetic estimate (not live data)
+2026-11-13,DEL,BLR,45,0,1,linear_interpolation,12259.00,synthetic estimate (not live data)
+2026-11-14,DEL,BLR,45,0,1,linear_interpolation,12323.75,synthetic estimate (not live data)
+2026-11-15,DEL,BLR,45,0,1,linear_interpolation,12388.50,synthetic estimate (not live data)
+2026-11-16,DEL,BLR,45,0,1,linear_interpolation,12453.25,synthetic estimate (not live data)
+2026-11-17,DEL,BLR,45,37,0,none (real data),,real
+2026-11-18,DEL,BLR,45,0,1,linear_interpolation,12105.17,synthetic estimate (not live data)
+2026-11-19,DEL,BLR,45,0,1,linear_interpolation,11692.33,synthetic estimate (not live data)
+2026-11-20,DEL,BLR,45,0,1,linear_interpolation,11279.50,synthetic estimate (not live data)
+2026-11-21,DEL,BLR,45,0,1,linear_interpolation,10866.67,synthetic estimate (not live data)
+2026-11-22,DEL,BLR,45,0,1,linear_interpolation,10453.83,synthetic estimate (not live data)
+2026-11-23,DEL,BLR,45,43,0,none (real data),,real
+2026-11-24,DEL,BLR,45,42,0,none (real data),,real
+2026-11-25,DEL,BLR,45,0,1,linear_interpolation,10054.04,synthetic estimate (not live data)
+2026-11-26,DEL,BLR,45,0,1,linear_interpolation,10067.07,synthetic estimate (not live data)
+2026-11-27,DEL,BLR,45,0,1,linear_interpolation,10080.11,synthetic estimate (not live data)
+2026-11-28,DEL,BLR,45,0,1,linear_interpolation,10093.14,synthetic estimate (not live data)
+2026-11-29,DEL,BLR,45,0,1,linear_interpolation,10106.18,synthetic estimate (not live data)
+2026-11-30,DEL,BLR,45,0,1,linear_interpolation,10119.21,synthetic estimate (not live data)
+2026-12-01,DEL,BLR,45,0,1,linear_interpolation,10132.25,synthetic estimate (not live data)
+2026-12-02,DEL,BLR,45,0,1,linear_interpolation,10145.29,synthetic estimate (not live data)
+2026-12-03,DEL,BLR,45,0,1,linear_interpolation,10158.32,synthetic estimate (not live data)
+2026-12-04,DEL,BLR,45,0,1,linear_interpolation,10171.36,synthetic estimate (not live data)
+2026-12-05,DEL,BLR,45,0,1,linear_interpolation,10184.39,synthetic estimate (not live data)
+2026-12-06,DEL,BLR,45,0,1,linear_interpolation,10197.43,synthetic estimate (not live data)
+2026-12-07,DEL,BLR,45,0,1,linear_interpolation,10210.46,synthetic estimate (not live data)
+2026-12-08,DEL,BLR,45,36,0,none (real data),,real
+2026-09-20,BOM,BLR,1,0,1,pre_collection_carry_backward,7778.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BOM,BLR,1,0,1,pre_collection_carry_backward,7778.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BOM,BLR,1,0,1,pre_collection_carry_backward,7778.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BOM,BLR,1,0,1,pre_collection_carry_backward,7778.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BOM,BLR,1,0,1,pre_collection_carry_backward,7778.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BOM,BLR,1,0,1,pre_collection_carry_backward,7778.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BOM,BLR,1,0,1,pre_collection_carry_backward,7778.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BOM,BLR,1,30,0,none (real data),,real
+2026-09-28,BOM,BLR,1,0,1,linear_interpolation,8210.00,synthetic estimate (not live data)
+2026-09-29,BOM,BLR,1,0,1,linear_interpolation,8642.00,synthetic estimate (not live data)
+2026-09-30,BOM,BLR,1,0,1,linear_interpolation,9074.00,synthetic estimate (not live data)
+2026-10-01,BOM,BLR,1,0,1,linear_interpolation,9506.00,synthetic estimate (not live data)
+2026-10-02,BOM,BLR,1,0,1,linear_interpolation,9938.00,synthetic estimate (not live data)
+2026-10-03,BOM,BLR,1,0,1,linear_interpolation,10370.00,synthetic estimate (not live data)
+2026-10-04,BOM,BLR,1,31,0,none (real data),,real
+2026-10-05,BOM,BLR,1,32,0,none (real data),,real
+2026-10-06,BOM,BLR,1,31,0,none (real data),,real
+2026-10-07,BOM,BLR,1,0,1,linear_interpolation,8182.75,synthetic estimate (not live data)
+2026-10-08,BOM,BLR,1,0,1,linear_interpolation,7885.50,synthetic estimate (not live data)
+2026-10-09,BOM,BLR,1,0,1,linear_interpolation,7588.25,synthetic estimate (not live data)
+2026-10-10,BOM,BLR,1,17,0,none (real data),,real
+2026-10-11,BOM,BLR,1,0,1,linear_interpolation,7215.67,synthetic estimate (not live data)
+2026-10-12,BOM,BLR,1,0,1,linear_interpolation,7140.33,synthetic estimate (not live data)
+2026-10-13,BOM,BLR,1,0,1,linear_interpolation,7065.00,synthetic estimate (not live data)
+2026-10-14,BOM,BLR,1,0,1,linear_interpolation,6989.67,synthetic estimate (not live data)
+2026-10-15,BOM,BLR,1,0,1,linear_interpolation,6914.33,synthetic estimate (not live data)
+2026-10-16,BOM,BLR,1,17,0,none (real data),,real
+2026-10-17,BOM,BLR,1,18,0,none (real data),,real
+2026-10-18,BOM,BLR,1,23,0,none (real data),,real
+2026-10-19,BOM,BLR,1,18,0,none (real data),,real
+2026-10-20,BOM,BLR,1,20,0,none (real data),,real
+2026-10-21,BOM,BLR,1,28,0,none (real data),,real
+2026-10-22,BOM,BLR,1,0,1,linear_interpolation,7443.00,synthetic estimate (not live data)
+2026-10-23,BOM,BLR,1,34,0,none (real data),,real
+2026-10-24,BOM,BLR,1,34,0,none (real data),,real
+2026-10-25,BOM,BLR,1,64,0,none (real data),,real
+2026-10-26,BOM,BLR,1,60,0,none (real data),,real
+2026-10-27,BOM,BLR,1,0,1,linear_interpolation,6841.33,synthetic estimate (not live data)
+2026-10-28,BOM,BLR,1,0,1,linear_interpolation,6803.67,synthetic estimate (not live data)
+2026-10-29,BOM,BLR,1,0,1,linear_interpolation,6766.00,synthetic estimate (not live data)
+2026-10-30,BOM,BLR,1,0,1,linear_interpolation,6728.33,synthetic estimate (not live data)
+2026-10-31,BOM,BLR,1,0,1,linear_interpolation,6690.67,synthetic estimate (not live data)
+2026-11-01,BOM,BLR,1,32,0,none (real data),,real
+2026-11-02,BOM,BLR,1,0,1,linear_interpolation,6786.38,synthetic estimate (not live data)
+2026-11-03,BOM,BLR,1,0,1,linear_interpolation,6919.75,synthetic estimate (not live data)
+2026-11-04,BOM,BLR,1,0,1,linear_interpolation,7053.12,synthetic estimate (not live data)
+2026-11-05,BOM,BLR,1,0,1,linear_interpolation,7186.50,synthetic estimate (not live data)
+2026-11-06,BOM,BLR,1,0,1,linear_interpolation,7319.88,synthetic estimate (not live data)
+2026-11-07,BOM,BLR,1,0,1,linear_interpolation,7453.25,synthetic estimate (not live data)
+2026-11-08,BOM,BLR,1,0,1,linear_interpolation,7586.62,synthetic estimate (not live data)
+2026-11-09,BOM,BLR,1,0,1,linear_interpolation,7720.00,synthetic estimate (not live data)
+2026-11-10,BOM,BLR,1,0,1,linear_interpolation,7853.38,synthetic estimate (not live data)
+2026-11-11,BOM,BLR,1,0,1,linear_interpolation,7986.75,synthetic estimate (not live data)
+2026-11-12,BOM,BLR,1,0,1,linear_interpolation,8120.12,synthetic estimate (not live data)
+2026-11-13,BOM,BLR,1,0,1,linear_interpolation,8253.50,synthetic estimate (not live data)
+2026-11-14,BOM,BLR,1,0,1,linear_interpolation,8386.88,synthetic estimate (not live data)
+2026-11-15,BOM,BLR,1,0,1,linear_interpolation,8520.25,synthetic estimate (not live data)
+2026-11-16,BOM,BLR,1,0,1,linear_interpolation,8653.62,synthetic estimate (not live data)
+2026-11-17,BOM,BLR,1,68,0,none (real data),,real
+2026-11-18,BOM,BLR,1,0,1,linear_interpolation,8503.92,synthetic estimate (not live data)
+2026-11-19,BOM,BLR,1,0,1,linear_interpolation,8220.83,synthetic estimate (not live data)
+2026-11-20,BOM,BLR,1,0,1,linear_interpolation,7937.75,synthetic estimate (not live data)
+2026-11-21,BOM,BLR,1,0,1,linear_interpolation,7654.67,synthetic estimate (not live data)
+2026-11-22,BOM,BLR,1,0,1,linear_interpolation,7371.58,synthetic estimate (not live data)
+2026-11-23,BOM,BLR,1,36,0,none (real data),,real
+2026-11-24,BOM,BLR,1,39,0,none (real data),,real
+2026-11-25,BOM,BLR,1,0,1,linear_interpolation,7880.29,synthetic estimate (not live data)
+2026-11-26,BOM,BLR,1,0,1,linear_interpolation,7860.57,synthetic estimate (not live data)
+2026-11-27,BOM,BLR,1,0,1,linear_interpolation,7840.86,synthetic estimate (not live data)
+2026-11-28,BOM,BLR,1,0,1,linear_interpolation,7821.14,synthetic estimate (not live data)
+2026-11-29,BOM,BLR,1,0,1,linear_interpolation,7801.43,synthetic estimate (not live data)
+2026-11-30,BOM,BLR,1,0,1,linear_interpolation,7781.71,synthetic estimate (not live data)
+2026-12-01,BOM,BLR,1,0,1,linear_interpolation,7762.00,synthetic estimate (not live data)
+2026-12-02,BOM,BLR,1,0,1,linear_interpolation,7742.29,synthetic estimate (not live data)
+2026-12-03,BOM,BLR,1,0,1,linear_interpolation,7722.57,synthetic estimate (not live data)
+2026-12-04,BOM,BLR,1,0,1,linear_interpolation,7702.86,synthetic estimate (not live data)
+2026-12-05,BOM,BLR,1,0,1,linear_interpolation,7683.14,synthetic estimate (not live data)
+2026-12-06,BOM,BLR,1,0,1,linear_interpolation,7663.43,synthetic estimate (not live data)
+2026-12-07,BOM,BLR,1,0,1,linear_interpolation,7643.71,synthetic estimate (not live data)
+2026-12-08,BOM,BLR,1,39,0,none (real data),,real
+2026-09-20,BOM,BLR,7,0,1,pre_collection_carry_backward,10429.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BOM,BLR,7,0,1,pre_collection_carry_backward,10429.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BOM,BLR,7,0,1,pre_collection_carry_backward,10429.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BOM,BLR,7,0,1,pre_collection_carry_backward,10429.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BOM,BLR,7,0,1,pre_collection_carry_backward,10429.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BOM,BLR,7,0,1,pre_collection_carry_backward,10429.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BOM,BLR,7,0,1,pre_collection_carry_backward,10429.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BOM,BLR,7,30,0,none (real data),,real
+2026-09-28,BOM,BLR,7,0,1,linear_interpolation,10024.86,synthetic estimate (not live data)
+2026-09-29,BOM,BLR,7,0,1,linear_interpolation,9620.71,synthetic estimate (not live data)
+2026-09-30,BOM,BLR,7,0,1,linear_interpolation,9216.57,synthetic estimate (not live data)
+2026-10-01,BOM,BLR,7,0,1,linear_interpolation,8812.43,synthetic estimate (not live data)
+2026-10-02,BOM,BLR,7,0,1,linear_interpolation,8408.29,synthetic estimate (not live data)
+2026-10-03,BOM,BLR,7,0,1,linear_interpolation,8004.14,synthetic estimate (not live data)
+2026-10-04,BOM,BLR,7,29,0,none (real data),,real
+2026-10-05,BOM,BLR,7,29,0,none (real data),,real
+2026-10-06,BOM,BLR,7,31,0,none (real data),,real
+2026-10-07,BOM,BLR,7,0,1,linear_interpolation,7284.00,synthetic estimate (not live data)
+2026-10-08,BOM,BLR,7,0,1,linear_interpolation,7352.00,synthetic estimate (not live data)
+2026-10-09,BOM,BLR,7,0,1,linear_interpolation,7420.00,synthetic estimate (not live data)
+2026-10-10,BOM,BLR,7,22,0,none (real data),,real
+2026-10-11,BOM,BLR,7,0,1,linear_interpolation,7520.83,synthetic estimate (not live data)
+2026-10-12,BOM,BLR,7,0,1,linear_interpolation,7553.67,synthetic estimate (not live data)
+2026-10-13,BOM,BLR,7,0,1,linear_interpolation,7586.50,synthetic estimate (not live data)
+2026-10-14,BOM,BLR,7,0,1,linear_interpolation,7619.33,synthetic estimate (not live data)
+2026-10-15,BOM,BLR,7,0,1,linear_interpolation,7652.17,synthetic estimate (not live data)
+2026-10-16,BOM,BLR,7,19,0,none (real data),,real
+2026-10-17,BOM,BLR,7,21,0,none (real data),,real
+2026-10-18,BOM,BLR,7,33,0,none (real data),,real
+2026-10-19,BOM,BLR,7,23,0,none (real data),,real
+2026-10-20,BOM,BLR,7,24,0,none (real data),,real
+2026-10-21,BOM,BLR,7,28,0,none (real data),,real
+2026-10-22,BOM,BLR,7,0,1,linear_interpolation,6679.00,synthetic estimate (not live data)
+2026-10-23,BOM,BLR,7,37,0,none (real data),,real
+2026-10-24,BOM,BLR,7,35,0,none (real data),,real
+2026-10-25,BOM,BLR,7,48,0,none (real data),,real
+2026-10-26,BOM,BLR,7,49,0,none (real data),,real
+2026-10-27,BOM,BLR,7,0,1,linear_interpolation,6479.00,synthetic estimate (not live data)
+2026-10-28,BOM,BLR,7,0,1,linear_interpolation,6479.00,synthetic estimate (not live data)
+2026-10-29,BOM,BLR,7,0,1,linear_interpolation,6479.00,synthetic estimate (not live data)
+2026-10-30,BOM,BLR,7,0,1,linear_interpolation,6479.00,synthetic estimate (not live data)
+2026-10-31,BOM,BLR,7,0,1,linear_interpolation,6479.00,synthetic estimate (not live data)
+2026-11-01,BOM,BLR,7,34,0,none (real data),,real
+2026-11-02,BOM,BLR,7,0,1,linear_interpolation,6504.00,synthetic estimate (not live data)
+2026-11-03,BOM,BLR,7,0,1,linear_interpolation,6529.00,synthetic estimate (not live data)
+2026-11-04,BOM,BLR,7,0,1,linear_interpolation,6554.00,synthetic estimate (not live data)
+2026-11-05,BOM,BLR,7,0,1,linear_interpolation,6579.00,synthetic estimate (not live data)
+2026-11-06,BOM,BLR,7,0,1,linear_interpolation,6604.00,synthetic estimate (not live data)
+2026-11-07,BOM,BLR,7,0,1,linear_interpolation,6629.00,synthetic estimate (not live data)
+2026-11-08,BOM,BLR,7,0,1,linear_interpolation,6654.00,synthetic estimate (not live data)
+2026-11-09,BOM,BLR,7,0,1,linear_interpolation,6679.00,synthetic estimate (not live data)
+2026-11-10,BOM,BLR,7,0,1,linear_interpolation,6704.00,synthetic estimate (not live data)
+2026-11-11,BOM,BLR,7,0,1,linear_interpolation,6729.00,synthetic estimate (not live data)
+2026-11-12,BOM,BLR,7,0,1,linear_interpolation,6754.00,synthetic estimate (not live data)
+2026-11-13,BOM,BLR,7,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-14,BOM,BLR,7,0,1,linear_interpolation,6804.00,synthetic estimate (not live data)
+2026-11-15,BOM,BLR,7,0,1,linear_interpolation,6829.00,synthetic estimate (not live data)
+2026-11-16,BOM,BLR,7,0,1,linear_interpolation,6854.00,synthetic estimate (not live data)
+2026-11-17,BOM,BLR,7,45,0,none (real data),,real
+2026-11-18,BOM,BLR,7,0,1,linear_interpolation,6882.83,synthetic estimate (not live data)
+2026-11-19,BOM,BLR,7,0,1,linear_interpolation,6886.67,synthetic estimate (not live data)
+2026-11-20,BOM,BLR,7,0,1,linear_interpolation,6890.50,synthetic estimate (not live data)
+2026-11-21,BOM,BLR,7,0,1,linear_interpolation,6894.33,synthetic estimate (not live data)
+2026-11-22,BOM,BLR,7,0,1,linear_interpolation,6898.17,synthetic estimate (not live data)
+2026-11-23,BOM,BLR,7,31,0,none (real data),,real
+2026-11-24,BOM,BLR,7,44,0,none (real data),,real
+2026-11-25,BOM,BLR,7,0,1,linear_interpolation,6818.43,synthetic estimate (not live data)
+2026-11-26,BOM,BLR,7,0,1,linear_interpolation,6824.86,synthetic estimate (not live data)
+2026-11-27,BOM,BLR,7,0,1,linear_interpolation,6831.29,synthetic estimate (not live data)
+2026-11-28,BOM,BLR,7,0,1,linear_interpolation,6837.71,synthetic estimate (not live data)
+2026-11-29,BOM,BLR,7,0,1,linear_interpolation,6844.14,synthetic estimate (not live data)
+2026-11-30,BOM,BLR,7,0,1,linear_interpolation,6850.57,synthetic estimate (not live data)
+2026-12-01,BOM,BLR,7,0,1,linear_interpolation,6857.00,synthetic estimate (not live data)
+2026-12-02,BOM,BLR,7,0,1,linear_interpolation,6863.43,synthetic estimate (not live data)
+2026-12-03,BOM,BLR,7,0,1,linear_interpolation,6869.86,synthetic estimate (not live data)
+2026-12-04,BOM,BLR,7,0,1,linear_interpolation,6876.29,synthetic estimate (not live data)
+2026-12-05,BOM,BLR,7,0,1,linear_interpolation,6882.71,synthetic estimate (not live data)
+2026-12-06,BOM,BLR,7,0,1,linear_interpolation,6889.14,synthetic estimate (not live data)
+2026-12-07,BOM,BLR,7,0,1,linear_interpolation,6895.57,synthetic estimate (not live data)
+2026-12-08,BOM,BLR,7,34,0,none (real data),,real
+2026-09-20,BOM,BLR,15,0,1,pre_collection_carry_backward,7321.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BOM,BLR,15,0,1,pre_collection_carry_backward,7321.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BOM,BLR,15,0,1,pre_collection_carry_backward,7321.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BOM,BLR,15,0,1,pre_collection_carry_backward,7321.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BOM,BLR,15,0,1,pre_collection_carry_backward,7321.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BOM,BLR,15,0,1,pre_collection_carry_backward,7321.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BOM,BLR,15,0,1,pre_collection_carry_backward,7321.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BOM,BLR,15,28,0,none (real data),,real
+2026-09-28,BOM,BLR,15,0,1,linear_interpolation,7276.00,synthetic estimate (not live data)
+2026-09-29,BOM,BLR,15,0,1,linear_interpolation,7231.00,synthetic estimate (not live data)
+2026-09-30,BOM,BLR,15,0,1,linear_interpolation,7186.00,synthetic estimate (not live data)
+2026-10-01,BOM,BLR,15,0,1,linear_interpolation,7141.00,synthetic estimate (not live data)
+2026-10-02,BOM,BLR,15,0,1,linear_interpolation,7096.00,synthetic estimate (not live data)
+2026-10-03,BOM,BLR,15,0,1,linear_interpolation,7051.00,synthetic estimate (not live data)
+2026-10-04,BOM,BLR,15,31,0,none (real data),,real
+2026-10-05,BOM,BLR,15,35,0,none (real data),,real
+2026-10-06,BOM,BLR,15,35,0,none (real data),,real
+2026-10-07,BOM,BLR,15,0,1,linear_interpolation,8095.00,synthetic estimate (not live data)
+2026-10-08,BOM,BLR,15,0,1,linear_interpolation,8926.00,synthetic estimate (not live data)
+2026-10-09,BOM,BLR,15,0,1,linear_interpolation,9757.00,synthetic estimate (not live data)
+2026-10-10,BOM,BLR,15,25,0,none (real data),,real
+2026-10-11,BOM,BLR,15,0,1,linear_interpolation,10037.75,synthetic estimate (not live data)
+2026-10-12,BOM,BLR,15,0,1,linear_interpolation,9487.50,synthetic estimate (not live data)
+2026-10-13,BOM,BLR,15,0,1,linear_interpolation,8937.25,synthetic estimate (not live data)
+2026-10-14,BOM,BLR,15,0,1,linear_interpolation,8387.00,synthetic estimate (not live data)
+2026-10-15,BOM,BLR,15,0,1,linear_interpolation,7836.75,synthetic estimate (not live data)
+2026-10-16,BOM,BLR,15,24,0,none (real data),,real
+2026-10-17,BOM,BLR,15,25,0,none (real data),,real
+2026-10-18,BOM,BLR,15,35,0,none (real data),,real
+2026-10-19,BOM,BLR,15,27,0,none (real data),,real
+2026-10-20,BOM,BLR,15,27,0,none (real data),,real
+2026-10-21,BOM,BLR,15,25,0,none (real data),,real
+2026-10-22,BOM,BLR,15,0,1,linear_interpolation,7202.75,synthetic estimate (not live data)
+2026-10-23,BOM,BLR,15,36,0,none (real data),,real
+2026-10-24,BOM,BLR,15,33,0,none (real data),,real
+2026-10-25,BOM,BLR,15,34,0,none (real data),,real
+2026-10-26,BOM,BLR,15,53,0,none (real data),,real
+2026-10-27,BOM,BLR,15,0,1,linear_interpolation,7600.67,synthetic estimate (not live data)
+2026-10-28,BOM,BLR,15,0,1,linear_interpolation,7670.33,synthetic estimate (not live data)
+2026-10-29,BOM,BLR,15,0,1,linear_interpolation,7740.00,synthetic estimate (not live data)
+2026-10-30,BOM,BLR,15,0,1,linear_interpolation,7809.67,synthetic estimate (not live data)
+2026-10-31,BOM,BLR,15,0,1,linear_interpolation,7879.33,synthetic estimate (not live data)
+2026-11-01,BOM,BLR,15,33,0,none (real data),,real
+2026-11-02,BOM,BLR,15,0,1,linear_interpolation,7875.88,synthetic estimate (not live data)
+2026-11-03,BOM,BLR,15,0,1,linear_interpolation,7802.75,synthetic estimate (not live data)
+2026-11-04,BOM,BLR,15,0,1,linear_interpolation,7729.62,synthetic estimate (not live data)
+2026-11-05,BOM,BLR,15,0,1,linear_interpolation,7656.50,synthetic estimate (not live data)
+2026-11-06,BOM,BLR,15,0,1,linear_interpolation,7583.38,synthetic estimate (not live data)
+2026-11-07,BOM,BLR,15,0,1,linear_interpolation,7510.25,synthetic estimate (not live data)
+2026-11-08,BOM,BLR,15,0,1,linear_interpolation,7437.12,synthetic estimate (not live data)
+2026-11-09,BOM,BLR,15,0,1,linear_interpolation,7364.00,synthetic estimate (not live data)
+2026-11-10,BOM,BLR,15,0,1,linear_interpolation,7290.88,synthetic estimate (not live data)
+2026-11-11,BOM,BLR,15,0,1,linear_interpolation,7217.75,synthetic estimate (not live data)
+2026-11-12,BOM,BLR,15,0,1,linear_interpolation,7144.62,synthetic estimate (not live data)
+2026-11-13,BOM,BLR,15,0,1,linear_interpolation,7071.50,synthetic estimate (not live data)
+2026-11-14,BOM,BLR,15,0,1,linear_interpolation,6998.38,synthetic estimate (not live data)
+2026-11-15,BOM,BLR,15,0,1,linear_interpolation,6925.25,synthetic estimate (not live data)
+2026-11-16,BOM,BLR,15,0,1,linear_interpolation,6852.12,synthetic estimate (not live data)
+2026-11-17,BOM,BLR,15,46,0,none (real data),,real
+2026-11-18,BOM,BLR,15,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-19,BOM,BLR,15,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-20,BOM,BLR,15,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-21,BOM,BLR,15,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-22,BOM,BLR,15,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-23,BOM,BLR,15,45,0,none (real data),,real
+2026-11-24,BOM,BLR,15,37,0,none (real data),,real
+2026-11-25,BOM,BLR,15,0,1,linear_interpolation,6945.14,synthetic estimate (not live data)
+2026-11-26,BOM,BLR,15,0,1,linear_interpolation,6988.29,synthetic estimate (not live data)
+2026-11-27,BOM,BLR,15,0,1,linear_interpolation,7031.43,synthetic estimate (not live data)
+2026-11-28,BOM,BLR,15,0,1,linear_interpolation,7074.57,synthetic estimate (not live data)
+2026-11-29,BOM,BLR,15,0,1,linear_interpolation,7117.71,synthetic estimate (not live data)
+2026-11-30,BOM,BLR,15,0,1,linear_interpolation,7160.86,synthetic estimate (not live data)
+2026-12-01,BOM,BLR,15,0,1,linear_interpolation,7204.00,synthetic estimate (not live data)
+2026-12-02,BOM,BLR,15,0,1,linear_interpolation,7247.14,synthetic estimate (not live data)
+2026-12-03,BOM,BLR,15,0,1,linear_interpolation,7290.29,synthetic estimate (not live data)
+2026-12-04,BOM,BLR,15,0,1,linear_interpolation,7333.43,synthetic estimate (not live data)
+2026-12-05,BOM,BLR,15,0,1,linear_interpolation,7376.57,synthetic estimate (not live data)
+2026-12-06,BOM,BLR,15,0,1,linear_interpolation,7419.71,synthetic estimate (not live data)
+2026-12-07,BOM,BLR,15,0,1,linear_interpolation,7462.86,synthetic estimate (not live data)
+2026-12-08,BOM,BLR,15,36,0,none (real data),,real
+2026-09-20,BOM,BLR,30,0,1,pre_collection_carry_backward,8056.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BOM,BLR,30,0,1,pre_collection_carry_backward,8056.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BOM,BLR,30,0,1,pre_collection_carry_backward,8056.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BOM,BLR,30,0,1,pre_collection_carry_backward,8056.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BOM,BLR,30,0,1,pre_collection_carry_backward,8056.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BOM,BLR,30,0,1,pre_collection_carry_backward,8056.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BOM,BLR,30,0,1,pre_collection_carry_backward,8056.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BOM,BLR,30,39,0,none (real data),,real
+2026-09-28,BOM,BLR,30,0,1,linear_interpolation,8116.00,synthetic estimate (not live data)
+2026-09-29,BOM,BLR,30,0,1,linear_interpolation,8176.00,synthetic estimate (not live data)
+2026-09-30,BOM,BLR,30,0,1,linear_interpolation,8236.00,synthetic estimate (not live data)
+2026-10-01,BOM,BLR,30,0,1,linear_interpolation,8296.00,synthetic estimate (not live data)
+2026-10-02,BOM,BLR,30,0,1,linear_interpolation,8356.00,synthetic estimate (not live data)
+2026-10-03,BOM,BLR,30,0,1,linear_interpolation,8416.00,synthetic estimate (not live data)
+2026-10-04,BOM,BLR,30,44,0,none (real data),,real
+2026-10-05,BOM,BLR,30,44,0,none (real data),,real
+2026-10-06,BOM,BLR,30,44,0,none (real data),,real
+2026-10-07,BOM,BLR,30,0,1,linear_interpolation,9536.12,synthetic estimate (not live data)
+2026-10-08,BOM,BLR,30,0,1,linear_interpolation,9336.25,synthetic estimate (not live data)
+2026-10-09,BOM,BLR,30,0,1,linear_interpolation,9136.38,synthetic estimate (not live data)
+2026-10-10,BOM,BLR,30,30,0,none (real data),,real
+2026-10-11,BOM,BLR,30,0,1,linear_interpolation,9220.42,synthetic estimate (not live data)
+2026-10-12,BOM,BLR,30,0,1,linear_interpolation,9504.33,synthetic estimate (not live data)
+2026-10-13,BOM,BLR,30,0,1,linear_interpolation,9788.25,synthetic estimate (not live data)
+2026-10-14,BOM,BLR,30,0,1,linear_interpolation,10072.17,synthetic estimate (not live data)
+2026-10-15,BOM,BLR,30,0,1,linear_interpolation,10356.08,synthetic estimate (not live data)
+2026-10-16,BOM,BLR,30,22,0,none (real data),,real
+2026-10-17,BOM,BLR,30,25,0,none (real data),,real
+2026-10-18,BOM,BLR,30,41,0,none (real data),,real
+2026-10-19,BOM,BLR,30,32,0,none (real data),,real
+2026-10-20,BOM,BLR,30,18,0,none (real data),,real
+2026-10-21,BOM,BLR,30,31,0,none (real data),,real
+2026-10-22,BOM,BLR,30,0,1,linear_interpolation,8216.00,synthetic estimate (not live data)
+2026-10-23,BOM,BLR,30,42,0,none (real data),,real
+2026-10-24,BOM,BLR,30,36,0,none (real data),,real
+2026-10-25,BOM,BLR,30,45,0,none (real data),,real
+2026-10-26,BOM,BLR,30,41,0,none (real data),,real
+2026-10-27,BOM,BLR,30,0,1,linear_interpolation,7284.00,synthetic estimate (not live data)
+2026-10-28,BOM,BLR,30,0,1,linear_interpolation,7203.00,synthetic estimate (not live data)
+2026-10-29,BOM,BLR,30,0,1,linear_interpolation,7122.00,synthetic estimate (not live data)
+2026-10-30,BOM,BLR,30,0,1,linear_interpolation,7041.00,synthetic estimate (not live data)
+2026-10-31,BOM,BLR,30,0,1,linear_interpolation,6960.00,synthetic estimate (not live data)
+2026-11-01,BOM,BLR,30,41,0,none (real data),,real
+2026-11-02,BOM,BLR,30,0,1,linear_interpolation,6872.75,synthetic estimate (not live data)
+2026-11-03,BOM,BLR,30,0,1,linear_interpolation,6866.50,synthetic estimate (not live data)
+2026-11-04,BOM,BLR,30,0,1,linear_interpolation,6860.25,synthetic estimate (not live data)
+2026-11-05,BOM,BLR,30,0,1,linear_interpolation,6854.00,synthetic estimate (not live data)
+2026-11-06,BOM,BLR,30,0,1,linear_interpolation,6847.75,synthetic estimate (not live data)
+2026-11-07,BOM,BLR,30,0,1,linear_interpolation,6841.50,synthetic estimate (not live data)
+2026-11-08,BOM,BLR,30,0,1,linear_interpolation,6835.25,synthetic estimate (not live data)
+2026-11-09,BOM,BLR,30,0,1,linear_interpolation,6829.00,synthetic estimate (not live data)
+2026-11-10,BOM,BLR,30,0,1,linear_interpolation,6822.75,synthetic estimate (not live data)
+2026-11-11,BOM,BLR,30,0,1,linear_interpolation,6816.50,synthetic estimate (not live data)
+2026-11-12,BOM,BLR,30,0,1,linear_interpolation,6810.25,synthetic estimate (not live data)
+2026-11-13,BOM,BLR,30,0,1,linear_interpolation,6804.00,synthetic estimate (not live data)
+2026-11-14,BOM,BLR,30,0,1,linear_interpolation,6797.75,synthetic estimate (not live data)
+2026-11-15,BOM,BLR,30,0,1,linear_interpolation,6791.50,synthetic estimate (not live data)
+2026-11-16,BOM,BLR,30,0,1,linear_interpolation,6785.25,synthetic estimate (not live data)
+2026-11-17,BOM,BLR,30,36,0,none (real data),,real
+2026-11-18,BOM,BLR,30,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-19,BOM,BLR,30,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-20,BOM,BLR,30,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-21,BOM,BLR,30,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-22,BOM,BLR,30,0,1,linear_interpolation,6779.00,synthetic estimate (not live data)
+2026-11-23,BOM,BLR,30,36,0,none (real data),,real
+2026-11-24,BOM,BLR,30,36,0,none (real data),,real
+2026-11-25,BOM,BLR,30,0,1,linear_interpolation,7088.57,synthetic estimate (not live data)
+2026-11-26,BOM,BLR,30,0,1,linear_interpolation,7036.14,synthetic estimate (not live data)
+2026-11-27,BOM,BLR,30,0,1,linear_interpolation,6983.71,synthetic estimate (not live data)
+2026-11-28,BOM,BLR,30,0,1,linear_interpolation,6931.29,synthetic estimate (not live data)
+2026-11-29,BOM,BLR,30,0,1,linear_interpolation,6878.86,synthetic estimate (not live data)
+2026-11-30,BOM,BLR,30,0,1,linear_interpolation,6826.43,synthetic estimate (not live data)
+2026-12-01,BOM,BLR,30,0,1,linear_interpolation,6774.00,synthetic estimate (not live data)
+2026-12-02,BOM,BLR,30,0,1,linear_interpolation,6721.57,synthetic estimate (not live data)
+2026-12-03,BOM,BLR,30,0,1,linear_interpolation,6669.14,synthetic estimate (not live data)
+2026-12-04,BOM,BLR,30,0,1,linear_interpolation,6616.71,synthetic estimate (not live data)
+2026-12-05,BOM,BLR,30,0,1,linear_interpolation,6564.29,synthetic estimate (not live data)
+2026-12-06,BOM,BLR,30,0,1,linear_interpolation,6511.86,synthetic estimate (not live data)
+2026-12-07,BOM,BLR,30,0,1,linear_interpolation,6459.43,synthetic estimate (not live data)
+2026-12-08,BOM,BLR,30,34,0,none (real data),,real
+2026-09-20,BOM,BLR,45,0,1,pre_collection_carry_backward,8157.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BOM,BLR,45,0,1,pre_collection_carry_backward,8157.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BOM,BLR,45,0,1,pre_collection_carry_backward,8157.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BOM,BLR,45,0,1,pre_collection_carry_backward,8157.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BOM,BLR,45,0,1,pre_collection_carry_backward,8157.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BOM,BLR,45,0,1,pre_collection_carry_backward,8157.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BOM,BLR,45,0,1,pre_collection_carry_backward,8157.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BOM,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-09-28,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-09-29,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-09-30,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-01,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-02,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-03,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-04,BOM,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-05,BOM,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-06,BOM,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-07,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-08,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-09,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-10,BOM,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-11,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-12,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-13,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-14,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-15,BOM,BLR,45,0,1,nearest_carry_backward,8157.00,synthetic estimate (not live data)
+2026-10-16,BOM,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-17,BOM,BLR,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-18,BOM,BLR,45,29,0,none (real data),,real
+2026-10-19,BOM,BLR,45,26,0,none (real data),,real
+2026-10-20,BOM,BLR,45,25,0,none (real data),,real
+2026-10-21,BOM,BLR,45,31,0,none (real data),,real
+2026-10-22,BOM,BLR,45,0,1,linear_interpolation,8273.00,synthetic estimate (not live data)
+2026-10-23,BOM,BLR,45,38,0,none (real data),,real
+2026-10-24,BOM,BLR,45,40,0,none (real data),,real
+2026-10-25,BOM,BLR,45,51,0,none (real data),,real
+2026-10-26,BOM,BLR,45,44,0,none (real data),,real
+2026-10-27,BOM,BLR,45,0,1,linear_interpolation,7221.92,synthetic estimate (not live data)
+2026-10-28,BOM,BLR,45,0,1,linear_interpolation,7153.33,synthetic estimate (not live data)
+2026-10-29,BOM,BLR,45,0,1,linear_interpolation,7084.75,synthetic estimate (not live data)
+2026-10-30,BOM,BLR,45,0,1,linear_interpolation,7016.17,synthetic estimate (not live data)
+2026-10-31,BOM,BLR,45,0,1,linear_interpolation,6947.58,synthetic estimate (not live data)
+2026-11-01,BOM,BLR,45,38,0,none (real data),,real
+2026-11-02,BOM,BLR,45,0,1,linear_interpolation,6867.66,synthetic estimate (not live data)
+2026-11-03,BOM,BLR,45,0,1,linear_interpolation,6856.31,synthetic estimate (not live data)
+2026-11-04,BOM,BLR,45,0,1,linear_interpolation,6844.97,synthetic estimate (not live data)
+2026-11-05,BOM,BLR,45,0,1,linear_interpolation,6833.62,synthetic estimate (not live data)
+2026-11-06,BOM,BLR,45,0,1,linear_interpolation,6822.28,synthetic estimate (not live data)
+2026-11-07,BOM,BLR,45,0,1,linear_interpolation,6810.94,synthetic estimate (not live data)
+2026-11-08,BOM,BLR,45,0,1,linear_interpolation,6799.59,synthetic estimate (not live data)
+2026-11-09,BOM,BLR,45,0,1,linear_interpolation,6788.25,synthetic estimate (not live data)
+2026-11-10,BOM,BLR,45,0,1,linear_interpolation,6776.91,synthetic estimate (not live data)
+2026-11-11,BOM,BLR,45,0,1,linear_interpolation,6765.56,synthetic estimate (not live data)
+2026-11-12,BOM,BLR,45,0,1,linear_interpolation,6754.22,synthetic estimate (not live data)
+2026-11-13,BOM,BLR,45,0,1,linear_interpolation,6742.88,synthetic estimate (not live data)
+2026-11-14,BOM,BLR,45,0,1,linear_interpolation,6731.53,synthetic estimate (not live data)
+2026-11-15,BOM,BLR,45,0,1,linear_interpolation,6720.19,synthetic estimate (not live data)
+2026-11-16,BOM,BLR,45,0,1,linear_interpolation,6708.84,synthetic estimate (not live data)
+2026-11-17,BOM,BLR,45,36,0,none (real data),,real
+2026-11-18,BOM,BLR,45,0,1,linear_interpolation,6644.25,synthetic estimate (not live data)
+2026-11-19,BOM,BLR,45,0,1,linear_interpolation,6591.00,synthetic estimate (not live data)
+2026-11-20,BOM,BLR,45,0,1,linear_interpolation,6537.75,synthetic estimate (not live data)
+2026-11-21,BOM,BLR,45,0,1,linear_interpolation,6484.50,synthetic estimate (not live data)
+2026-11-22,BOM,BLR,45,0,1,linear_interpolation,6431.25,synthetic estimate (not live data)
+2026-11-23,BOM,BLR,45,43,0,none (real data),,real
+2026-11-24,BOM,BLR,45,36,0,none (real data),,real
+2026-11-25,BOM,BLR,45,0,1,linear_interpolation,6652.61,synthetic estimate (not live data)
+2026-11-26,BOM,BLR,45,0,1,linear_interpolation,6633.71,synthetic estimate (not live data)
+2026-11-27,BOM,BLR,45,0,1,linear_interpolation,6614.82,synthetic estimate (not live data)
+2026-11-28,BOM,BLR,45,0,1,linear_interpolation,6595.93,synthetic estimate (not live data)
+2026-11-29,BOM,BLR,45,0,1,linear_interpolation,6577.04,synthetic estimate (not live data)
+2026-11-30,BOM,BLR,45,0,1,linear_interpolation,6558.14,synthetic estimate (not live data)
+2026-12-01,BOM,BLR,45,0,1,linear_interpolation,6539.25,synthetic estimate (not live data)
+2026-12-02,BOM,BLR,45,0,1,linear_interpolation,6520.36,synthetic estimate (not live data)
+2026-12-03,BOM,BLR,45,0,1,linear_interpolation,6501.46,synthetic estimate (not live data)
+2026-12-04,BOM,BLR,45,0,1,linear_interpolation,6482.57,synthetic estimate (not live data)
+2026-12-05,BOM,BLR,45,0,1,linear_interpolation,6463.68,synthetic estimate (not live data)
+2026-12-06,BOM,BLR,45,0,1,linear_interpolation,6444.79,synthetic estimate (not live data)
+2026-12-07,BOM,BLR,45,0,1,linear_interpolation,6425.89,synthetic estimate (not live data)
+2026-12-08,BOM,BLR,45,32,0,none (real data),,real
+2026-09-20,DEL,CCU,1,0,1,pre_collection_carry_backward,8866.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,CCU,1,0,1,pre_collection_carry_backward,8866.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,CCU,1,0,1,pre_collection_carry_backward,8866.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,CCU,1,0,1,pre_collection_carry_backward,8866.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,CCU,1,0,1,pre_collection_carry_backward,8866.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,CCU,1,0,1,pre_collection_carry_backward,8866.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,CCU,1,0,1,pre_collection_carry_backward,8866.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,CCU,1,25,0,none (real data),,real
+2026-09-28,DEL,CCU,1,0,1,linear_interpolation,8874.29,synthetic estimate (not live data)
+2026-09-29,DEL,CCU,1,0,1,linear_interpolation,8882.57,synthetic estimate (not live data)
+2026-09-30,DEL,CCU,1,0,1,linear_interpolation,8890.86,synthetic estimate (not live data)
+2026-10-01,DEL,CCU,1,0,1,linear_interpolation,8899.14,synthetic estimate (not live data)
+2026-10-02,DEL,CCU,1,0,1,linear_interpolation,8907.43,synthetic estimate (not live data)
+2026-10-03,DEL,CCU,1,0,1,linear_interpolation,8915.71,synthetic estimate (not live data)
+2026-10-04,DEL,CCU,1,23,0,none (real data),,real
+2026-10-05,DEL,CCU,1,24,0,none (real data),,real
+2026-10-06,DEL,CCU,1,26,0,none (real data),,real
+2026-10-07,DEL,CCU,1,0,1,linear_interpolation,9300.62,synthetic estimate (not live data)
+2026-10-08,DEL,CCU,1,0,1,linear_interpolation,9420.25,synthetic estimate (not live data)
+2026-10-09,DEL,CCU,1,0,1,linear_interpolation,9539.88,synthetic estimate (not live data)
+2026-10-10,DEL,CCU,1,16,0,none (real data),,real
+2026-10-11,DEL,CCU,1,0,1,linear_interpolation,9754.08,synthetic estimate (not live data)
+2026-10-12,DEL,CCU,1,0,1,linear_interpolation,9848.67,synthetic estimate (not live data)
+2026-10-13,DEL,CCU,1,0,1,linear_interpolation,9943.25,synthetic estimate (not live data)
+2026-10-14,DEL,CCU,1,0,1,linear_interpolation,10037.83,synthetic estimate (not live data)
+2026-10-15,DEL,CCU,1,0,1,linear_interpolation,10132.42,synthetic estimate (not live data)
+2026-10-16,DEL,CCU,1,17,0,none (real data),,real
+2026-10-17,DEL,CCU,1,15,0,none (real data),,real
+2026-10-18,DEL,CCU,1,20,0,none (real data),,real
+2026-10-19,DEL,CCU,1,15,0,none (real data),,real
+2026-10-20,DEL,CCU,1,15,0,none (real data),,real
+2026-10-21,DEL,CCU,1,28,0,none (real data),,real
+2026-10-22,DEL,CCU,1,0,1,linear_interpolation,11816.25,synthetic estimate (not live data)
+2026-10-23,DEL,CCU,1,26,0,none (real data),,real
+2026-10-24,DEL,CCU,1,22,0,none (real data),,real
+2026-10-25,DEL,CCU,1,57,0,none (real data),,real
+2026-10-26,DEL,CCU,1,46,0,none (real data),,real
+2026-10-27,DEL,CCU,1,0,1,linear_interpolation,12293.17,synthetic estimate (not live data)
+2026-10-28,DEL,CCU,1,0,1,linear_interpolation,11897.33,synthetic estimate (not live data)
+2026-10-29,DEL,CCU,1,0,1,linear_interpolation,11501.50,synthetic estimate (not live data)
+2026-10-30,DEL,CCU,1,0,1,linear_interpolation,11105.67,synthetic estimate (not live data)
+2026-10-31,DEL,CCU,1,0,1,linear_interpolation,10709.83,synthetic estimate (not live data)
+2026-11-01,DEL,CCU,1,33,0,none (real data),,real
+2026-11-02,DEL,CCU,1,0,1,linear_interpolation,10323.94,synthetic estimate (not live data)
+2026-11-03,DEL,CCU,1,0,1,linear_interpolation,10333.88,synthetic estimate (not live data)
+2026-11-04,DEL,CCU,1,0,1,linear_interpolation,10343.81,synthetic estimate (not live data)
+2026-11-05,DEL,CCU,1,0,1,linear_interpolation,10353.75,synthetic estimate (not live data)
+2026-11-06,DEL,CCU,1,0,1,linear_interpolation,10363.69,synthetic estimate (not live data)
+2026-11-07,DEL,CCU,1,0,1,linear_interpolation,10373.62,synthetic estimate (not live data)
+2026-11-08,DEL,CCU,1,0,1,linear_interpolation,10383.56,synthetic estimate (not live data)
+2026-11-09,DEL,CCU,1,0,1,linear_interpolation,10393.50,synthetic estimate (not live data)
+2026-11-10,DEL,CCU,1,0,1,linear_interpolation,10403.44,synthetic estimate (not live data)
+2026-11-11,DEL,CCU,1,0,1,linear_interpolation,10413.38,synthetic estimate (not live data)
+2026-11-12,DEL,CCU,1,0,1,linear_interpolation,10423.31,synthetic estimate (not live data)
+2026-11-13,DEL,CCU,1,0,1,linear_interpolation,10433.25,synthetic estimate (not live data)
+2026-11-14,DEL,CCU,1,0,1,linear_interpolation,10443.19,synthetic estimate (not live data)
+2026-11-15,DEL,CCU,1,0,1,linear_interpolation,10453.12,synthetic estimate (not live data)
+2026-11-16,DEL,CCU,1,0,1,linear_interpolation,10463.06,synthetic estimate (not live data)
+2026-11-17,DEL,CCU,1,37,0,none (real data),,real
+2026-11-18,DEL,CCU,1,0,1,linear_interpolation,10517.17,synthetic estimate (not live data)
+2026-11-19,DEL,CCU,1,0,1,linear_interpolation,10561.33,synthetic estimate (not live data)
+2026-11-20,DEL,CCU,1,0,1,linear_interpolation,10605.50,synthetic estimate (not live data)
+2026-11-21,DEL,CCU,1,0,1,linear_interpolation,10649.67,synthetic estimate (not live data)
+2026-11-22,DEL,CCU,1,0,1,linear_interpolation,10693.83,synthetic estimate (not live data)
+2026-11-23,DEL,CCU,1,24,0,none (real data),,real
+2026-11-24,DEL,CCU,1,21,0,none (real data),,real
+2026-11-25,DEL,CCU,1,0,1,linear_interpolation,12482.00,synthetic estimate (not live data)
+2026-11-26,DEL,CCU,1,0,1,linear_interpolation,12679.00,synthetic estimate (not live data)
+2026-11-27,DEL,CCU,1,0,1,linear_interpolation,12876.00,synthetic estimate (not live data)
+2026-11-28,DEL,CCU,1,0,1,linear_interpolation,13073.00,synthetic estimate (not live data)
+2026-11-29,DEL,CCU,1,0,1,linear_interpolation,13270.00,synthetic estimate (not live data)
+2026-11-30,DEL,CCU,1,0,1,linear_interpolation,13467.00,synthetic estimate (not live data)
+2026-12-01,DEL,CCU,1,0,1,linear_interpolation,13664.00,synthetic estimate (not live data)
+2026-12-02,DEL,CCU,1,0,1,linear_interpolation,13861.00,synthetic estimate (not live data)
+2026-12-03,DEL,CCU,1,0,1,linear_interpolation,14058.00,synthetic estimate (not live data)
+2026-12-04,DEL,CCU,1,0,1,linear_interpolation,14255.00,synthetic estimate (not live data)
+2026-12-05,DEL,CCU,1,0,1,linear_interpolation,14452.00,synthetic estimate (not live data)
+2026-12-06,DEL,CCU,1,0,1,linear_interpolation,14649.00,synthetic estimate (not live data)
+2026-12-07,DEL,CCU,1,0,1,linear_interpolation,14846.00,synthetic estimate (not live data)
+2026-12-08,DEL,CCU,1,24,0,none (real data),,real
+2026-09-20,DEL,CCU,7,0,1,pre_collection_carry_backward,8866.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,CCU,7,0,1,pre_collection_carry_backward,8866.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,CCU,7,0,1,pre_collection_carry_backward,8866.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,CCU,7,0,1,pre_collection_carry_backward,8866.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,CCU,7,0,1,pre_collection_carry_backward,8866.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,CCU,7,0,1,pre_collection_carry_backward,8866.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,CCU,7,0,1,pre_collection_carry_backward,8866.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,CCU,7,32,0,none (real data),,real
+2026-09-28,DEL,CCU,7,0,1,linear_interpolation,9181.43,synthetic estimate (not live data)
+2026-09-29,DEL,CCU,7,0,1,linear_interpolation,9496.36,synthetic estimate (not live data)
+2026-09-30,DEL,CCU,7,0,1,linear_interpolation,9811.29,synthetic estimate (not live data)
+2026-10-01,DEL,CCU,7,0,1,linear_interpolation,10126.21,synthetic estimate (not live data)
+2026-10-02,DEL,CCU,7,0,1,linear_interpolation,10441.14,synthetic estimate (not live data)
+2026-10-03,DEL,CCU,7,0,1,linear_interpolation,10756.07,synthetic estimate (not live data)
+2026-10-04,DEL,CCU,7,25,0,none (real data),,real
+2026-10-05,DEL,CCU,7,25,0,none (real data),,real
+2026-10-06,DEL,CCU,7,25,0,none (real data),,real
+2026-10-07,DEL,CCU,7,0,1,linear_interpolation,10817.00,synthetic estimate (not live data)
+2026-10-08,DEL,CCU,7,0,1,linear_interpolation,12190.00,synthetic estimate (not live data)
+2026-10-09,DEL,CCU,7,0,1,linear_interpolation,13563.00,synthetic estimate (not live data)
+2026-10-10,DEL,CCU,7,18,0,none (real data),,real
+2026-10-11,DEL,CCU,7,0,1,linear_interpolation,14335.92,synthetic estimate (not live data)
+2026-10-12,DEL,CCU,7,0,1,linear_interpolation,13735.83,synthetic estimate (not live data)
+2026-10-13,DEL,CCU,7,0,1,linear_interpolation,13135.75,synthetic estimate (not live data)
+2026-10-14,DEL,CCU,7,0,1,linear_interpolation,12535.67,synthetic estimate (not live data)
+2026-10-15,DEL,CCU,7,0,1,linear_interpolation,11935.58,synthetic estimate (not live data)
+2026-10-16,DEL,CCU,7,18,0,none (real data),,real
+2026-10-17,DEL,CCU,7,14,0,none (real data),,real
+2026-10-18,DEL,CCU,7,21,0,none (real data),,real
+2026-10-19,DEL,CCU,7,15,0,none (real data),,real
+2026-10-20,DEL,CCU,7,14,0,none (real data),,real
+2026-10-21,DEL,CCU,7,19,0,none (real data),,real
+2026-10-22,DEL,CCU,7,0,1,linear_interpolation,9739.25,synthetic estimate (not live data)
+2026-10-23,DEL,CCU,7,24,0,none (real data),,real
+2026-10-24,DEL,CCU,7,25,0,none (real data),,real
+2026-10-25,DEL,CCU,7,41,0,none (real data),,real
+2026-10-26,DEL,CCU,7,42,0,none (real data),,real
+2026-10-27,DEL,CCU,7,0,1,linear_interpolation,9716.92,synthetic estimate (not live data)
+2026-10-28,DEL,CCU,7,0,1,linear_interpolation,9835.33,synthetic estimate (not live data)
+2026-10-29,DEL,CCU,7,0,1,linear_interpolation,9953.75,synthetic estimate (not live data)
+2026-10-30,DEL,CCU,7,0,1,linear_interpolation,10072.17,synthetic estimate (not live data)
+2026-10-31,DEL,CCU,7,0,1,linear_interpolation,10190.58,synthetic estimate (not live data)
+2026-11-01,DEL,CCU,7,26,0,none (real data),,real
+2026-11-02,DEL,CCU,7,0,1,linear_interpolation,10293.69,synthetic estimate (not live data)
+2026-11-03,DEL,CCU,7,0,1,linear_interpolation,10278.38,synthetic estimate (not live data)
+2026-11-04,DEL,CCU,7,0,1,linear_interpolation,10263.06,synthetic estimate (not live data)
+2026-11-05,DEL,CCU,7,0,1,linear_interpolation,10247.75,synthetic estimate (not live data)
+2026-11-06,DEL,CCU,7,0,1,linear_interpolation,10232.44,synthetic estimate (not live data)
+2026-11-07,DEL,CCU,7,0,1,linear_interpolation,10217.12,synthetic estimate (not live data)
+2026-11-08,DEL,CCU,7,0,1,linear_interpolation,10201.81,synthetic estimate (not live data)
+2026-11-09,DEL,CCU,7,0,1,linear_interpolation,10186.50,synthetic estimate (not live data)
+2026-11-10,DEL,CCU,7,0,1,linear_interpolation,10171.19,synthetic estimate (not live data)
+2026-11-11,DEL,CCU,7,0,1,linear_interpolation,10155.88,synthetic estimate (not live data)
+2026-11-12,DEL,CCU,7,0,1,linear_interpolation,10140.56,synthetic estimate (not live data)
+2026-11-13,DEL,CCU,7,0,1,linear_interpolation,10125.25,synthetic estimate (not live data)
+2026-11-14,DEL,CCU,7,0,1,linear_interpolation,10109.94,synthetic estimate (not live data)
+2026-11-15,DEL,CCU,7,0,1,linear_interpolation,10094.62,synthetic estimate (not live data)
+2026-11-16,DEL,CCU,7,0,1,linear_interpolation,10079.31,synthetic estimate (not live data)
+2026-11-17,DEL,CCU,7,35,0,none (real data),,real
+2026-11-18,DEL,CCU,7,0,1,linear_interpolation,10045.00,synthetic estimate (not live data)
+2026-11-19,DEL,CCU,7,0,1,linear_interpolation,10026.00,synthetic estimate (not live data)
+2026-11-20,DEL,CCU,7,0,1,linear_interpolation,10007.00,synthetic estimate (not live data)
+2026-11-21,DEL,CCU,7,0,1,linear_interpolation,9988.00,synthetic estimate (not live data)
+2026-11-22,DEL,CCU,7,0,1,linear_interpolation,9969.00,synthetic estimate (not live data)
+2026-11-23,DEL,CCU,7,29,0,none (real data),,real
+2026-11-24,DEL,CCU,7,28,0,none (real data),,real
+2026-11-25,DEL,CCU,7,0,1,linear_interpolation,10070.36,synthetic estimate (not live data)
+2026-11-26,DEL,CCU,7,0,1,linear_interpolation,10121.71,synthetic estimate (not live data)
+2026-11-27,DEL,CCU,7,0,1,linear_interpolation,10173.07,synthetic estimate (not live data)
+2026-11-28,DEL,CCU,7,0,1,linear_interpolation,10224.43,synthetic estimate (not live data)
+2026-11-29,DEL,CCU,7,0,1,linear_interpolation,10275.79,synthetic estimate (not live data)
+2026-11-30,DEL,CCU,7,0,1,linear_interpolation,10327.14,synthetic estimate (not live data)
+2026-12-01,DEL,CCU,7,0,1,linear_interpolation,10378.50,synthetic estimate (not live data)
+2026-12-02,DEL,CCU,7,0,1,linear_interpolation,10429.86,synthetic estimate (not live data)
+2026-12-03,DEL,CCU,7,0,1,linear_interpolation,10481.21,synthetic estimate (not live data)
+2026-12-04,DEL,CCU,7,0,1,linear_interpolation,10532.57,synthetic estimate (not live data)
+2026-12-05,DEL,CCU,7,0,1,linear_interpolation,10583.93,synthetic estimate (not live data)
+2026-12-06,DEL,CCU,7,0,1,linear_interpolation,10635.29,synthetic estimate (not live data)
+2026-12-07,DEL,CCU,7,0,1,linear_interpolation,10686.64,synthetic estimate (not live data)
+2026-12-08,DEL,CCU,7,24,0,none (real data),,real
+2026-09-20,DEL,CCU,15,0,1,pre_collection_carry_backward,9223.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,CCU,15,0,1,pre_collection_carry_backward,9223.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,CCU,15,0,1,pre_collection_carry_backward,9223.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,CCU,15,0,1,pre_collection_carry_backward,9223.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,CCU,15,0,1,pre_collection_carry_backward,9223.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,CCU,15,0,1,pre_collection_carry_backward,9223.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,CCU,15,0,1,pre_collection_carry_backward,9223.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,CCU,15,26,0,none (real data),,real
+2026-09-28,DEL,CCU,15,0,1,linear_interpolation,9247.29,synthetic estimate (not live data)
+2026-09-29,DEL,CCU,15,0,1,linear_interpolation,9271.07,synthetic estimate (not live data)
+2026-09-30,DEL,CCU,15,0,1,linear_interpolation,9294.86,synthetic estimate (not live data)
+2026-10-01,DEL,CCU,15,0,1,linear_interpolation,9318.64,synthetic estimate (not live data)
+2026-10-02,DEL,CCU,15,0,1,linear_interpolation,9342.43,synthetic estimate (not live data)
+2026-10-03,DEL,CCU,15,0,1,linear_interpolation,9366.21,synthetic estimate (not live data)
+2026-10-04,DEL,CCU,15,25,0,none (real data),,real
+2026-10-05,DEL,CCU,15,26,0,none (real data),,real
+2026-10-06,DEL,CCU,15,29,0,none (real data),,real
+2026-10-07,DEL,CCU,15,0,1,linear_interpolation,13369.25,synthetic estimate (not live data)
+2026-10-08,DEL,CCU,15,0,1,linear_interpolation,15655.50,synthetic estimate (not live data)
+2026-10-09,DEL,CCU,15,0,1,linear_interpolation,17941.75,synthetic estimate (not live data)
+2026-10-10,DEL,CCU,15,17,0,none (real data),,real
+2026-10-11,DEL,CCU,15,0,1,linear_interpolation,18822.33,synthetic estimate (not live data)
+2026-10-12,DEL,CCU,15,0,1,linear_interpolation,17416.67,synthetic estimate (not live data)
+2026-10-13,DEL,CCU,15,0,1,linear_interpolation,16011.00,synthetic estimate (not live data)
+2026-10-14,DEL,CCU,15,0,1,linear_interpolation,14605.33,synthetic estimate (not live data)
+2026-10-15,DEL,CCU,15,0,1,linear_interpolation,13199.67,synthetic estimate (not live data)
+2026-10-16,DEL,CCU,15,12,0,none (real data),,real
+2026-10-17,DEL,CCU,15,14,0,none (real data),,real
+2026-10-18,DEL,CCU,15,14,0,none (real data),,real
+2026-10-19,DEL,CCU,15,11,0,none (real data),,real
+2026-10-20,DEL,CCU,15,12,0,none (real data),,real
+2026-10-21,DEL,CCU,15,16,0,none (real data),,real
+2026-10-22,DEL,CCU,15,0,1,linear_interpolation,12672.00,synthetic estimate (not live data)
+2026-10-23,DEL,CCU,15,28,0,none (real data),,real
+2026-10-24,DEL,CCU,15,21,0,none (real data),,real
+2026-10-25,DEL,CCU,15,30,0,none (real data),,real
+2026-10-26,DEL,CCU,15,35,0,none (real data),,real
+2026-10-27,DEL,CCU,15,0,1,linear_interpolation,9484.50,synthetic estimate (not live data)
+2026-10-28,DEL,CCU,15,0,1,linear_interpolation,9745.00,synthetic estimate (not live data)
+2026-10-29,DEL,CCU,15,0,1,linear_interpolation,10005.50,synthetic estimate (not live data)
+2026-10-30,DEL,CCU,15,0,1,linear_interpolation,10266.00,synthetic estimate (not live data)
+2026-10-31,DEL,CCU,15,0,1,linear_interpolation,10526.50,synthetic estimate (not live data)
+2026-11-01,DEL,CCU,15,24,0,none (real data),,real
+2026-11-02,DEL,CCU,15,0,1,linear_interpolation,10734.69,synthetic estimate (not live data)
+2026-11-03,DEL,CCU,15,0,1,linear_interpolation,10682.38,synthetic estimate (not live data)
+2026-11-04,DEL,CCU,15,0,1,linear_interpolation,10630.06,synthetic estimate (not live data)
+2026-11-05,DEL,CCU,15,0,1,linear_interpolation,10577.75,synthetic estimate (not live data)
+2026-11-06,DEL,CCU,15,0,1,linear_interpolation,10525.44,synthetic estimate (not live data)
+2026-11-07,DEL,CCU,15,0,1,linear_interpolation,10473.12,synthetic estimate (not live data)
+2026-11-08,DEL,CCU,15,0,1,linear_interpolation,10420.81,synthetic estimate (not live data)
+2026-11-09,DEL,CCU,15,0,1,linear_interpolation,10368.50,synthetic estimate (not live data)
+2026-11-10,DEL,CCU,15,0,1,linear_interpolation,10316.19,synthetic estimate (not live data)
+2026-11-11,DEL,CCU,15,0,1,linear_interpolation,10263.88,synthetic estimate (not live data)
+2026-11-12,DEL,CCU,15,0,1,linear_interpolation,10211.56,synthetic estimate (not live data)
+2026-11-13,DEL,CCU,15,0,1,linear_interpolation,10159.25,synthetic estimate (not live data)
+2026-11-14,DEL,CCU,15,0,1,linear_interpolation,10106.94,synthetic estimate (not live data)
+2026-11-15,DEL,CCU,15,0,1,linear_interpolation,10054.62,synthetic estimate (not live data)
+2026-11-16,DEL,CCU,15,0,1,linear_interpolation,10002.31,synthetic estimate (not live data)
+2026-11-17,DEL,CCU,15,30,0,none (real data),,real
+2026-11-18,DEL,CCU,15,0,1,linear_interpolation,9969.00,synthetic estimate (not live data)
+2026-11-19,DEL,CCU,15,0,1,linear_interpolation,9988.00,synthetic estimate (not live data)
+2026-11-20,DEL,CCU,15,0,1,linear_interpolation,10007.00,synthetic estimate (not live data)
+2026-11-21,DEL,CCU,15,0,1,linear_interpolation,10026.00,synthetic estimate (not live data)
+2026-11-22,DEL,CCU,15,0,1,linear_interpolation,10045.00,synthetic estimate (not live data)
+2026-11-23,DEL,CCU,15,26,0,none (real data),,real
+2026-11-24,DEL,CCU,15,29,0,none (real data),,real
+2026-11-25,DEL,CCU,15,0,1,linear_interpolation,10154.32,synthetic estimate (not live data)
+2026-11-26,DEL,CCU,15,0,1,linear_interpolation,10334.64,synthetic estimate (not live data)
+2026-11-27,DEL,CCU,15,0,1,linear_interpolation,10514.96,synthetic estimate (not live data)
+2026-11-28,DEL,CCU,15,0,1,linear_interpolation,10695.29,synthetic estimate (not live data)
+2026-11-29,DEL,CCU,15,0,1,linear_interpolation,10875.61,synthetic estimate (not live data)
+2026-11-30,DEL,CCU,15,0,1,linear_interpolation,11055.93,synthetic estimate (not live data)
+2026-12-01,DEL,CCU,15,0,1,linear_interpolation,11236.25,synthetic estimate (not live data)
+2026-12-02,DEL,CCU,15,0,1,linear_interpolation,11416.57,synthetic estimate (not live data)
+2026-12-03,DEL,CCU,15,0,1,linear_interpolation,11596.89,synthetic estimate (not live data)
+2026-12-04,DEL,CCU,15,0,1,linear_interpolation,11777.21,synthetic estimate (not live data)
+2026-12-05,DEL,CCU,15,0,1,linear_interpolation,11957.54,synthetic estimate (not live data)
+2026-12-06,DEL,CCU,15,0,1,linear_interpolation,12137.86,synthetic estimate (not live data)
+2026-12-07,DEL,CCU,15,0,1,linear_interpolation,12318.18,synthetic estimate (not live data)
+2026-12-08,DEL,CCU,15,22,0,none (real data),,real
+2026-09-20,DEL,CCU,30,0,1,pre_collection_carry_backward,13381.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,CCU,30,0,1,pre_collection_carry_backward,13381.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,CCU,30,0,1,pre_collection_carry_backward,13381.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,CCU,30,0,1,pre_collection_carry_backward,13381.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,CCU,30,0,1,pre_collection_carry_backward,13381.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,CCU,30,0,1,pre_collection_carry_backward,13381.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,CCU,30,0,1,pre_collection_carry_backward,13381.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,CCU,30,35,0,none (real data),,real
+2026-09-28,DEL,CCU,30,0,1,linear_interpolation,12961.00,synthetic estimate (not live data)
+2026-09-29,DEL,CCU,30,0,1,linear_interpolation,12541.00,synthetic estimate (not live data)
+2026-09-30,DEL,CCU,30,0,1,linear_interpolation,12121.00,synthetic estimate (not live data)
+2026-10-01,DEL,CCU,30,0,1,linear_interpolation,11701.00,synthetic estimate (not live data)
+2026-10-02,DEL,CCU,30,0,1,linear_interpolation,11281.00,synthetic estimate (not live data)
+2026-10-03,DEL,CCU,30,0,1,linear_interpolation,10861.00,synthetic estimate (not live data)
+2026-10-04,DEL,CCU,30,23,0,none (real data),,real
+2026-10-05,DEL,CCU,30,24,0,none (real data),,real
+2026-10-06,DEL,CCU,30,25,0,none (real data),,real
+2026-10-07,DEL,CCU,30,0,1,linear_interpolation,13208.00,synthetic estimate (not live data)
+2026-10-08,DEL,CCU,30,0,1,linear_interpolation,12720.00,synthetic estimate (not live data)
+2026-10-09,DEL,CCU,30,0,1,linear_interpolation,12232.00,synthetic estimate (not live data)
+2026-10-10,DEL,CCU,30,12,0,none (real data),,real
+2026-10-11,DEL,CCU,30,0,1,linear_interpolation,11769.83,synthetic estimate (not live data)
+2026-10-12,DEL,CCU,30,0,1,linear_interpolation,11795.67,synthetic estimate (not live data)
+2026-10-13,DEL,CCU,30,0,1,linear_interpolation,11821.50,synthetic estimate (not live data)
+2026-10-14,DEL,CCU,30,0,1,linear_interpolation,11847.33,synthetic estimate (not live data)
+2026-10-15,DEL,CCU,30,0,1,linear_interpolation,11873.17,synthetic estimate (not live data)
+2026-10-16,DEL,CCU,30,12,0,none (real data),,real
+2026-10-17,DEL,CCU,30,11,0,none (real data),,real
+2026-10-18,DEL,CCU,30,11,0,none (real data),,real
+2026-10-19,DEL,CCU,30,12,0,none (real data),,real
+2026-10-20,DEL,CCU,30,11,0,none (real data),,real
+2026-10-21,DEL,CCU,30,14,0,none (real data),,real
+2026-10-22,DEL,CCU,30,0,1,linear_interpolation,9801.25,synthetic estimate (not live data)
+2026-10-23,DEL,CCU,30,23,0,none (real data),,real
+2026-10-24,DEL,CCU,30,24,0,none (real data),,real
+2026-10-25,DEL,CCU,30,26,0,none (real data),,real
+2026-10-26,DEL,CCU,30,27,0,none (real data),,real
+2026-10-27,DEL,CCU,30,0,1,linear_interpolation,9602.33,synthetic estimate (not live data)
+2026-10-28,DEL,CCU,30,0,1,linear_interpolation,9681.67,synthetic estimate (not live data)
+2026-10-29,DEL,CCU,30,0,1,linear_interpolation,9761.00,synthetic estimate (not live data)
+2026-10-30,DEL,CCU,30,0,1,linear_interpolation,9840.33,synthetic estimate (not live data)
+2026-10-31,DEL,CCU,30,0,1,linear_interpolation,9919.67,synthetic estimate (not live data)
+2026-11-01,DEL,CCU,30,29,0,none (real data),,real
+2026-11-02,DEL,CCU,30,0,1,linear_interpolation,9993.56,synthetic estimate (not live data)
+2026-11-03,DEL,CCU,30,0,1,linear_interpolation,9988.12,synthetic estimate (not live data)
+2026-11-04,DEL,CCU,30,0,1,linear_interpolation,9982.69,synthetic estimate (not live data)
+2026-11-05,DEL,CCU,30,0,1,linear_interpolation,9977.25,synthetic estimate (not live data)
+2026-11-06,DEL,CCU,30,0,1,linear_interpolation,9971.81,synthetic estimate (not live data)
+2026-11-07,DEL,CCU,30,0,1,linear_interpolation,9966.38,synthetic estimate (not live data)
+2026-11-08,DEL,CCU,30,0,1,linear_interpolation,9960.94,synthetic estimate (not live data)
+2026-11-09,DEL,CCU,30,0,1,linear_interpolation,9955.50,synthetic estimate (not live data)
+2026-11-10,DEL,CCU,30,0,1,linear_interpolation,9950.06,synthetic estimate (not live data)
+2026-11-11,DEL,CCU,30,0,1,linear_interpolation,9944.62,synthetic estimate (not live data)
+2026-11-12,DEL,CCU,30,0,1,linear_interpolation,9939.19,synthetic estimate (not live data)
+2026-11-13,DEL,CCU,30,0,1,linear_interpolation,9933.75,synthetic estimate (not live data)
+2026-11-14,DEL,CCU,30,0,1,linear_interpolation,9928.31,synthetic estimate (not live data)
+2026-11-15,DEL,CCU,30,0,1,linear_interpolation,9922.88,synthetic estimate (not live data)
+2026-11-16,DEL,CCU,30,0,1,linear_interpolation,9917.44,synthetic estimate (not live data)
+2026-11-17,DEL,CCU,30,26,0,none (real data),,real
+2026-11-18,DEL,CCU,30,0,1,linear_interpolation,10015.17,synthetic estimate (not live data)
+2026-11-19,DEL,CCU,30,0,1,linear_interpolation,10118.33,synthetic estimate (not live data)
+2026-11-20,DEL,CCU,30,0,1,linear_interpolation,10221.50,synthetic estimate (not live data)
+2026-11-21,DEL,CCU,30,0,1,linear_interpolation,10324.67,synthetic estimate (not live data)
+2026-11-22,DEL,CCU,30,0,1,linear_interpolation,10427.83,synthetic estimate (not live data)
+2026-11-23,DEL,CCU,30,24,0,none (real data),,real
+2026-11-24,DEL,CCU,30,24,0,none (real data),,real
+2026-11-25,DEL,CCU,30,0,1,linear_interpolation,10813.43,synthetic estimate (not live data)
+2026-11-26,DEL,CCU,30,0,1,linear_interpolation,10726.86,synthetic estimate (not live data)
+2026-11-27,DEL,CCU,30,0,1,linear_interpolation,10640.29,synthetic estimate (not live data)
+2026-11-28,DEL,CCU,30,0,1,linear_interpolation,10553.71,synthetic estimate (not live data)
+2026-11-29,DEL,CCU,30,0,1,linear_interpolation,10467.14,synthetic estimate (not live data)
+2026-11-30,DEL,CCU,30,0,1,linear_interpolation,10380.57,synthetic estimate (not live data)
+2026-12-01,DEL,CCU,30,0,1,linear_interpolation,10294.00,synthetic estimate (not live data)
+2026-12-02,DEL,CCU,30,0,1,linear_interpolation,10207.43,synthetic estimate (not live data)
+2026-12-03,DEL,CCU,30,0,1,linear_interpolation,10120.86,synthetic estimate (not live data)
+2026-12-04,DEL,CCU,30,0,1,linear_interpolation,10034.29,synthetic estimate (not live data)
+2026-12-05,DEL,CCU,30,0,1,linear_interpolation,9947.71,synthetic estimate (not live data)
+2026-12-06,DEL,CCU,30,0,1,linear_interpolation,9861.14,synthetic estimate (not live data)
+2026-12-07,DEL,CCU,30,0,1,linear_interpolation,9774.57,synthetic estimate (not live data)
+2026-12-08,DEL,CCU,30,26,0,none (real data),,real
+2026-09-20,DEL,CCU,45,0,1,pre_collection_carry_backward,9870.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,DEL,CCU,45,0,1,pre_collection_carry_backward,9870.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,DEL,CCU,45,0,1,pre_collection_carry_backward,9870.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,DEL,CCU,45,0,1,pre_collection_carry_backward,9870.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,DEL,CCU,45,0,1,pre_collection_carry_backward,9870.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,DEL,CCU,45,0,1,pre_collection_carry_backward,9870.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,DEL,CCU,45,0,1,pre_collection_carry_backward,9870.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,DEL,CCU,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-09-28,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-09-29,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-09-30,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-01,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-02,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-03,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-04,DEL,CCU,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-05,DEL,CCU,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-06,DEL,CCU,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-07,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-08,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-09,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-10,DEL,CCU,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-11,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-12,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-13,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-14,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-15,DEL,CCU,45,0,1,nearest_carry_backward,9870.00,synthetic estimate (not live data)
+2026-10-16,DEL,CCU,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-17,DEL,CCU,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-18,DEL,CCU,45,13,0,none (real data),,real
+2026-10-19,DEL,CCU,45,13,0,none (real data),,real
+2026-10-20,DEL,CCU,45,11,0,none (real data),,real
+2026-10-21,DEL,CCU,45,15,0,none (real data),,real
+2026-10-22,DEL,CCU,45,0,1,linear_interpolation,9756.00,synthetic estimate (not live data)
+2026-10-23,DEL,CCU,45,24,0,none (real data),,real
+2026-10-24,DEL,CCU,45,24,0,none (real data),,real
+2026-10-25,DEL,CCU,45,25,0,none (real data),,real
+2026-10-26,DEL,CCU,45,24,0,none (real data),,real
+2026-10-27,DEL,CCU,45,0,1,linear_interpolation,9609.83,synthetic estimate (not live data)
+2026-10-28,DEL,CCU,45,0,1,linear_interpolation,9667.17,synthetic estimate (not live data)
+2026-10-29,DEL,CCU,45,0,1,linear_interpolation,9724.50,synthetic estimate (not live data)
+2026-10-30,DEL,CCU,45,0,1,linear_interpolation,9781.83,synthetic estimate (not live data)
+2026-10-31,DEL,CCU,45,0,1,linear_interpolation,9839.17,synthetic estimate (not live data)
+2026-11-01,DEL,CCU,45,24,0,none (real data),,real
+2026-11-02,DEL,CCU,45,0,1,linear_interpolation,9899.84,synthetic estimate (not live data)
+2026-11-03,DEL,CCU,45,0,1,linear_interpolation,9903.19,synthetic estimate (not live data)
+2026-11-04,DEL,CCU,45,0,1,linear_interpolation,9906.53,synthetic estimate (not live data)
+2026-11-05,DEL,CCU,45,0,1,linear_interpolation,9909.88,synthetic estimate (not live data)
+2026-11-06,DEL,CCU,45,0,1,linear_interpolation,9913.22,synthetic estimate (not live data)
+2026-11-07,DEL,CCU,45,0,1,linear_interpolation,9916.56,synthetic estimate (not live data)
+2026-11-08,DEL,CCU,45,0,1,linear_interpolation,9919.91,synthetic estimate (not live data)
+2026-11-09,DEL,CCU,45,0,1,linear_interpolation,9923.25,synthetic estimate (not live data)
+2026-11-10,DEL,CCU,45,0,1,linear_interpolation,9926.59,synthetic estimate (not live data)
+2026-11-11,DEL,CCU,45,0,1,linear_interpolation,9929.94,synthetic estimate (not live data)
+2026-11-12,DEL,CCU,45,0,1,linear_interpolation,9933.28,synthetic estimate (not live data)
+2026-11-13,DEL,CCU,45,0,1,linear_interpolation,9936.62,synthetic estimate (not live data)
+2026-11-14,DEL,CCU,45,0,1,linear_interpolation,9939.97,synthetic estimate (not live data)
+2026-11-15,DEL,CCU,45,0,1,linear_interpolation,9943.31,synthetic estimate (not live data)
+2026-11-16,DEL,CCU,45,0,1,linear_interpolation,9946.66,synthetic estimate (not live data)
+2026-11-17,DEL,CCU,45,25,0,none (real data),,real
+2026-11-18,DEL,CCU,45,0,1,linear_interpolation,9906.33,synthetic estimate (not live data)
+2026-11-19,DEL,CCU,45,0,1,linear_interpolation,9862.67,synthetic estimate (not live data)
+2026-11-20,DEL,CCU,45,0,1,linear_interpolation,9819.00,synthetic estimate (not live data)
+2026-11-21,DEL,CCU,45,0,1,linear_interpolation,9775.33,synthetic estimate (not live data)
+2026-11-22,DEL,CCU,45,0,1,linear_interpolation,9731.67,synthetic estimate (not live data)
+2026-11-23,DEL,CCU,45,27,0,none (real data),,real
+2026-11-24,DEL,CCU,45,29,0,none (real data),,real
+2026-11-25,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-11-26,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-11-27,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-11-28,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-11-29,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-11-30,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-01,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-02,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-03,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-04,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-05,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-06,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-07,DEL,CCU,45,0,1,linear_interpolation,9688.00,synthetic estimate (not live data)
+2026-12-08,DEL,CCU,45,19,0,none (real data),,real
+2026-09-20,BLR,HYD,1,0,1,pre_collection_carry_backward,8311.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BLR,HYD,1,0,1,pre_collection_carry_backward,8311.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BLR,HYD,1,0,1,pre_collection_carry_backward,8311.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BLR,HYD,1,0,1,pre_collection_carry_backward,8311.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BLR,HYD,1,0,1,pre_collection_carry_backward,8311.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BLR,HYD,1,0,1,pre_collection_carry_backward,8311.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BLR,HYD,1,0,1,pre_collection_carry_backward,8311.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BLR,HYD,1,23,0,none (real data),,real
+2026-09-28,BLR,HYD,1,0,1,linear_interpolation,9079.43,synthetic estimate (not live data)
+2026-09-29,BLR,HYD,1,0,1,linear_interpolation,9847.86,synthetic estimate (not live data)
+2026-09-30,BLR,HYD,1,0,1,linear_interpolation,10616.29,synthetic estimate (not live data)
+2026-10-01,BLR,HYD,1,0,1,linear_interpolation,11384.71,synthetic estimate (not live data)
+2026-10-02,BLR,HYD,1,0,1,linear_interpolation,12153.14,synthetic estimate (not live data)
+2026-10-03,BLR,HYD,1,0,1,linear_interpolation,12921.57,synthetic estimate (not live data)
+2026-10-04,BLR,HYD,1,17,0,none (real data),,real
+2026-10-05,BLR,HYD,1,23,0,none (real data),,real
+2026-10-06,BLR,HYD,1,16,0,none (real data),,real
+2026-10-07,BLR,HYD,1,0,1,linear_interpolation,11947.25,synthetic estimate (not live data)
+2026-10-08,BLR,HYD,1,0,1,linear_interpolation,11272.50,synthetic estimate (not live data)
+2026-10-09,BLR,HYD,1,0,1,linear_interpolation,10597.75,synthetic estimate (not live data)
+2026-10-10,BLR,HYD,1,8,0,none (real data),,real
+2026-10-11,BLR,HYD,1,0,1,linear_interpolation,10145.42,synthetic estimate (not live data)
+2026-10-12,BLR,HYD,1,0,1,linear_interpolation,10367.83,synthetic estimate (not live data)
+2026-10-13,BLR,HYD,1,0,1,linear_interpolation,10590.25,synthetic estimate (not live data)
+2026-10-14,BLR,HYD,1,0,1,linear_interpolation,10812.67,synthetic estimate (not live data)
+2026-10-15,BLR,HYD,1,0,1,linear_interpolation,11035.08,synthetic estimate (not live data)
+2026-10-16,BLR,HYD,1,12,0,none (real data),,real
+2026-10-17,BLR,HYD,1,8,0,none (real data),,real
+2026-10-18,BLR,HYD,1,35,0,none (real data),,real
+2026-10-19,BLR,HYD,1,10,0,none (real data),,real
+2026-10-20,BLR,HYD,1,12,0,none (real data),,real
+2026-10-21,BLR,HYD,1,17,0,none (real data),,real
+2026-10-22,BLR,HYD,1,0,1,linear_interpolation,7530.50,synthetic estimate (not live data)
+2026-10-23,BLR,HYD,1,23,0,none (real data),,real
+2026-10-24,BLR,HYD,1,24,0,none (real data),,real
+2026-10-25,BLR,HYD,1,46,0,none (real data),,real
+2026-10-26,BLR,HYD,1,52,0,none (real data),,real
+2026-10-27,BLR,HYD,1,0,1,linear_interpolation,8762.17,synthetic estimate (not live data)
+2026-10-28,BLR,HYD,1,0,1,linear_interpolation,8960.33,synthetic estimate (not live data)
+2026-10-29,BLR,HYD,1,0,1,linear_interpolation,9158.50,synthetic estimate (not live data)
+2026-10-30,BLR,HYD,1,0,1,linear_interpolation,9356.67,synthetic estimate (not live data)
+2026-10-31,BLR,HYD,1,0,1,linear_interpolation,9554.83,synthetic estimate (not live data)
+2026-11-01,BLR,HYD,1,31,0,none (real data),,real
+2026-11-02,BLR,HYD,1,0,1,linear_interpolation,9861.94,synthetic estimate (not live data)
+2026-11-03,BLR,HYD,1,0,1,linear_interpolation,9970.88,synthetic estimate (not live data)
+2026-11-04,BLR,HYD,1,0,1,linear_interpolation,10079.81,synthetic estimate (not live data)
+2026-11-05,BLR,HYD,1,0,1,linear_interpolation,10188.75,synthetic estimate (not live data)
+2026-11-06,BLR,HYD,1,0,1,linear_interpolation,10297.69,synthetic estimate (not live data)
+2026-11-07,BLR,HYD,1,0,1,linear_interpolation,10406.62,synthetic estimate (not live data)
+2026-11-08,BLR,HYD,1,0,1,linear_interpolation,10515.56,synthetic estimate (not live data)
+2026-11-09,BLR,HYD,1,0,1,linear_interpolation,10624.50,synthetic estimate (not live data)
+2026-11-10,BLR,HYD,1,0,1,linear_interpolation,10733.44,synthetic estimate (not live data)
+2026-11-11,BLR,HYD,1,0,1,linear_interpolation,10842.38,synthetic estimate (not live data)
+2026-11-12,BLR,HYD,1,0,1,linear_interpolation,10951.31,synthetic estimate (not live data)
+2026-11-13,BLR,HYD,1,0,1,linear_interpolation,11060.25,synthetic estimate (not live data)
+2026-11-14,BLR,HYD,1,0,1,linear_interpolation,11169.19,synthetic estimate (not live data)
+2026-11-15,BLR,HYD,1,0,1,linear_interpolation,11278.12,synthetic estimate (not live data)
+2026-11-16,BLR,HYD,1,0,1,linear_interpolation,11387.06,synthetic estimate (not live data)
+2026-11-17,BLR,HYD,1,20,0,none (real data),,real
+2026-11-18,BLR,HYD,1,0,1,linear_interpolation,11140.17,synthetic estimate (not live data)
+2026-11-19,BLR,HYD,1,0,1,linear_interpolation,10784.33,synthetic estimate (not live data)
+2026-11-20,BLR,HYD,1,0,1,linear_interpolation,10428.50,synthetic estimate (not live data)
+2026-11-21,BLR,HYD,1,0,1,linear_interpolation,10072.67,synthetic estimate (not live data)
+2026-11-22,BLR,HYD,1,0,1,linear_interpolation,9716.83,synthetic estimate (not live data)
+2026-11-23,BLR,HYD,1,25,0,none (real data),,real
+2026-11-24,BLR,HYD,1,23,0,none (real data),,real
+2026-11-25,BLR,HYD,1,0,1,linear_interpolation,8785.93,synthetic estimate (not live data)
+2026-11-26,BLR,HYD,1,0,1,linear_interpolation,8934.86,synthetic estimate (not live data)
+2026-11-27,BLR,HYD,1,0,1,linear_interpolation,9083.79,synthetic estimate (not live data)
+2026-11-28,BLR,HYD,1,0,1,linear_interpolation,9232.71,synthetic estimate (not live data)
+2026-11-29,BLR,HYD,1,0,1,linear_interpolation,9381.64,synthetic estimate (not live data)
+2026-11-30,BLR,HYD,1,0,1,linear_interpolation,9530.57,synthetic estimate (not live data)
+2026-12-01,BLR,HYD,1,0,1,linear_interpolation,9679.50,synthetic estimate (not live data)
+2026-12-02,BLR,HYD,1,0,1,linear_interpolation,9828.43,synthetic estimate (not live data)
+2026-12-03,BLR,HYD,1,0,1,linear_interpolation,9977.36,synthetic estimate (not live data)
+2026-12-04,BLR,HYD,1,0,1,linear_interpolation,10126.29,synthetic estimate (not live data)
+2026-12-05,BLR,HYD,1,0,1,linear_interpolation,10275.21,synthetic estimate (not live data)
+2026-12-06,BLR,HYD,1,0,1,linear_interpolation,10424.14,synthetic estimate (not live data)
+2026-12-07,BLR,HYD,1,0,1,linear_interpolation,10573.07,synthetic estimate (not live data)
+2026-12-08,BLR,HYD,1,18,0,none (real data),,real
+2026-09-20,BLR,HYD,7,0,1,pre_collection_carry_backward,10155.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BLR,HYD,7,0,1,pre_collection_carry_backward,10155.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BLR,HYD,7,0,1,pre_collection_carry_backward,10155.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BLR,HYD,7,0,1,pre_collection_carry_backward,10155.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BLR,HYD,7,0,1,pre_collection_carry_backward,10155.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BLR,HYD,7,0,1,pre_collection_carry_backward,10155.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BLR,HYD,7,0,1,pre_collection_carry_backward,10155.50,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BLR,HYD,7,18,0,none (real data),,real
+2026-09-28,BLR,HYD,7,0,1,linear_interpolation,9715.14,synthetic estimate (not live data)
+2026-09-29,BLR,HYD,7,0,1,linear_interpolation,9274.79,synthetic estimate (not live data)
+2026-09-30,BLR,HYD,7,0,1,linear_interpolation,8834.43,synthetic estimate (not live data)
+2026-10-01,BLR,HYD,7,0,1,linear_interpolation,8394.07,synthetic estimate (not live data)
+2026-10-02,BLR,HYD,7,0,1,linear_interpolation,7953.71,synthetic estimate (not live data)
+2026-10-03,BLR,HYD,7,0,1,linear_interpolation,7513.36,synthetic estimate (not live data)
+2026-10-04,BLR,HYD,7,24,0,none (real data),,real
+2026-10-05,BLR,HYD,7,16,0,none (real data),,real
+2026-10-06,BLR,HYD,7,19,0,none (real data),,real
+2026-10-07,BLR,HYD,7,0,1,linear_interpolation,9432.00,synthetic estimate (not live data)
+2026-10-08,BLR,HYD,7,0,1,linear_interpolation,8267.00,synthetic estimate (not live data)
+2026-10-09,BLR,HYD,7,0,1,linear_interpolation,7102.00,synthetic estimate (not live data)
+2026-10-10,BLR,HYD,7,8,0,none (real data),,real
+2026-10-11,BLR,HYD,7,0,1,linear_interpolation,5859.83,synthetic estimate (not live data)
+2026-10-12,BLR,HYD,7,0,1,linear_interpolation,5782.67,synthetic estimate (not live data)
+2026-10-13,BLR,HYD,7,0,1,linear_interpolation,5705.50,synthetic estimate (not live data)
+2026-10-14,BLR,HYD,7,0,1,linear_interpolation,5628.33,synthetic estimate (not live data)
+2026-10-15,BLR,HYD,7,0,1,linear_interpolation,5551.17,synthetic estimate (not live data)
+2026-10-16,BLR,HYD,7,9,0,none (real data),,real
+2026-10-17,BLR,HYD,7,10,0,none (real data),,real
+2026-10-18,BLR,HYD,7,20,0,none (real data),,real
+2026-10-19,BLR,HYD,7,13,0,none (real data),,real
+2026-10-20,BLR,HYD,7,10,0,none (real data),,real
+2026-10-21,BLR,HYD,7,24,0,none (real data),,real
+2026-10-22,BLR,HYD,7,0,1,linear_interpolation,8657.50,synthetic estimate (not live data)
+2026-10-23,BLR,HYD,7,23,0,none (real data),,real
+2026-10-24,BLR,HYD,7,27,0,none (real data),,real
+2026-10-25,BLR,HYD,7,50,0,none (real data),,real
+2026-10-26,BLR,HYD,7,40,0,none (real data),,real
+2026-10-27,BLR,HYD,7,0,1,linear_interpolation,7232.33,synthetic estimate (not live data)
+2026-10-28,BLR,HYD,7,0,1,linear_interpolation,6926.67,synthetic estimate (not live data)
+2026-10-29,BLR,HYD,7,0,1,linear_interpolation,6621.00,synthetic estimate (not live data)
+2026-10-30,BLR,HYD,7,0,1,linear_interpolation,6315.33,synthetic estimate (not live data)
+2026-10-31,BLR,HYD,7,0,1,linear_interpolation,6009.67,synthetic estimate (not live data)
+2026-11-01,BLR,HYD,7,16,0,none (real data),,real
+2026-11-02,BLR,HYD,7,0,1,linear_interpolation,5746.81,synthetic estimate (not live data)
+2026-11-03,BLR,HYD,7,0,1,linear_interpolation,5789.62,synthetic estimate (not live data)
+2026-11-04,BLR,HYD,7,0,1,linear_interpolation,5832.44,synthetic estimate (not live data)
+2026-11-05,BLR,HYD,7,0,1,linear_interpolation,5875.25,synthetic estimate (not live data)
+2026-11-06,BLR,HYD,7,0,1,linear_interpolation,5918.06,synthetic estimate (not live data)
+2026-11-07,BLR,HYD,7,0,1,linear_interpolation,5960.88,synthetic estimate (not live data)
+2026-11-08,BLR,HYD,7,0,1,linear_interpolation,6003.69,synthetic estimate (not live data)
+2026-11-09,BLR,HYD,7,0,1,linear_interpolation,6046.50,synthetic estimate (not live data)
+2026-11-10,BLR,HYD,7,0,1,linear_interpolation,6089.31,synthetic estimate (not live data)
+2026-11-11,BLR,HYD,7,0,1,linear_interpolation,6132.12,synthetic estimate (not live data)
+2026-11-12,BLR,HYD,7,0,1,linear_interpolation,6174.94,synthetic estimate (not live data)
+2026-11-13,BLR,HYD,7,0,1,linear_interpolation,6217.75,synthetic estimate (not live data)
+2026-11-14,BLR,HYD,7,0,1,linear_interpolation,6260.56,synthetic estimate (not live data)
+2026-11-15,BLR,HYD,7,0,1,linear_interpolation,6303.38,synthetic estimate (not live data)
+2026-11-16,BLR,HYD,7,0,1,linear_interpolation,6346.19,synthetic estimate (not live data)
+2026-11-17,BLR,HYD,7,39,0,none (real data),,real
+2026-11-18,BLR,HYD,7,0,1,linear_interpolation,6653.33,synthetic estimate (not live data)
+2026-11-19,BLR,HYD,7,0,1,linear_interpolation,6917.67,synthetic estimate (not live data)
+2026-11-20,BLR,HYD,7,0,1,linear_interpolation,7182.00,synthetic estimate (not live data)
+2026-11-21,BLR,HYD,7,0,1,linear_interpolation,7446.33,synthetic estimate (not live data)
+2026-11-22,BLR,HYD,7,0,1,linear_interpolation,7710.67,synthetic estimate (not live data)
+2026-11-23,BLR,HYD,7,17,0,none (real data),,real
+2026-11-24,BLR,HYD,7,23,0,none (real data),,real
+2026-11-25,BLR,HYD,7,0,1,linear_interpolation,6068.57,synthetic estimate (not live data)
+2026-11-26,BLR,HYD,7,0,1,linear_interpolation,6104.14,synthetic estimate (not live data)
+2026-11-27,BLR,HYD,7,0,1,linear_interpolation,6139.71,synthetic estimate (not live data)
+2026-11-28,BLR,HYD,7,0,1,linear_interpolation,6175.29,synthetic estimate (not live data)
+2026-11-29,BLR,HYD,7,0,1,linear_interpolation,6210.86,synthetic estimate (not live data)
+2026-11-30,BLR,HYD,7,0,1,linear_interpolation,6246.43,synthetic estimate (not live data)
+2026-12-01,BLR,HYD,7,0,1,linear_interpolation,6282.00,synthetic estimate (not live data)
+2026-12-02,BLR,HYD,7,0,1,linear_interpolation,6317.57,synthetic estimate (not live data)
+2026-12-03,BLR,HYD,7,0,1,linear_interpolation,6353.14,synthetic estimate (not live data)
+2026-12-04,BLR,HYD,7,0,1,linear_interpolation,6388.71,synthetic estimate (not live data)
+2026-12-05,BLR,HYD,7,0,1,linear_interpolation,6424.29,synthetic estimate (not live data)
+2026-12-06,BLR,HYD,7,0,1,linear_interpolation,6459.86,synthetic estimate (not live data)
+2026-12-07,BLR,HYD,7,0,1,linear_interpolation,6495.43,synthetic estimate (not live data)
+2026-12-08,BLR,HYD,7,19,0,none (real data),,real
+2026-09-20,BLR,HYD,15,0,1,pre_collection_carry_backward,7073.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BLR,HYD,15,0,1,pre_collection_carry_backward,7073.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BLR,HYD,15,0,1,pre_collection_carry_backward,7073.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BLR,HYD,15,0,1,pre_collection_carry_backward,7073.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BLR,HYD,15,0,1,pre_collection_carry_backward,7073.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BLR,HYD,15,0,1,pre_collection_carry_backward,7073.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BLR,HYD,15,0,1,pre_collection_carry_backward,7073.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BLR,HYD,15,18,0,none (real data),,real
+2026-09-28,BLR,HYD,15,0,1,linear_interpolation,7062.79,synthetic estimate (not live data)
+2026-09-29,BLR,HYD,15,0,1,linear_interpolation,7052.57,synthetic estimate (not live data)
+2026-09-30,BLR,HYD,15,0,1,linear_interpolation,7042.36,synthetic estimate (not live data)
+2026-10-01,BLR,HYD,15,0,1,linear_interpolation,7032.14,synthetic estimate (not live data)
+2026-10-02,BLR,HYD,15,0,1,linear_interpolation,7021.93,synthetic estimate (not live data)
+2026-10-03,BLR,HYD,15,0,1,linear_interpolation,7011.71,synthetic estimate (not live data)
+2026-10-04,BLR,HYD,15,24,0,none (real data),,real
+2026-10-05,BLR,HYD,15,18,0,none (real data),,real
+2026-10-06,BLR,HYD,15,23,0,none (real data),,real
+2026-10-07,BLR,HYD,15,0,1,linear_interpolation,5866.88,synthetic estimate (not live data)
+2026-10-08,BLR,HYD,15,0,1,linear_interpolation,5677.75,synthetic estimate (not live data)
+2026-10-09,BLR,HYD,15,0,1,linear_interpolation,5488.62,synthetic estimate (not live data)
+2026-10-10,BLR,HYD,15,10,0,none (real data),,real
+2026-10-11,BLR,HYD,15,0,1,linear_interpolation,5710.75,synthetic estimate (not live data)
+2026-10-12,BLR,HYD,15,0,1,linear_interpolation,6122.00,synthetic estimate (not live data)
+2026-10-13,BLR,HYD,15,0,1,linear_interpolation,6533.25,synthetic estimate (not live data)
+2026-10-14,BLR,HYD,15,0,1,linear_interpolation,6944.50,synthetic estimate (not live data)
+2026-10-15,BLR,HYD,15,0,1,linear_interpolation,7355.75,synthetic estimate (not live data)
+2026-10-16,BLR,HYD,15,11,0,none (real data),,real
+2026-10-17,BLR,HYD,15,10,0,none (real data),,real
+2026-10-18,BLR,HYD,15,31,0,none (real data),,real
+2026-10-19,BLR,HYD,15,14,0,none (real data),,real
+2026-10-20,BLR,HYD,15,11,0,none (real data),,real
+2026-10-21,BLR,HYD,15,18,0,none (real data),,real
+2026-10-22,BLR,HYD,15,0,1,linear_interpolation,7509.00,synthetic estimate (not live data)
+2026-10-23,BLR,HYD,15,21,0,none (real data),,real
+2026-10-24,BLR,HYD,15,24,0,none (real data),,real
+2026-10-25,BLR,HYD,15,21,0,none (real data),,real
+2026-10-26,BLR,HYD,15,20,0,none (real data),,real
+2026-10-27,BLR,HYD,15,0,1,linear_interpolation,5366.17,synthetic estimate (not live data)
+2026-10-28,BLR,HYD,15,0,1,linear_interpolation,5473.33,synthetic estimate (not live data)
+2026-10-29,BLR,HYD,15,0,1,linear_interpolation,5580.50,synthetic estimate (not live data)
+2026-10-30,BLR,HYD,15,0,1,linear_interpolation,5687.67,synthetic estimate (not live data)
+2026-10-31,BLR,HYD,15,0,1,linear_interpolation,5794.83,synthetic estimate (not live data)
+2026-11-01,BLR,HYD,15,17,0,none (real data),,real
+2026-11-02,BLR,HYD,15,0,1,linear_interpolation,5898.94,synthetic estimate (not live data)
+2026-11-03,BLR,HYD,15,0,1,linear_interpolation,5895.88,synthetic estimate (not live data)
+2026-11-04,BLR,HYD,15,0,1,linear_interpolation,5892.81,synthetic estimate (not live data)
+2026-11-05,BLR,HYD,15,0,1,linear_interpolation,5889.75,synthetic estimate (not live data)
+2026-11-06,BLR,HYD,15,0,1,linear_interpolation,5886.69,synthetic estimate (not live data)
+2026-11-07,BLR,HYD,15,0,1,linear_interpolation,5883.62,synthetic estimate (not live data)
+2026-11-08,BLR,HYD,15,0,1,linear_interpolation,5880.56,synthetic estimate (not live data)
+2026-11-09,BLR,HYD,15,0,1,linear_interpolation,5877.50,synthetic estimate (not live data)
+2026-11-10,BLR,HYD,15,0,1,linear_interpolation,5874.44,synthetic estimate (not live data)
+2026-11-11,BLR,HYD,15,0,1,linear_interpolation,5871.38,synthetic estimate (not live data)
+2026-11-12,BLR,HYD,15,0,1,linear_interpolation,5868.31,synthetic estimate (not live data)
+2026-11-13,BLR,HYD,15,0,1,linear_interpolation,5865.25,synthetic estimate (not live data)
+2026-11-14,BLR,HYD,15,0,1,linear_interpolation,5862.19,synthetic estimate (not live data)
+2026-11-15,BLR,HYD,15,0,1,linear_interpolation,5859.12,synthetic estimate (not live data)
+2026-11-16,BLR,HYD,15,0,1,linear_interpolation,5856.06,synthetic estimate (not live data)
+2026-11-17,BLR,HYD,15,36,0,none (real data),,real
+2026-11-18,BLR,HYD,15,0,1,linear_interpolation,6106.00,synthetic estimate (not live data)
+2026-11-19,BLR,HYD,15,0,1,linear_interpolation,6359.00,synthetic estimate (not live data)
+2026-11-20,BLR,HYD,15,0,1,linear_interpolation,6612.00,synthetic estimate (not live data)
+2026-11-21,BLR,HYD,15,0,1,linear_interpolation,6865.00,synthetic estimate (not live data)
+2026-11-22,BLR,HYD,15,0,1,linear_interpolation,7118.00,synthetic estimate (not live data)
+2026-11-23,BLR,HYD,15,17,0,none (real data),,real
+2026-11-24,BLR,HYD,15,20,0,none (real data),,real
+2026-11-25,BLR,HYD,15,0,1,linear_interpolation,6304.54,synthetic estimate (not live data)
+2026-11-26,BLR,HYD,15,0,1,linear_interpolation,6520.07,synthetic estimate (not live data)
+2026-11-27,BLR,HYD,15,0,1,linear_interpolation,6735.61,synthetic estimate (not live data)
+2026-11-28,BLR,HYD,15,0,1,linear_interpolation,6951.14,synthetic estimate (not live data)
+2026-11-29,BLR,HYD,15,0,1,linear_interpolation,7166.68,synthetic estimate (not live data)
+2026-11-30,BLR,HYD,15,0,1,linear_interpolation,7382.21,synthetic estimate (not live data)
+2026-12-01,BLR,HYD,15,0,1,linear_interpolation,7597.75,synthetic estimate (not live data)
+2026-12-02,BLR,HYD,15,0,1,linear_interpolation,7813.29,synthetic estimate (not live data)
+2026-12-03,BLR,HYD,15,0,1,linear_interpolation,8028.82,synthetic estimate (not live data)
+2026-12-04,BLR,HYD,15,0,1,linear_interpolation,8244.36,synthetic estimate (not live data)
+2026-12-05,BLR,HYD,15,0,1,linear_interpolation,8459.89,synthetic estimate (not live data)
+2026-12-06,BLR,HYD,15,0,1,linear_interpolation,8675.43,synthetic estimate (not live data)
+2026-12-07,BLR,HYD,15,0,1,linear_interpolation,8890.96,synthetic estimate (not live data)
+2026-12-08,BLR,HYD,15,20,0,none (real data),,real
+2026-09-20,BLR,HYD,30,0,1,pre_collection_carry_backward,5857.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BLR,HYD,30,0,1,pre_collection_carry_backward,5857.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BLR,HYD,30,0,1,pre_collection_carry_backward,5857.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BLR,HYD,30,0,1,pre_collection_carry_backward,5857.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BLR,HYD,30,0,1,pre_collection_carry_backward,5857.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BLR,HYD,30,0,1,pre_collection_carry_backward,5857.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BLR,HYD,30,0,1,pre_collection_carry_backward,5857.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BLR,HYD,30,16,0,none (real data),,real
+2026-09-28,BLR,HYD,30,0,1,linear_interpolation,6281.57,synthetic estimate (not live data)
+2026-09-29,BLR,HYD,30,0,1,linear_interpolation,6706.14,synthetic estimate (not live data)
+2026-09-30,BLR,HYD,30,0,1,linear_interpolation,7130.71,synthetic estimate (not live data)
+2026-10-01,BLR,HYD,30,0,1,linear_interpolation,7555.29,synthetic estimate (not live data)
+2026-10-02,BLR,HYD,30,0,1,linear_interpolation,7979.86,synthetic estimate (not live data)
+2026-10-03,BLR,HYD,30,0,1,linear_interpolation,8404.43,synthetic estimate (not live data)
+2026-10-04,BLR,HYD,30,19,0,none (real data),,real
+2026-10-05,BLR,HYD,30,25,0,none (real data),,real
+2026-10-06,BLR,HYD,30,18,0,none (real data),,real
+2026-10-07,BLR,HYD,30,0,1,linear_interpolation,6854.75,synthetic estimate (not live data)
+2026-10-08,BLR,HYD,30,0,1,linear_interpolation,6141.50,synthetic estimate (not live data)
+2026-10-09,BLR,HYD,30,0,1,linear_interpolation,5428.25,synthetic estimate (not live data)
+2026-10-10,BLR,HYD,30,10,0,none (real data),,real
+2026-10-11,BLR,HYD,30,0,1,linear_interpolation,4953.50,synthetic estimate (not live data)
+2026-10-12,BLR,HYD,30,0,1,linear_interpolation,5192.00,synthetic estimate (not live data)
+2026-10-13,BLR,HYD,30,0,1,linear_interpolation,5430.50,synthetic estimate (not live data)
+2026-10-14,BLR,HYD,30,0,1,linear_interpolation,5669.00,synthetic estimate (not live data)
+2026-10-15,BLR,HYD,30,0,1,linear_interpolation,5907.50,synthetic estimate (not live data)
+2026-10-16,BLR,HYD,30,11,0,none (real data),,real
+2026-10-17,BLR,HYD,30,9,0,none (real data),,real
+2026-10-18,BLR,HYD,30,13,0,none (real data),,real
+2026-10-19,BLR,HYD,30,11,0,none (real data),,real
+2026-10-20,BLR,HYD,30,11,0,none (real data),,real
+2026-10-21,BLR,HYD,30,19,0,none (real data),,real
+2026-10-22,BLR,HYD,30,0,1,linear_interpolation,5708.00,synthetic estimate (not live data)
+2026-10-23,BLR,HYD,30,10,0,none (real data),,real
+2026-10-24,BLR,HYD,30,20,0,none (real data),,real
+2026-10-25,BLR,HYD,30,28,0,none (real data),,real
+2026-10-26,BLR,HYD,30,30,0,none (real data),,real
+2026-10-27,BLR,HYD,30,0,1,linear_interpolation,5668.58,synthetic estimate (not live data)
+2026-10-28,BLR,HYD,30,0,1,linear_interpolation,5675.67,synthetic estimate (not live data)
+2026-10-29,BLR,HYD,30,0,1,linear_interpolation,5682.75,synthetic estimate (not live data)
+2026-10-30,BLR,HYD,30,0,1,linear_interpolation,5689.83,synthetic estimate (not live data)
+2026-10-31,BLR,HYD,30,0,1,linear_interpolation,5696.92,synthetic estimate (not live data)
+2026-11-01,BLR,HYD,30,19,0,none (real data),,real
+2026-11-02,BLR,HYD,30,0,1,linear_interpolation,5709.12,synthetic estimate (not live data)
+2026-11-03,BLR,HYD,30,0,1,linear_interpolation,5714.25,synthetic estimate (not live data)
+2026-11-04,BLR,HYD,30,0,1,linear_interpolation,5719.38,synthetic estimate (not live data)
+2026-11-05,BLR,HYD,30,0,1,linear_interpolation,5724.50,synthetic estimate (not live data)
+2026-11-06,BLR,HYD,30,0,1,linear_interpolation,5729.62,synthetic estimate (not live data)
+2026-11-07,BLR,HYD,30,0,1,linear_interpolation,5734.75,synthetic estimate (not live data)
+2026-11-08,BLR,HYD,30,0,1,linear_interpolation,5739.88,synthetic estimate (not live data)
+2026-11-09,BLR,HYD,30,0,1,linear_interpolation,5745.00,synthetic estimate (not live data)
+2026-11-10,BLR,HYD,30,0,1,linear_interpolation,5750.12,synthetic estimate (not live data)
+2026-11-11,BLR,HYD,30,0,1,linear_interpolation,5755.25,synthetic estimate (not live data)
+2026-11-12,BLR,HYD,30,0,1,linear_interpolation,5760.38,synthetic estimate (not live data)
+2026-11-13,BLR,HYD,30,0,1,linear_interpolation,5765.50,synthetic estimate (not live data)
+2026-11-14,BLR,HYD,30,0,1,linear_interpolation,5770.62,synthetic estimate (not live data)
+2026-11-15,BLR,HYD,30,0,1,linear_interpolation,5775.75,synthetic estimate (not live data)
+2026-11-16,BLR,HYD,30,0,1,linear_interpolation,5780.88,synthetic estimate (not live data)
+2026-11-17,BLR,HYD,30,24,0,none (real data),,real
+2026-11-18,BLR,HYD,30,0,1,linear_interpolation,5941.83,synthetic estimate (not live data)
+2026-11-19,BLR,HYD,30,0,1,linear_interpolation,6097.67,synthetic estimate (not live data)
+2026-11-20,BLR,HYD,30,0,1,linear_interpolation,6253.50,synthetic estimate (not live data)
+2026-11-21,BLR,HYD,30,0,1,linear_interpolation,6409.33,synthetic estimate (not live data)
+2026-11-22,BLR,HYD,30,0,1,linear_interpolation,6565.17,synthetic estimate (not live data)
+2026-11-23,BLR,HYD,30,17,0,none (real data),,real
+2026-11-24,BLR,HYD,30,17,0,none (real data),,real
+2026-11-25,BLR,HYD,30,0,1,linear_interpolation,6719.93,synthetic estimate (not live data)
+2026-11-26,BLR,HYD,30,0,1,linear_interpolation,6620.86,synthetic estimate (not live data)
+2026-11-27,BLR,HYD,30,0,1,linear_interpolation,6521.79,synthetic estimate (not live data)
+2026-11-28,BLR,HYD,30,0,1,linear_interpolation,6422.71,synthetic estimate (not live data)
+2026-11-29,BLR,HYD,30,0,1,linear_interpolation,6323.64,synthetic estimate (not live data)
+2026-11-30,BLR,HYD,30,0,1,linear_interpolation,6224.57,synthetic estimate (not live data)
+2026-12-01,BLR,HYD,30,0,1,linear_interpolation,6125.50,synthetic estimate (not live data)
+2026-12-02,BLR,HYD,30,0,1,linear_interpolation,6026.43,synthetic estimate (not live data)
+2026-12-03,BLR,HYD,30,0,1,linear_interpolation,5927.36,synthetic estimate (not live data)
+2026-12-04,BLR,HYD,30,0,1,linear_interpolation,5828.29,synthetic estimate (not live data)
+2026-12-05,BLR,HYD,30,0,1,linear_interpolation,5729.21,synthetic estimate (not live data)
+2026-12-06,BLR,HYD,30,0,1,linear_interpolation,5630.14,synthetic estimate (not live data)
+2026-12-07,BLR,HYD,30,0,1,linear_interpolation,5531.07,synthetic estimate (not live data)
+2026-12-08,BLR,HYD,30,18,0,none (real data),,real
+2026-09-20,BLR,HYD,45,0,1,pre_collection_carry_backward,5327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-21,BLR,HYD,45,0,1,pre_collection_carry_backward,5327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-22,BLR,HYD,45,0,1,pre_collection_carry_backward,5327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-23,BLR,HYD,45,0,1,pre_collection_carry_backward,5327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-24,BLR,HYD,45,0,1,pre_collection_carry_backward,5327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-25,BLR,HYD,45,0,1,pre_collection_carry_backward,5327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-26,BLR,HYD,45,0,1,pre_collection_carry_backward,5327.00,pre-collection synthetic estimate (before real collection started; not live data)
+2026-09-27,BLR,HYD,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-09-28,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-09-29,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-09-30,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-01,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-02,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-03,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-04,BLR,HYD,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-05,BLR,HYD,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-06,BLR,HYD,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-07,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-08,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-09,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-10,BLR,HYD,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-11,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-12,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-13,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-14,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-15,BLR,HYD,45,0,1,nearest_carry_backward,5327.00,synthetic estimate (not live data)
+2026-10-16,BLR,HYD,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-17,BLR,HYD,45,0,0,none,,collection date without data for this route/window; not filled (synthetic data only on dates without a collection)
+2026-10-18,BLR,HYD,45,8,0,none (real data),,real
+2026-10-19,BLR,HYD,45,9,0,none (real data),,real
+2026-10-20,BLR,HYD,45,9,0,none (real data),,real
+2026-10-21,BLR,HYD,45,13,0,none (real data),,real
+2026-10-22,BLR,HYD,45,0,1,linear_interpolation,5407.50,synthetic estimate (not live data)
+2026-10-23,BLR,HYD,45,17,0,none (real data),,real
+2026-10-24,BLR,HYD,45,17,0,none (real data),,real
+2026-10-25,BLR,HYD,45,27,0,none (real data),,real
+2026-10-26,BLR,HYD,45,24,0,none (real data),,real
+2026-10-27,BLR,HYD,45,0,1,linear_interpolation,5408.67,synthetic estimate (not live data)
+2026-10-28,BLR,HYD,45,0,1,linear_interpolation,5476.33,synthetic estimate (not live data)
+2026-10-29,BLR,HYD,45,0,1,linear_interpolation,5544.00,synthetic estimate (not live data)
+2026-10-30,BLR,HYD,45,0,1,linear_interpolation,5611.67,synthetic estimate (not live data)
+2026-10-31,BLR,HYD,45,0,1,linear_interpolation,5679.33,synthetic estimate (not live data)
+2026-11-01,BLR,HYD,45,17,0,none (real data),,real
+2026-11-02,BLR,HYD,45,0,1,linear_interpolation,5782.44,synthetic estimate (not live data)
+2026-11-03,BLR,HYD,45,0,1,linear_interpolation,5817.88,synthetic estimate (not live data)
+2026-11-04,BLR,HYD,45,0,1,linear_interpolation,5853.31,synthetic estimate (not live data)
+2026-11-05,BLR,HYD,45,0,1,linear_interpolation,5888.75,synthetic estimate (not live data)
+2026-11-06,BLR,HYD,45,0,1,linear_interpolation,5924.19,synthetic estimate (not live data)
+2026-11-07,BLR,HYD,45,0,1,linear_interpolation,5959.62,synthetic estimate (not live data)
+2026-11-08,BLR,HYD,45,0,1,linear_interpolation,5995.06,synthetic estimate (not live data)
+2026-11-09,BLR,HYD,45,0,1,linear_interpolation,6030.50,synthetic estimate (not live data)
+2026-11-10,BLR,HYD,45,0,1,linear_interpolation,6065.94,synthetic estimate (not live data)
+2026-11-11,BLR,HYD,45,0,1,linear_interpolation,6101.38,synthetic estimate (not live data)
+2026-11-12,BLR,HYD,45,0,1,linear_interpolation,6136.81,synthetic estimate (not live data)
+2026-11-13,BLR,HYD,45,0,1,linear_interpolation,6172.25,synthetic estimate (not live data)
+2026-11-14,BLR,HYD,45,0,1,linear_interpolation,6207.69,synthetic estimate (not live data)
+2026-11-15,BLR,HYD,45,0,1,linear_interpolation,6243.12,synthetic estimate (not live data)
+2026-11-16,BLR,HYD,45,0,1,linear_interpolation,6278.56,synthetic estimate (not live data)
+2026-11-17,BLR,HYD,45,20,0,none (real data),,real
+2026-11-18,BLR,HYD,45,0,1,linear_interpolation,6314.00,synthetic estimate (not live data)
+2026-11-19,BLR,HYD,45,0,1,linear_interpolation,6314.00,synthetic estimate (not live data)
+2026-11-20,BLR,HYD,45,0,1,linear_interpolation,6314.00,synthetic estimate (not live data)
+2026-11-21,BLR,HYD,45,0,1,linear_interpolation,6314.00,synthetic estimate (not live data)
+2026-11-22,BLR,HYD,45,0,1,linear_interpolation,6314.00,synthetic estimate (not live data)
+2026-11-23,BLR,HYD,45,22,0,none (real data),,real
+2026-11-24,BLR,HYD,45,24,0,none (real data),,real
+2026-11-25,BLR,HYD,45,0,1,linear_interpolation,6024.96,synthetic estimate (not live data)
+2026-11-26,BLR,HYD,45,0,1,linear_interpolation,5966.43,synthetic estimate (not live data)
+2026-11-27,BLR,HYD,45,0,1,linear_interpolation,5907.89,synthetic estimate (not live data)
+2026-11-28,BLR,HYD,45,0,1,linear_interpolation,5849.36,synthetic estimate (not live data)
+2026-11-29,BLR,HYD,45,0,1,linear_interpolation,5790.82,synthetic estimate (not live data)
+2026-11-30,BLR,HYD,45,0,1,linear_interpolation,5732.29,synthetic estimate (not live data)
+2026-12-01,BLR,HYD,45,0,1,linear_interpolation,5673.75,synthetic estimate (not live data)
+2026-12-02,BLR,HYD,45,0,1,linear_interpolation,5615.21,synthetic estimate (not live data)
+2026-12-03,BLR,HYD,45,0,1,linear_interpolation,5556.68,synthetic estimate (not live data)
+2026-12-04,BLR,HYD,45,0,1,linear_interpolation,5498.14,synthetic estimate (not live data)
+2026-12-05,BLR,HYD,45,0,1,linear_interpolation,5439.61,synthetic estimate (not live data)
+2026-12-06,BLR,HYD,45,0,1,linear_interpolation,5381.07,synthetic estimate (not live data)
+2026-12-07,BLR,HYD,45,0,1,linear_interpolation,5322.54,synthetic estimate (not live data)
+2026-12-08,BLR,HYD,45,17,0,none (real data),,real

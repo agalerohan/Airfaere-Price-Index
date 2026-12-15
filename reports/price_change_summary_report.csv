@@ -1,0 +1,6 @@
+route,comparable_pairs,increased_count,decreased_count,unchanged_count,median_fare_change_inr,median_percentage_change_pct
+DEL-BOM,1300,733,453,114,133.5,1.75
+DEL-BLR,894,468,329,97,216.0,2.16
+BOM-BLR,806,273,480,53,-315.0,-4.67
+DEL-CCU,518,264,215,39,108.0,1.1
+BLR-HYD,368,277,85,6,1376.5,22.35

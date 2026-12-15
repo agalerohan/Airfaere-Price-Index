@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Airfare Price Index Dashboard</title>
+    <meta name="description"
+        content="Prototype Airfare Price Index for selected Indian domestic routes, based on Google Flights data accessed through SerpApi.">
+
+    <script>
+        (function () {
+            var theme = null;
+            try { theme = localStorage.getItem("api-dashboard-theme"); } catch (e) { /* storage unavailable */ }
+            if (theme !== "light" && theme !== "dark") {
+                theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            }
+            document.documentElement.setAttribute("data-bs-theme", theme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        integrity="sha384-CK2SzKma4jA5H/MXDUU7i1TqZlCFaD4T01vtyDFvPlD97JQyS+IsSh1nI2EFbpyk" crossorigin="anonymous">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <a class="visually-hidden-focusable skip-link" href="#main">Skip to dashboard</a>
+
+    <header class="app-header">
+        <div class="container-xxl header-inner">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true"><i class="bi bi-airplane-fill"></i></span>
+                <div>
+                    <h1 class="brand-title">Airfare Price Index</h1>
+                    <p class="brand-subtitle">India domestic routes · Academic Prototype</p>
+                </div>
+            </div>
+            <div class="header-meta">
+                <div class="last-updated">
+                    <span class="last-updated-label">Last successful collection</span>
+                    <strong id="header-last-updated">—</strong>
+                </div>
+                <span id="data-status" class="status-pill" data-status="loading" role="status">
+                    <i class="bi bi-hourglass-split" aria-hidden="true"></i>
+                    <span class="status-text">Loading stored data…</span>
+                </span>
+                <button type="button" id="collect-now" class="btn btn-sm btn-primary collect-btn"
+                    aria-label="Collect latest fares" title="Search SerpApi now for the latest fares (uses quota)">
+                    <i class="bi bi-cloud-download" aria-hidden="true"></i> <span class="collect-label">Collect latest
+                        fares</span>
+                </button>
+                <button type="button" id="refresh-data" class="btn btn-icon" aria-label="Reload data"
+                    title="Reload the stored files">
+                    <i class="bi bi-arrow-clockwise" aria-hidden="true"></i>
+                </button>
+                <button type="button" id="theme-toggle" class="btn btn-icon" aria-label="Toggle theme"
+                    title="Toggle light/dark theme">
+                    <i class="bi bi-moon-stars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="filter-bar">
+        <div class="container-xxl">
+            <form id="filters" class="filter-row" aria-label="Dashboard filters" onsubmit="return false;">
+                <div class="filter-field">
+                    <label for="frequency-filter">Index frequency</label>
+                    <select id="frequency-filter" class="form-select form-select-sm">
+                        <option value="daily">Daily</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+                </div>
+                <div class="filter-field">
+                    <label for="route-filter">Route</label>
+                    <select id="route-filter" class="form-select form-select-sm">
+                        <option value="ALL">All routes</option>
+                    </select>
+                </div>
+                <div class="filter-field">
+                    <label for="advance-filter">Booking window</label>
+                    <select id="advance-filter" class="form-select form-select-sm">
+                        <option value="ALL">All windows</option>
+                    </select>
+                </div>
+                <div class="filter-field">
+                    <label for="airline-filter">Airline</label>
+                    <select id="airline-filter" class="form-select form-select-sm">
+                        <option value="ALL">All airlines</option>
+                    </select>
+                </div>
+                <div class="filter-field">
+                    <label for="series-filter">Data series</label>
+                    <select id="series-filter" class="form-select form-select-sm">
+                        <option value="real">Real data only (unweighted)</option>
+                        <option value="reference">Real + synthetic reference</option>
+                        <option value="weighted">DGCA traffic-weighted prototype</option>
+                    </select>
+                </div>
+                <div class="filter-field">
+                    <label for="start-filter">From</label>
+                    <input type="date" id="start-filter" class="form-control form-control-sm">
+                </div>
+                <div class="filter-field">
+                    <label for="end-filter">To</label>
+                    <input type="date" id="end-filter" class="form-control form-control-sm">
+                </div>
+                <button type="button" id="reset-filters" class="btn btn-sm btn-outline-secondary reset-btn">
+                    <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <main id="main" class="container-xxl dashboard">
+
+        <div id="global-alerts" aria-live="polite"></div>
+        <div id="collect-alert" aria-live="polite"></div>
+
+        <div class="alert alert-note stored-banner" role="note">
+            <i class="bi bi-database" aria-hidden="true"></i>
+            <span>Data is collected automatically <strong id="banner-schedule">every day</strong>.
+                Last collection: <strong id="banner-last-collection">—</strong> .
+                Source: Google Flights data accessed through SerpApi.</span>
+        </div>
+
+        <!-- A. OVERVIEW -->
+        <section class="kpi-grid" aria-label="Key figures">
+            <div class="kpi kpi-hero">
+                <p class="kpi-label">Latest prototype index</p>
+                <p class="kpi-value" id="kpi-index">—</p>
+                <p class="kpi-note" id="kpi-index-note">&nbsp;</p>
+            </div>
+            <div class="kpi">
+                <p class="kpi-label">Base index</p>
+                <p class="kpi-value">100</p>
+                <p class="kpi-note" id="kpi-base-note">&nbsp;</p>
+            </div>
+            <div class="kpi">
+                <p class="kpi-label">Latest representative fare</p>
+                <p class="kpi-value" id="kpi-fare">—</p>
+                <p class="kpi-note">geometric mean of cell medians</p>
+            </div>
+            <div class="kpi">
+                <p class="kpi-label">Base representative fare</p>
+                <p class="kpi-value" id="kpi-base-fare">—</p>
+                <p class="kpi-note" id="kpi-base-fare-note">&nbsp;</p>
+            </div>
+            <div class="kpi">
+                <p class="kpi-label">Raw observations</p>
+                <p class="kpi-value" id="kpi-raw">—</p>
+                <p class="kpi-note">all stored rows</p>
+            </div>
+            <div class="kpi">
+                <p class="kpi-label">Cleaned observations</p>
+                <p class="kpi-value" id="kpi-clean">—</p>
+                <p class="kpi-note" id="kpi-clean-note">&nbsp;</p>
+            </div>
+            <div class="kpi">
+                <p class="kpi-label">Routes</p>
+                <p class="kpi-value" id="kpi-routes">—</p>
+                <p class="kpi-note" id="kpi-routes-note">&nbsp;</p>
+            </div>
+            <div class="kpi">
+                <p class="kpi-label">Latest collection status</p>
+                <p class="kpi-value kpi-value-sm" id="kpi-collection">—</p>
+                <p class="kpi-note" id="kpi-collection-note">&nbsp;</p>
+            </div>
+        </section>
+
+        <!-- B. INDEX TRENDS -->
+        <section class="panel mt-3" id="panel-trend">
+            <div class="panel-header">
+                <div>
+                    <h2 class="panel-title">Index trend</h2>
+                    <p class="panel-subtitle" id="trend-subtitle">Base period = 100</p>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-2">
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Index series">
+                        <input type="radio" class="btn-check" name="series-mode" id="series-real" value="real" checked>
+                        <label class="btn btn-outline-secondary" for="series-real">Real data only</label>
+                        <input type="radio" class="btn-check" name="series-mode" id="series-reference"
+                            value="reference">
+                        <label class="btn btn-outline-secondary" for="series-reference">Real + synthetic reference
+                            series</label>
+                        <input type="radio" class="btn-check" name="series-mode" id="series-weighted" value="weighted">
+                        <label class="btn btn-outline-secondary" for="series-weighted">DGCA traffic-weighted
+                            prototype</label>
+                    </div>
+                    <a class="btn btn-sm btn-outline-secondary" id="trend-export" href="/api/index-series.csv"
+                        title="Export trend index series as CSV"><i class="bi bi-download" aria-hidden="true"></i>
+                        CSV</a>
+                </div>
+            </div>
+            <div class="alert alert-warning py-2 small synthetic-notice" role="note">
+                <i class="bi bi-exclamation-triangle" aria-hidden="true"></i>
+                Synthetic values are estimates used to fill missing dates. They are not live airfare observations.
+                <span id="synthetic-counts"></span>
+            </div>
+            <div class="panel-message" id="trend-message" hidden></div>
+            <div class="chart-box chart-box-lg"><canvas id="trend-chart" role="img"
+                    aria-label="Line chart of the prototype index"></canvas></div>
+            <p class="panel-footnote" id="trend-footnote"></p>
+        </section>
+
+        <!-- DGCA AVIATION CONTEXT & ROUTE WEIGHTING -->
+        <section class="panel mt-3" id="panel-dgca">
+            <div class="panel-header">
+                <div>
+                    <h2 class="panel-title"><i class="bi bi-shield-check text-primary me-2"></i>DGCA Official Aviation
+                        Context & Route Weighting</h2>
+                    <p class="panel-subtitle">Directorate General of Civil Aviation (DGCA) CY 2025 City-Pair Scheduled
+                        Domestic Passenger Traffic & Prototype Weighting</p>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-2 py-1">Official
+                        DGCA 2025</span>
+                    <a class="btn btn-sm btn-outline-secondary" id="dgca-export" href="/api/dgca-weights.csv"
+                        title="Export DGCA route weights as CSV"><i class="bi bi-download" aria-hidden="true"></i>
+                        CSV</a>
+                </div>
+            </div>
+
+            <div class="kpi-grid mb-3" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                <div class="kpi">
+                    <p class="kpi-label">2025 Monitored Traffic</p>
+                    <p class="kpi-value" id="dgca-total-passengers">—</p>
+                    <p class="kpi-note">across 5 target metro routes</p>
+                </div>
+                <div class="kpi">
+                    <p class="kpi-label">Target City Pairs</p>
+                    <p class="kpi-value" id="dgca-routes-count">5</p>
+                    <p class="kpi-note">high-density trunk corridors</p>
+                </div>
+                <div class="kpi">
+                    <p class="kpi-label">Index Correlation (r)</p>
+                    <p class="kpi-value" id="dgca-correlation">—</p>
+                    <p class="kpi-note">weighted vs. unweighted baseline</p>
+                </div>
+                <div class="kpi">
+                    <p class="kpi-label">Mean Absolute Divergence</p>
+                    <p class="kpi-value" id="dgca-divergence">—</p>
+                    <p class="kpi-note">average difference across 14 dates</p>
+                </div>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-lg-7">
+                    <h3 class="subheading mb-2">DGCA Passenger Traffic Weights (CY 2025)</h3>
+                    <div class="table-responsive">
+                        <table class="table table-sm data-table" id="dgca-table">
+                            <thead>
+                                <tr>
+                                    <th>Route</th>
+                                    <th>City Pair</th>
+                                    <th class="num">2025 Passengers</th>
+                                    <th class="num">Basket Share</th>
+                                    <th style="width: 28%;">Weight Distribution</th>
+                                </tr>
+                            </thead>
+                            <tbody id="dgca-routes-table">
+                                <tr>
+                                    <td colspan="5" class="cell-muted">Loading DGCA data...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <h3 class="subheading mb-2">Route Traffic Share Distribution</h3>
+                    <div class="chart-box chart-box-md">
+                        <canvas id="dgca-chart" role="img"
+                            aria-label="Donut chart of DGCA route traffic shares"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert alert-note mt-3 mb-0" role="note">
+                <i class="bi bi-info-circle-fill text-primary" aria-hidden="true"></i>
+                <span><strong>Academic Note on Weighting Methodology:</strong> In economic index construction (Laspeyres
+                    / Lowe framework), weighting items by market expenditure or volume prevents niche routes from
+                    disproportionately driving the aggregate index. Here, <strong>DEL-BOM (32.21%)</strong> and
+                    <strong>DEL-BLR (22.71%)</strong> constitute over 54% of traffic. Both weighted and unweighted
+                    series demonstrate strong tracking (<strong>r = 0.936</strong>) with modest average spread
+                    (<strong>2.73 index pts</strong>).</span>
+            </div>
+        </section>
+
+        <div class="row g-3 mt-0">
+            <!-- C. ROUTE ANALYSIS -->
+            <div class="col-lg-6">
+                <section class="panel" id="panel-route">
+                    <div class="panel-header">
+                        <div>
+                            <h2 class="panel-title">Route index (latest period)</h2>
+                            <p class="panel-subtitle" id="route-subtitle">&nbsp;</p>
+                        </div>
+                        <a class="btn btn-sm btn-outline-secondary" id="route-export" href="/api/route-summary.csv"
+                            title="Export route statistics as CSV"><i class="bi bi-download" aria-hidden="true"></i>
+                            CSV</a>
+                    </div>
+                    <div class="chart-box chart-box-md"><canvas id="route-chart" role="img"
+                            aria-label="Bar chart of route indexes"></canvas></div>
+                    <div class="table-responsive">
+                        <table class="table table-sm data-table">
+                            <thead>
+                                <tr>
+                                    <th>Route</th>
+                                    <th class="num">Index</th>
+                                    <th class="num">Rep. fare</th>
+                                    <th class="num">Base fare</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="route-table"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+            <div class="col-lg-6">
+                <section class="panel" id="panel-route-trend">
+                    <h2 class="panel-title">Route-level history</h2>
+                    <p class="panel-subtitle">Route index per period (all windows in the basket)</p>
+                    <div class="chart-box chart-box-md"><canvas id="route-trend-chart" role="img"
+                            aria-label="Line chart of route indexes over time"></canvas></div>
+                    <div class="table-responsive">
+                        <table class="table table-sm data-table">
+                            <thead>
+                                <tr>
+                                    <th>Route</th>
+                                    <th class="num">Obs.</th>
+                                    <th class="num">Median fare</th>
+                                    <th class="num">Min</th>
+                                    <th class="num">Max</th>
+                                </tr>
+                            </thead>
+                            <tbody id="route-stats-table"></tbody>
+                        </table>
+                    </div>
+                    <p class="panel-footnote">Individual flight fares over all collection dates.</p>
+                </section>
+            </div>
+        </div>
+
+        <!-- D. BOOKING WINDOWS -->
+        <div class="row g-3 mt-0">
+            <div class="col-lg-6">
+                <section class="panel" id="panel-lead">
+                    <div class="panel-header">
+                        <div>
+                            <h2 class="panel-title">Lead-time curve</h2>
+                            <p class="panel-subtitle" id="lead-subtitle">Median total fare by days before departure</p>
+                        </div>
+                        <a class="btn btn-sm btn-outline-secondary" id="lead-export" href="/api/lead-time.csv"
+                            title="Export lead time curve as CSV"><i class="bi bi-download" aria-hidden="true"></i>
+                            CSV</a>
+                    </div>
+                    <div class="chart-box chart-box-md"><canvas id="lead-chart" role="img"
+                            aria-label="Median fare by booking window"></canvas></div>
+                    <p class="panel-footnote" id="lead-footnote"></p>
+                </section>
+            </div>
+            <div class="col-lg-6">
+                <section class="panel" id="panel-advance">
+                    <h2 class="panel-title">Booking-window index (latest period)</h2>
+                    <p class="panel-subtitle" id="advance-subtitle">&nbsp;</p>
+                    <div class="table-responsive">
+                        <table class="table table-sm data-table">
+                            <thead>
+                                <tr>
+                                    <th>Window</th>
+                                    <th class="num">Index</th>
+                                    <th class="num">Rep. fare</th>
+                                    <th class="num">Obs.</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="advance-table"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <section class="panel mt-3" id="panel-heatmap">
+            <div class="panel-header">
+                <div>
+                    <h2 class="panel-title">Route × booking window</h2>
+                    <p class="panel-subtitle" id="heatmap-subtitle">Latest period</p>
+                </div>
+                <div class="btn-group btn-group-sm" role="group" aria-label="Heatmap value">
+                    <input type="radio" class="btn-check" name="heatmap-mode" id="heatmap-index" value="index" checked>
+                    <label class="btn btn-outline-secondary" for="heatmap-index">Index</label>
+                    <input type="radio" class="btn-check" name="heatmap-mode" id="heatmap-fare" value="fare">
+                    <label class="btn btn-outline-secondary" for="heatmap-fare">Median fare</label>
+                </div>
+            </div>
+            <div class="table-responsive">
+                <table class="heatmap" id="heatmap-table"></table>
+            </div>
+            <p class="panel-footnote">Blue = cheaper than base, red = dearer. Grey cells have no base-period data (T+45)
+                or no data.</p>
+        </section>
+
+        <div class="row g-3 mt-0">
+            <!-- E. AIRLINES -->
+            <div class="col-lg-6">
+                <section class="panel" id="panel-airline">
+                    <div class="panel-header">
+                        <div>
+                            <h2 class="panel-title">Airlines</h2>
+                            <p class="panel-subtitle" id="airline-subtitle">&nbsp;</p>
+                        </div>
+                        <a class="btn btn-sm btn-outline-secondary" id="airline-export" href="/api/airline-summary.csv"
+                            title="Export airline summary as CSV"><i class="bi bi-download" aria-hidden="true"></i>
+                            CSV</a>
+                    </div>
+                    <div class="chart-box chart-box-md"><canvas id="airline-chart" role="img"
+                            aria-label="Median fare by airline"></canvas></div>
+                    <div class="table-responsive">
+                        <table class="table table-sm data-table">
+                            <thead>
+                                <tr>
+                                    <th>Airline</th>
+                                    <th class="num">Obs.</th>
+                                    <th class="num">Median</th>
+                                    <th class="num">Mean</th>
+                                    <th>Comparable</th>
+                                </tr>
+                            </thead>
+                            <tbody id="airline-table"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+            <!-- G. PRICE CHANGES -->
+            <div class="col-lg-6">
+                <section class="panel" id="panel-changes">
+                    <div class="panel-header">
+                        <div>
+                            <h2 class="panel-title">Price changes of the same flight</h2>
+                            <p class="panel-subtitle">Same route, flight and travel date seen on two collection dates
+                            </p>
+                        </div>
+                        <a class="btn btn-sm btn-outline-secondary" id="changes-export" href="/api/price-changes.csv"
+                            title="Export price changes as CSV"><i class="bi bi-download" aria-hidden="true"></i>
+                            CSV</a>
+                    </div>
+                    <div id="changes-summary" class="stat-grid"></div>
+                    <div class="table-responsive">
+                        <table class="table table-sm data-table">
+                            <thead>
+                                <tr>
+                                    <th>Route</th>
+                                    <th>Flight</th>
+                                    <th>Travel</th>
+                                    <th>Seen</th>
+                                    <th class="num">From → to</th>
+                                    <th class="num">Change</th>
+                                </tr>
+                            </thead>
+                            <tbody id="changes-table"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <!-- F. DATA QUALITY -->
+        <section class="panel mt-3" id="panel-quality">
+            <h2 class="panel-title">Data quality and coverage</h2>
+            <p class="panel-subtitle" id="quality-subtitle">&nbsp;</p>
+            <div class="row g-3">
+                <div class="col-lg-5">
+                    <div id="quality-summary" class="stat-grid"></div>
+                    <table class="table table-sm data-table mt-2">
+                        <thead>
+                            <tr>
+                                <th>Cleaning step</th>
+                                <th class="num">Removed</th>
+                                <th class="num">Rows after</th>
+                            </tr>
+                        </thead>
+                        <tbody id="quality-steps"></tbody>
+                    </table>
+                </div>
+                <div class="col-lg-7">
+                    <h3 class="subheading">Collection coverage (cleaned observations per cell)</h3>
+                    <div class="table-responsive">
+                        <table class="heatmap" id="coverage-table"></table>
+                    </div>
+                    <h3 class="subheading mt-3">Collection runs</h3>
+                    <div class="table-responsive observations-scroll">
+                        <table class="table table-sm data-table">
+                            <thead>
+                                <tr>
+                                    <th>Run</th>
+                                    <th class="num">Rows</th>
+                                    <th class="num">Cells</th>
+                                    <th>Windows</th>
+                                </tr>
+                            </thead>
+                            <tbody id="runs-table"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- H. OBSERVATIONS -->
+        <section class="panel mt-3" id="panel-observations">
+            <div class="panel-header">
+                <div>
+                    <h2 class="panel-title">Observations</h2>
+                    <p class="panel-subtitle" id="obs-subtitle">Cleaned individual flight fares</p>
+                </div>
+                <div class="panel-actions">
+                    <a class="btn btn-sm btn-outline-secondary" id="obs-export" href="/api/observations.csv"><i
+                            class="bi bi-download" aria-hidden="true"></i> CSV</a>
+                </div>
+            </div>
+            <div class="filter-row mb-2">
+                <div class="filter-field"><label for="obs-search">Search</label><input type="search" id="obs-search"
+                        class="form-control form-control-sm" placeholder="Flight, airline, aircraft…"></div>
+                <div class="filter-field"><label for="obs-airline">Airline</label><select id="obs-airline"
+                        class="form-select form-select-sm">
+                        <option value="ALL">All airlines</option>
+                    </select></div>
+                <div class="filter-field"><label for="obs-date">Collection date</label><select id="obs-date"
+                        class="form-select form-select-sm">
+                        <option value="">All dates</option>
+                    </select></div>
+                <div class="filter-field"><label for="obs-type">Data type</label><select id="obs-type"
+                        class="form-select form-select-sm">
+                        <option value="REAL">Real SerpApi observations</option>
+                        <option value="SYNTHETIC">Synthetic estimates only</option>
+                        <option value="ALL">All (real + synthetic)</option>
+                    </select></div>
+            </div>
+            <div class="table-responsive observations-scroll">
+                <table class="table table-sm data-table observations-table">
+                    <thead>
+                        <tr>
+                            <th>Collected</th>
+                            <th>Route</th>
+                            <th>Window</th>
+                            <th>Travel</th>
+                            <th>Airline</th>
+                            <th>Flight</th>
+                            <th>Dep.</th>
+                            <th class="num">Stops</th>
+                            <th class="num">Fare</th>
+                        </tr>
+                    </thead>
+                    <tbody id="obs-table"></tbody>
+                </table>
+            </div>
+            <div class="pager">
+                <button type="button" class="btn btn-sm btn-outline-secondary" id="obs-prev">Previous</button>
+                <span class="pager-info" id="obs-page">—</span>
+                <button type="button" class="btn btn-sm btn-outline-secondary" id="obs-next">Next</button>
+            </div>
+        </section>
+
+        <!-- I. INDEX FORMULA & KEY POINTS -->
+        <section class="panel mt-3 info-panel" id="panel-method">
+            <div class="panel-header mb-3">
+                <div>
+                    <h2 class="panel-title"><i class="bi bi-calculator text-primary me-2"></i>Index Formula & Key Points</h2>
+                    <p class="panel-subtitle">Core calculation formula and tracking principles</p>
+                </div>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-5">
+                    <div class="p-3 rounded-3 border" style="background: var(--surface-2);">
+                        <div class="text-uppercase text-muted small fw-semibold mb-2">Core Formula</div>
+                        <div class="formula text-center py-3 mb-2" style="font-family: var(--bs-font-monospace, monospace); font-size: 0.92rem; line-height: 1.6;">
+                            Index = <span style="color: var(--accent); font-weight: 700;">Current Representative Fare</span> &divide; <span style="color: var(--ink-secondary); font-weight: 700;">Base Representative Fare</span> &times; 100
+                        </div>
+                        <div class="small text-muted text-center">
+                            Base Period (18 Oct 2026) = <strong>100.00</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <ul class="method-list mb-0" id="method-list" style="list-style: none; padding-left: 0;">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Base Period:</strong> Base index is anchored at 100 (18 Oct 2026).</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Cell Unit:</strong> Route &times; Booking Window (median fare per cell).</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Aggregation:</strong> Geometric mean across active basket cells.</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Weighting:</strong> DGCA passenger volume weighting or unweighted baseline.</li>
+                        <li class="mb-0"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Data Collection:</strong> Automated daily fare capture via Google Flights (SerpApi).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div id="disclaimer" class="d-none" aria-hidden="true"></div>
+    </main>
+
+    <footer class="app-footer">
+        <div class="container-xxl footer-inner">
+            <span>Airfare Price Index · academic prototype · data: Google Flights data accessed through SerpApi</span>
+            <span>API: <code>/api/summary</code> · docs/api_documentation.md</span>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"
+        integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ"
+        crossorigin="anonymous"></script>
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+
+</html>

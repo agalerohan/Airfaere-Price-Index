@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-08 12:04:09",
+  "route_selection": {
+    "status": "available",
+    "sources": [
+      "DGCA City-Pair Monthly Domestic Passenger Traffic Statistics"
+    ],
+    "periods": [
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "routes": [
+      {
+        "route": "DEL-BOM",
+        "passengers": 3275526,
+        "months": 12,
+        "basket_share": 0.3221
+      },
+      {
+        "route": "DEL-BLR",
+        "passengers": 2309231,
+        "months": 12,
+        "basket_share": 0.2271
+      },
+      {
+        "route": "BOM-BLR",
+        "passengers": 1987047,
+        "months": 12,
+        "basket_share": 0.1954
+      },
+      {
+        "route": "DEL-CCU",
+        "passengers": 1397161,
+        "months": 12,
+        "basket_share": 0.1374
+      },
+      {
+        "route": "BLR-HYD",
+        "passengers": 1199787,
+        "months": 12,
+        "basket_share": 0.118
+      }
+    ]
+  },
+  "weighted_prototype_index": {
+    "status": "available",
+    "file": "data/weighted_prototype_index.csv",
+    "periods": 20,
+    "comparison_with_unweighted": {
+      "periods_compared": 20,
+      "mean_absolute_difference": 2.22,
+      "max_absolute_difference": 6.13,
+      "correlation": 0.936
+    },
+    "note": "Sensitivity analysis comparing traffic-weighted prototype index with unweighted baseline. This is NOT an external fare back-test."
+  },
+  "backtesting": {
+    "status": "pending",
+    "note": "No legitimate reference fare dataset supplied, so the prototype has NOT been back-tested. Supply data/dgca/dgca_reference_fares.csv (see docs/backtesting.md)."
+  }
+}

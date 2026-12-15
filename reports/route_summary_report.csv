@@ -1,0 +1,6 @@
+route,observations,median_fare_inr,mean_fare_inr,min_fare_inr,max_fare_inr,std_dev_inr,collection_dates,dgca_passenger_share_pct
+DEL-BOM,4969,7182.0,8905.7,5634.0,60192.0,5095.04,20,32.21
+DEL-BLR,3505,11232.0,12740.09,7990.0,69024.0,4556.29,20,22.71
+BOM-BLR,3173,7117.0,8080.25,4154.0,52122.0,3009.11,20,19.54
+DEL-CCU,2153,10184.0,11169.4,5958.0,50821.0,3071.35,20,13.74
+BLR-HYD,1821,6530.0,8175.21,4284.0,45336.0,4908.26,20,11.8

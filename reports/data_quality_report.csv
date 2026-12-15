@@ -1,0 +1,14 @@
+step_name,rule,rows_before,removed,rows_after
+invalid_provenance,data_type/source do not match (real vs synthetic),21305,0,21305
+missing_critical_fields,"a critical field is empty: collection_date, collection_time, airline, origin, destination, travel_date, advance_days, total_fare, currency, source (airline/collection_time: real rows only)",21305,65,21240
+invalid_dates,collection_date/travel_date not YYYY-MM-DD or time not HH:MM:SS,21240,0,21240
+inconsistent_advance_days,advance_days is not travel_date - collection_date,21240,0,21240
+non_numeric_fare,total_fare is not a number,21240,0,21240
+nonpositive_fare,total_fare is zero or negative,21240,0,21240
+unsupported_currency,currency not in INR (never converted),21240,0,21240
+invalid_airport_code,origin/destination not a 3-letter IATA code,21240,0,21240
+route_not_configured,route not in config.ROUTES,21240,0,21240
+window_not_configured,advance_days not in config.BOOKING_WINDOWS,21240,0,21240
+departure_date_mismatch,departure date differs from travel_date,21240,0,21240
+duplicate_observation_id,same stored observation appears twice,21240,0,21240
+same_day_snapshot_duplicate,"same flight, travel date and fare already observed that day",21240,4119,17121

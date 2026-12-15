@@ -1,0 +1,318 @@
+{
+  "generated_at": "2026-12-08 12:03:45",
+  "raw_file": "data/airfare_observations.csv",
+  "cleaned_file": "data/cleaned_airfare_observations.csv",
+  "raw_rows": 21305,
+  "raw_real_rows": 19805,
+  "raw_synthetic_rows": 1500,
+  "cleaned_rows": 17121,
+  "cleaned_real_rows": 15621,
+  "cleaned_synthetic_rows": 1500,
+  "removed_rows": 4184,
+  "duplicates_removed": 4119,
+  "invalid_removed": 65,
+  "steps": [
+    {
+      "step": "invalid_provenance",
+      "rule": "data_type/source do not match (real vs synthetic)",
+      "rows_before": 21305,
+      "removed": 0,
+      "rows_after": 21305
+    },
+    {
+      "step": "missing_critical_fields",
+      "rule": "a critical field is empty: collection_date, collection_time, airline, origin, destination, travel_date, advance_days, total_fare, currency, source (airline/collection_time: real rows only)",
+      "rows_before": 21305,
+      "removed": 65,
+      "rows_after": 21240
+    },
+    {
+      "step": "invalid_dates",
+      "rule": "collection_date/travel_date not YYYY-MM-DD or time not HH:MM:SS",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "inconsistent_advance_days",
+      "rule": "advance_days is not travel_date - collection_date",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "non_numeric_fare",
+      "rule": "total_fare is not a number",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "nonpositive_fare",
+      "rule": "total_fare is zero or negative",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "unsupported_currency",
+      "rule": "currency not in INR (never converted)",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "invalid_airport_code",
+      "rule": "origin/destination not a 3-letter IATA code",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "route_not_configured",
+      "rule": "route not in config.ROUTES",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "window_not_configured",
+      "rule": "advance_days not in config.BOOKING_WINDOWS",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "departure_date_mismatch",
+      "rule": "departure date differs from travel_date",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "duplicate_observation_id",
+      "rule": "same stored observation appears twice",
+      "rows_before": 21240,
+      "removed": 0,
+      "rows_after": 21240
+    },
+    {
+      "step": "same_day_snapshot_duplicate",
+      "rule": "same flight, travel date and fare already observed that day",
+      "rows_before": 21240,
+      "removed": 4119,
+      "rows_after": 17121
+    }
+  ],
+  "missing_values_raw": {
+    "collection_date": 0,
+    "collection_time": 0,
+    "airline": 0,
+    "origin": 0,
+    "destination": 0,
+    "travel_date": 0,
+    "advance_days": 0,
+    "flight_number": 0,
+    "aircraft": 55,
+    "departure_time": 0,
+    "arrival_time": 0,
+    "duration_minutes": 0,
+    "stops": 0,
+    "total_fare": 65,
+    "currency": 0,
+    "source": 0
+  },
+  "missing_values_cleaned": {
+    "aircraft": 1530,
+    "arrival_time": 1500,
+    "duration_minutes": 1500,
+    "base_fare": 17121,
+    "taxes_and_fees": 17121
+  },
+  "collection_runs_raw": 35,
+  "collection_dates_cleaned": 80,
+  "first_collection": "2026-09-20 ",
+  "last_collection": "2026-12-08 12:01:44",
+  "currencies": [
+    "INR"
+  ],
+  "coverage": [
+    {
+      "route": "DEL-BOM",
+      "booking_window": "T+1",
+      "observations": 1053,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BOM",
+      "booking_window": "T+7",
+      "observations": 1035,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BOM",
+      "booking_window": "T+15",
+      "observations": 1046,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BOM",
+      "booking_window": "T+30",
+      "observations": 1103,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BOM",
+      "booking_window": "T+45",
+      "observations": 732,
+      "collection_dates": 13,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BLR",
+      "booking_window": "T+1",
+      "observations": 768,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BLR",
+      "booking_window": "T+7",
+      "observations": 749,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BLR",
+      "booking_window": "T+15",
+      "observations": 716,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BLR",
+      "booking_window": "T+30",
+      "observations": 788,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-BLR",
+      "booking_window": "T+45",
+      "observations": 484,
+      "collection_dates": 13,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BOM-BLR",
+      "booking_window": "T+1",
+      "observations": 671,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BOM-BLR",
+      "booking_window": "T+7",
+      "observations": 646,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BOM-BLR",
+      "booking_window": "T+15",
+      "observations": 670,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BOM-BLR",
+      "booking_window": "T+30",
+      "observations": 717,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BOM-BLR",
+      "booking_window": "T+45",
+      "observations": 469,
+      "collection_dates": 13,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-CCU",
+      "booking_window": "T+1",
+      "observations": 514,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-CCU",
+      "booking_window": "T+7",
+      "observations": 500,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-CCU",
+      "booking_window": "T+15",
+      "observations": 447,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-CCU",
+      "booking_window": "T+30",
+      "observations": 419,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "DEL-CCU",
+      "booking_window": "T+45",
+      "observations": 273,
+      "collection_dates": 13,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BLR-HYD",
+      "booking_window": "T+1",
+      "observations": 443,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BLR-HYD",
+      "booking_window": "T+7",
+      "observations": 425,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BLR-HYD",
+      "booking_window": "T+15",
+      "observations": 384,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BLR-HYD",
+      "booking_window": "T+30",
+      "observations": 345,
+      "collection_dates": 20,
+      "synthetic_estimates": 60
+    },
+    {
+      "route": "BLR-HYD",
+      "booking_window": "T+45",
+      "observations": 224,
+      "collection_dates": 13,
+      "synthetic_estimates": 60
+    }
+  ],
+  "dedup_rule": "Same collection date + route + travel date + flight numbers + departure/arrival time + stops + fare + currency = one observation (earliest kept).",
+  "base_fare_and_taxes": "Not provided separately by Google Flights via SerpApi; left blank, never estimated."
+}

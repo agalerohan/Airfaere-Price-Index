@@ -1,0 +1,1983 @@
+{
+  "generated_at": "2026-12-08 12:04:07",
+  "source": "Google Flights data accessed through SerpApi",
+  "currency": "INR",
+  "overall": {
+    "observations": 15621,
+    "mean": 9825.23,
+    "median": 8620.0,
+    "minimum": 4154.0,
+    "maximum": 69024.0,
+    "std": 4713.75
+  },
+  "counts": {
+    "raw_observations": 19805,
+    "cleaned_observations": 15621,
+    "raw_synthetic_estimates": 1500,
+    "cleaned_synthetic_estimates": 1500,
+    "synthetic_dates": 60,
+    "routes": 5,
+    "airlines": 12,
+    "booking_windows": 5,
+    "collection_dates": 20,
+    "collection_runs": 34
+  },
+  "coverage": {
+    "configured_cells": 25,
+    "cells_with_data": 25,
+    "cells": [
+      {
+        "route": "DEL-BOM",
+        "booking_window": "T+1",
+        "observations": 1053,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BOM",
+        "booking_window": "T+7",
+        "observations": 1035,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BOM",
+        "booking_window": "T+15",
+        "observations": 1046,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BOM",
+        "booking_window": "T+30",
+        "observations": 1103,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BOM",
+        "booking_window": "T+45",
+        "observations": 732,
+        "collection_dates": 13,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BLR",
+        "booking_window": "T+1",
+        "observations": 768,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BLR",
+        "booking_window": "T+7",
+        "observations": 749,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BLR",
+        "booking_window": "T+15",
+        "observations": 716,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BLR",
+        "booking_window": "T+30",
+        "observations": 788,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-BLR",
+        "booking_window": "T+45",
+        "observations": 484,
+        "collection_dates": 13,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BOM-BLR",
+        "booking_window": "T+1",
+        "observations": 671,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BOM-BLR",
+        "booking_window": "T+7",
+        "observations": 646,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BOM-BLR",
+        "booking_window": "T+15",
+        "observations": 670,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BOM-BLR",
+        "booking_window": "T+30",
+        "observations": 717,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BOM-BLR",
+        "booking_window": "T+45",
+        "observations": 469,
+        "collection_dates": 13,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-CCU",
+        "booking_window": "T+1",
+        "observations": 514,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-CCU",
+        "booking_window": "T+7",
+        "observations": 500,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-CCU",
+        "booking_window": "T+15",
+        "observations": 447,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-CCU",
+        "booking_window": "T+30",
+        "observations": 419,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "DEL-CCU",
+        "booking_window": "T+45",
+        "observations": 273,
+        "collection_dates": 13,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BLR-HYD",
+        "booking_window": "T+1",
+        "observations": 443,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BLR-HYD",
+        "booking_window": "T+7",
+        "observations": 425,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BLR-HYD",
+        "booking_window": "T+15",
+        "observations": 384,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BLR-HYD",
+        "booking_window": "T+30",
+        "observations": 345,
+        "collection_dates": 20,
+        "synthetic_estimates": 60
+      },
+      {
+        "route": "BLR-HYD",
+        "booking_window": "T+45",
+        "observations": 224,
+        "collection_dates": 13,
+        "synthetic_estimates": 60
+      }
+    ],
+    "routes_configured": [
+      "DEL-BOM",
+      "DEL-BLR",
+      "BOM-BLR",
+      "DEL-CCU",
+      "BLR-HYD"
+    ],
+    "windows_configured": [
+      "T+1",
+      "T+7",
+      "T+15",
+      "T+30",
+      "T+45"
+    ]
+  },
+  "by_route": [
+    {
+      "route": "DEL-BOM",
+      "observations": 4969,
+      "mean": 8905.7,
+      "median": 7182.0,
+      "minimum": 5634.0,
+      "maximum": 60192.0,
+      "std": 5095.04,
+      "collection_dates": 20
+    },
+    {
+      "route": "DEL-BLR",
+      "observations": 3505,
+      "mean": 12740.09,
+      "median": 11232.0,
+      "minimum": 7990.0,
+      "maximum": 69024.0,
+      "std": 4556.29,
+      "collection_dates": 20
+    },
+    {
+      "route": "BOM-BLR",
+      "observations": 3173,
+      "mean": 8080.25,
+      "median": 7117.0,
+      "minimum": 4154.0,
+      "maximum": 52122.0,
+      "std": 3009.11,
+      "collection_dates": 20
+    },
+    {
+      "route": "DEL-CCU",
+      "observations": 2153,
+      "mean": 11169.4,
+      "median": 10184.0,
+      "minimum": 5958.0,
+      "maximum": 50821.0,
+      "std": 3071.35,
+      "collection_dates": 20
+    },
+    {
+      "route": "BLR-HYD",
+      "observations": 1821,
+      "mean": 8175.21,
+      "median": 6530.0,
+      "minimum": 4284.0,
+      "maximum": 45336.0,
+      "std": 4908.26,
+      "collection_dates": 20
+    }
+  ],
+  "by_booking_window": [
+    {
+      "advance_days": 1,
+      "observations": 3449,
+      "mean": 12382.01,
+      "median": 10054.0,
+      "minimum": 4678.0,
+      "maximum": 69024.0,
+      "std": 6975.85,
+      "collection_dates": 20,
+      "booking_window": "T+1"
+    },
+    {
+      "advance_days": 7,
+      "observations": 3355,
+      "mean": 9175.96,
+      "median": 8387.0,
+      "minimum": 4154.0,
+      "maximum": 44294.0,
+      "std": 3483.5,
+      "collection_dates": 20,
+      "booking_window": "T+7"
+    },
+    {
+      "advance_days": 15,
+      "observations": 3263,
+      "mean": 8945.78,
+      "median": 7628.0,
+      "minimum": 4284.0,
+      "maximum": 43039.0,
+      "std": 3547.4,
+      "collection_dates": 20,
+      "booking_window": "T+15"
+    },
+    {
+      "advance_days": 30,
+      "observations": 3372,
+      "mean": 9602.05,
+      "median": 8686.0,
+      "minimum": 4473.0,
+      "maximum": 39624.0,
+      "std": 3934.09,
+      "collection_dates": 20,
+      "booking_window": "T+30"
+    },
+    {
+      "advance_days": 45,
+      "observations": 2182,
+      "mean": 8442.14,
+      "median": 7567.0,
+      "minimum": 4784.0,
+      "maximum": 41506.0,
+      "std": 2581.08,
+      "collection_dates": 13,
+      "booking_window": "T+45"
+    }
+  ],
+  "by_route_window": [
+    {
+      "route": "DEL-BOM",
+      "advance_days": 1,
+      "observations": 1053,
+      "mean": 12995.39,
+      "median": 7789.0,
+      "minimum": 5634.0,
+      "maximum": 60192.0,
+      "std": 8635.94,
+      "collection_dates": 20,
+      "booking_window": "T+1"
+    },
+    {
+      "route": "DEL-BOM",
+      "advance_days": 7,
+      "observations": 1035,
+      "mean": 7759.56,
+      "median": 7024.0,
+      "minimum": 5976.0,
+      "maximum": 24160.0,
+      "std": 2165.92,
+      "collection_dates": 20,
+      "booking_window": "T+7"
+    },
+    {
+      "route": "DEL-BOM",
+      "advance_days": 15,
+      "observations": 1046,
+      "mean": 7553.49,
+      "median": 7025.0,
+      "minimum": 5750.0,
+      "maximum": 30611.0,
+      "std": 2388.72,
+      "collection_dates": 20,
+      "booking_window": "T+15"
+    },
+    {
+      "route": "DEL-BOM",
+      "advance_days": 30,
+      "observations": 1103,
+      "mean": 8536.19,
+      "median": 7423.0,
+      "minimum": 5976.0,
+      "maximum": 30611.0,
+      "std": 3784.92,
+      "collection_dates": 20,
+      "booking_window": "T+30"
+    },
+    {
+      "route": "DEL-BOM",
+      "advance_days": 45,
+      "observations": 732,
+      "mean": 7132.2,
+      "median": 7003.0,
+      "minimum": 5976.0,
+      "maximum": 10547.0,
+      "std": 883.94,
+      "collection_dates": 13,
+      "booking_window": "T+45"
+    },
+    {
+      "route": "DEL-BLR",
+      "advance_days": 1,
+      "observations": 768,
+      "mean": 15512.27,
+      "median": 12932.5,
+      "minimum": 8560.0,
+      "maximum": 69024.0,
+      "std": 7049.48,
+      "collection_dates": 20,
+      "booking_window": "T+1"
+    },
+    {
+      "route": "DEL-BLR",
+      "advance_days": 7,
+      "observations": 749,
+      "mean": 11680.63,
+      "median": 10887.0,
+      "minimum": 8773.0,
+      "maximum": 36692.0,
+      "std": 2801.65,
+      "collection_dates": 20,
+      "booking_window": "T+7"
+    },
+    {
+      "route": "DEL-BLR",
+      "advance_days": 15,
+      "observations": 716,
+      "mean": 11875.73,
+      "median": 10543.0,
+      "minimum": 7990.0,
+      "maximum": 37825.0,
+      "std": 3673.93,
+      "collection_dates": 20,
+      "booking_window": "T+15"
+    },
+    {
+      "route": "DEL-BLR",
+      "advance_days": 30,
+      "observations": 788,
+      "mean": 12795.08,
+      "median": 11751.0,
+      "minimum": 9264.0,
+      "maximum": 38309.0,
+      "std": 3575.05,
+      "collection_dates": 20,
+      "booking_window": "T+30"
+    },
+    {
+      "route": "DEL-BLR",
+      "advance_days": 45,
+      "observations": 484,
+      "mean": 11169.98,
+      "median": 10980.0,
+      "minimum": 9378.0,
+      "maximum": 14656.0,
+      "std": 1088.1,
+      "collection_dates": 13,
+      "booking_window": "T+45"
+    },
+    {
+      "route": "BOM-BLR",
+      "advance_days": 1,
+      "observations": 671,
+      "mean": 9556.23,
+      "median": 7589.0,
+      "minimum": 4678.0,
+      "maximum": 52122.0,
+      "std": 4842.69,
+      "collection_dates": 20,
+      "booking_window": "T+1"
+    },
+    {
+      "route": "BOM-BLR",
+      "advance_days": 7,
+      "observations": 646,
+      "mean": 7449.86,
+      "median": 6902.0,
+      "minimum": 4154.0,
+      "maximum": 20180.0,
+      "std": 2297.59,
+      "collection_dates": 20,
+      "booking_window": "T+7"
+    },
+    {
+      "route": "BOM-BLR",
+      "advance_days": 15,
+      "observations": 670,
+      "mean": 7317.02,
+      "median": 7117.0,
+      "minimum": 4994.0,
+      "maximum": 21181.0,
+      "std": 1486.77,
+      "collection_dates": 20,
+      "booking_window": "T+15"
+    },
+    {
+      "route": "BOM-BLR",
+      "advance_days": 30,
+      "observations": 717,
+      "mean": 8224.88,
+      "median": 7531.0,
+      "minimum": 4932.0,
+      "maximum": 19952.0,
+      "std": 2394.06,
+      "collection_dates": 20,
+      "booking_window": "T+30"
+    },
+    {
+      "route": "BOM-BLR",
+      "advance_days": 45,
+      "observations": 469,
+      "mean": 7706.03,
+      "median": 6902.0,
+      "minimum": 5390.0,
+      "maximum": 17156.0,
+      "std": 1978.56,
+      "collection_dates": 13,
+      "booking_window": "T+45"
+    },
+    {
+      "route": "DEL-CCU",
+      "advance_days": 1,
+      "observations": 514,
+      "mean": 12160.38,
+      "median": 10738.0,
+      "minimum": 5958.0,
+      "maximum": 50821.0,
+      "std": 4366.97,
+      "collection_dates": 20,
+      "booking_window": "T+1"
+    },
+    {
+      "route": "DEL-CCU",
+      "advance_days": 7,
+      "observations": 500,
+      "mean": 11077.35,
+      "median": 10159.5,
+      "minimum": 7369.0,
+      "maximum": 23772.0,
+      "std": 2911.45,
+      "collection_dates": 20,
+      "booking_window": "T+7"
+    },
+    {
+      "route": "DEL-CCU",
+      "advance_days": 15,
+      "observations": 447,
+      "mean": 11053.32,
+      "median": 10294.0,
+      "minimum": 8187.0,
+      "maximum": 30538.0,
+      "std": 2607.14,
+      "collection_dates": 20,
+      "booking_window": "T+15"
+    },
+    {
+      "route": "DEL-CCU",
+      "advance_days": 30,
+      "observations": 419,
+      "mean": 10903.07,
+      "median": 10265.0,
+      "minimum": 7874.0,
+      "maximum": 23456.0,
+      "std": 2225.81,
+      "collection_dates": 20,
+      "booking_window": "T+30"
+    },
+    {
+      "route": "DEL-CCU",
+      "advance_days": 45,
+      "observations": 273,
+      "mean": 10071.05,
+      "median": 9737.0,
+      "minimum": 7918.0,
+      "maximum": 14054.0,
+      "std": 1068.82,
+      "collection_dates": 13,
+      "booking_window": "T+45"
+    },
+    {
+      "route": "BLR-HYD",
+      "advance_days": 1,
+      "observations": 443,
+      "mean": 10034.56,
+      "median": 8852.0,
+      "minimum": 5091.0,
+      "maximum": 45336.0,
+      "std": 4750.04,
+      "collection_dates": 20,
+      "booking_window": "T+1"
+    },
+    {
+      "route": "BLR-HYD",
+      "advance_days": 7,
+      "observations": 425,
+      "mean": 8597.92,
+      "median": 7178.0,
+      "minimum": 4473.0,
+      "maximum": 44294.0,
+      "std": 5251.68,
+      "collection_dates": 20,
+      "booking_window": "T+7"
+    },
+    {
+      "route": "BLR-HYD",
+      "advance_days": 15,
+      "observations": 384,
+      "mean": 7663.74,
+      "median": 6215.0,
+      "minimum": 4284.0,
+      "maximum": 43039.0,
+      "std": 4671.16,
+      "collection_dates": 20,
+      "booking_window": "T+15"
+    },
+    {
+      "route": "BLR-HYD",
+      "advance_days": 30,
+      "observations": 345,
+      "mean": 6998.72,
+      "median": 5723.0,
+      "minimum": 4473.0,
+      "maximum": 39624.0,
+      "std": 4333.05,
+      "collection_dates": 20,
+      "booking_window": "T+30"
+    },
+    {
+      "route": "BLR-HYD",
+      "advance_days": 45,
+      "observations": 224,
+      "mean": 6384.77,
+      "median": 5540.0,
+      "minimum": 4784.0,
+      "maximum": 41506.0,
+      "std": 4471.98,
+      "collection_dates": 13,
+      "booking_window": "T+45"
+    }
+  ],
+  "lead_time_curve": {
+    "ALL": [
+      {
+        "advance_days": 1,
+        "median": 10054.0,
+        "observations": 3449
+      },
+      {
+        "advance_days": 7,
+        "median": 8387.0,
+        "observations": 3355
+      },
+      {
+        "advance_days": 15,
+        "median": 7628.0,
+        "observations": 3263
+      },
+      {
+        "advance_days": 30,
+        "median": 8686.0,
+        "observations": 3372
+      },
+      {
+        "advance_days": 45,
+        "median": 7567.0,
+        "observations": 2182
+      }
+    ],
+    "DEL-BOM": [
+      {
+        "advance_days": 1,
+        "median": 7789.0,
+        "observations": 1053
+      },
+      {
+        "advance_days": 7,
+        "median": 7024.0,
+        "observations": 1035
+      },
+      {
+        "advance_days": 15,
+        "median": 7025.0,
+        "observations": 1046
+      },
+      {
+        "advance_days": 30,
+        "median": 7423.0,
+        "observations": 1103
+      },
+      {
+        "advance_days": 45,
+        "median": 7003.0,
+        "observations": 732
+      }
+    ],
+    "DEL-BLR": [
+      {
+        "advance_days": 1,
+        "median": 12932.5,
+        "observations": 768
+      },
+      {
+        "advance_days": 7,
+        "median": 10887.0,
+        "observations": 749
+      },
+      {
+        "advance_days": 15,
+        "median": 10543.0,
+        "observations": 716
+      },
+      {
+        "advance_days": 30,
+        "median": 11751.0,
+        "observations": 788
+      },
+      {
+        "advance_days": 45,
+        "median": 10980.0,
+        "observations": 484
+      }
+    ],
+    "BOM-BLR": [
+      {
+        "advance_days": 1,
+        "median": 7589.0,
+        "observations": 671
+      },
+      {
+        "advance_days": 7,
+        "median": 6902.0,
+        "observations": 646
+      },
+      {
+        "advance_days": 15,
+        "median": 7117.0,
+        "observations": 670
+      },
+      {
+        "advance_days": 30,
+        "median": 7531.0,
+        "observations": 717
+      },
+      {
+        "advance_days": 45,
+        "median": 6902.0,
+        "observations": 469
+      }
+    ],
+    "DEL-CCU": [
+      {
+        "advance_days": 1,
+        "median": 10738.0,
+        "observations": 514
+      },
+      {
+        "advance_days": 7,
+        "median": 10159.5,
+        "observations": 500
+      },
+      {
+        "advance_days": 15,
+        "median": 10294.0,
+        "observations": 447
+      },
+      {
+        "advance_days": 30,
+        "median": 10265.0,
+        "observations": 419
+      },
+      {
+        "advance_days": 45,
+        "median": 9737.0,
+        "observations": 273
+      }
+    ],
+    "BLR-HYD": [
+      {
+        "advance_days": 1,
+        "median": 8852.0,
+        "observations": 443
+      },
+      {
+        "advance_days": 7,
+        "median": 7178.0,
+        "observations": 425
+      },
+      {
+        "advance_days": 15,
+        "median": 6215.0,
+        "observations": 384
+      },
+      {
+        "advance_days": 30,
+        "median": 5723.0,
+        "observations": 345
+      },
+      {
+        "advance_days": 45,
+        "median": 5540.0,
+        "observations": 224
+      }
+    ]
+  },
+  "airlines": [
+    {
+      "airline": "IndiGo",
+      "observations": 5881,
+      "mean": 9033.5,
+      "median": 7734.0,
+      "minimum": 4662.0,
+      "maximum": 33853.0,
+      "std": 3697.6,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "airline": "Air India",
+      "observations": 5543,
+      "mean": 10698.22,
+      "median": 9240.0,
+      "minimum": 5048.0,
+      "maximum": 69024.0,
+      "std": 5439.71,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "airline": "Akasa Air",
+      "observations": 1819,
+      "mean": 9783.43,
+      "median": 8787.0,
+      "minimum": 5400.0,
+      "maximum": 41506.0,
+      "std": 3786.54,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "airline": "Air India Express",
+      "observations": 1444,
+      "mean": 8957.98,
+      "median": 8311.0,
+      "minimum": 4473.0,
+      "maximum": 27897.0,
+      "std": 3631.65,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "airline": "SpiceJet",
+      "observations": 828,
+      "mean": 10232.67,
+      "median": 8437.0,
+      "minimum": 4154.0,
+      "maximum": 33504.0,
+      "std": 5469.61,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "airline": "Alliance Air",
+      "observations": 48,
+      "mean": 6908.65,
+      "median": 5820.5,
+      "minimum": 4284.0,
+      "maximum": 18421.0,
+      "std": 2769.88,
+      "collection_dates": 19,
+      "comparable": true
+    },
+    {
+      "airline": "Star Air",
+      "observations": 16,
+      "mean": 9604.06,
+      "median": 9600.0,
+      "minimum": 6194.0,
+      "maximum": 15000.0,
+      "std": 2433.45,
+      "collection_dates": 13,
+      "comparable": true
+    },
+    {
+      "airline": "Etihad",
+      "observations": 15,
+      "mean": 37063.53,
+      "median": 37209.0,
+      "minimum": 30510.0,
+      "maximum": 45336.0,
+      "std": 4883.28,
+      "collection_dates": 10,
+      "comparable": true
+    },
+    {
+      "airline": "SriLankan",
+      "observations": 14,
+      "mean": 27558.93,
+      "median": 26906.0,
+      "minimum": 23366.0,
+      "maximum": 37015.0,
+      "std": 4027.29,
+      "collection_dates": 10,
+      "comparable": true
+    },
+    {
+      "airline": "Emirates",
+      "observations": 10,
+      "mean": 32023.9,
+      "median": 32165.5,
+      "minimum": 28890.0,
+      "maximum": 37920.0,
+      "std": 2840.1,
+      "collection_dates": 6,
+      "comparable": true
+    },
+    {
+      "airline": "THAI",
+      "observations": 2,
+      "mean": 35093.0,
+      "median": 35093.0,
+      "minimum": 34811.0,
+      "maximum": 35375.0,
+      "std": 398.81,
+      "collection_dates": 2,
+      "comparable": false
+    },
+    {
+      "airline": "Oman Air",
+      "observations": 1,
+      "mean": 32073.0,
+      "median": 32073.0,
+      "minimum": 32073.0,
+      "maximum": 32073.0,
+      "std": null,
+      "collection_dates": 1,
+      "comparable": false
+    }
+  ],
+  "airlines_by_route": [
+    {
+      "route": "DEL-BOM",
+      "airline": "Air India",
+      "observations": 2242,
+      "mean": 9310.0,
+      "median": 7392.0,
+      "minimum": 6157.0,
+      "maximum": 60192.0,
+      "std": 5636.47,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BOM",
+      "airline": "IndiGo",
+      "observations": 1618,
+      "mean": 8190.66,
+      "median": 6740.0,
+      "minimum": 5634.0,
+      "maximum": 33853.0,
+      "std": 4373.98,
+      "collection_dates": 16,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BOM",
+      "airline": "Akasa Air",
+      "observations": 614,
+      "mean": 8782.87,
+      "median": 7448.0,
+      "minimum": 6386.0,
+      "maximum": 32239.0,
+      "std": 3908.54,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BOM",
+      "airline": "Air India Express",
+      "observations": 222,
+      "mean": 9123.77,
+      "median": 7166.0,
+      "minimum": 5750.0,
+      "maximum": 27897.0,
+      "std": 4297.89,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BOM",
+      "airline": "SpiceJet",
+      "observations": 273,
+      "mean": 9922.17,
+      "median": 7195.0,
+      "minimum": 6023.0,
+      "maximum": 30611.0,
+      "std": 6612.15,
+      "collection_dates": 19,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BLR",
+      "airline": "Air India Express",
+      "observations": 338,
+      "mean": 11969.79,
+      "median": 10577.0,
+      "minimum": 8560.0,
+      "maximum": 25839.0,
+      "std": 3354.23,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BLR",
+      "airline": "IndiGo",
+      "observations": 1140,
+      "mean": 11975.04,
+      "median": 10931.0,
+      "minimum": 8773.0,
+      "maximum": 30286.0,
+      "std": 3214.42,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BLR",
+      "airline": "Air India",
+      "observations": 1379,
+      "mean": 13535.74,
+      "median": 11698.0,
+      "minimum": 8725.0,
+      "maximum": 69024.0,
+      "std": 5645.32,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BLR",
+      "airline": "Akasa Air",
+      "observations": 499,
+      "mean": 12542.0,
+      "median": 11370.0,
+      "minimum": 8350.0,
+      "maximum": 30458.0,
+      "std": 3410.08,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-BLR",
+      "airline": "SpiceJet",
+      "observations": 149,
+      "mean": 13640.53,
+      "median": 10958.0,
+      "minimum": 7990.0,
+      "maximum": 33504.0,
+      "std": 6147.6,
+      "collection_dates": 19,
+      "comparable": true
+    },
+    {
+      "route": "BOM-BLR",
+      "airline": "Akasa Air",
+      "observations": 503,
+      "mean": 7779.05,
+      "median": 7365.0,
+      "minimum": 5400.0,
+      "maximum": 23620.0,
+      "std": 1817.92,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "BOM-BLR",
+      "airline": "IndiGo",
+      "observations": 1129,
+      "mean": 7291.25,
+      "median": 6901.0,
+      "minimum": 4754.0,
+      "maximum": 22537.0,
+      "std": 1966.11,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "BOM-BLR",
+      "airline": "Air India",
+      "observations": 1139,
+      "mean": 8956.77,
+      "median": 7673.0,
+      "minimum": 5048.0,
+      "maximum": 52122.0,
+      "std": 3757.41,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "BOM-BLR",
+      "airline": "SpiceJet",
+      "observations": 269,
+      "mean": 8580.51,
+      "median": 6779.0,
+      "minimum": 4154.0,
+      "maximum": 21181.0,
+      "std": 3783.39,
+      "collection_dates": 19,
+      "comparable": true
+    },
+    {
+      "route": "BOM-BLR",
+      "airline": "Air India Express",
+      "observations": 133,
+      "mean": 7398.6,
+      "median": 6574.0,
+      "minimum": 4838.0,
+      "maximum": 18693.0,
+      "std": 2816.44,
+      "collection_dates": 18,
+      "comparable": true
+    },
+    {
+      "route": "DEL-CCU",
+      "airline": "IndiGo",
+      "observations": 921,
+      "mean": 10650.51,
+      "median": 9916.0,
+      "minimum": 7369.0,
+      "maximum": 22487.0,
+      "std": 2213.3,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-CCU",
+      "airline": "Air India",
+      "observations": 782,
+      "mean": 12204.25,
+      "median": 11009.0,
+      "minimum": 8724.0,
+      "maximum": 50821.0,
+      "std": 3941.4,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-CCU",
+      "airline": "Akasa Air",
+      "observations": 201,
+      "mean": 10720.69,
+      "median": 9974.0,
+      "minimum": 7877.0,
+      "maximum": 21700.0,
+      "std": 2196.25,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-CCU",
+      "airline": "SpiceJet",
+      "observations": 137,
+      "mean": 10389.07,
+      "median": 9632.0,
+      "minimum": 5958.0,
+      "maximum": 22055.0,
+      "std": 2608.24,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "DEL-CCU",
+      "airline": "Air India Express",
+      "observations": 112,
+      "mean": 9970.68,
+      "median": 9501.0,
+      "minimum": 7055.0,
+      "maximum": 20228.0,
+      "std": 1899.82,
+      "collection_dates": 19,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "IndiGo",
+      "observations": 1073,
+      "mean": 7624.43,
+      "median": 6314.0,
+      "minimum": 4662.0,
+      "maximum": 19930.0,
+      "std": 3030.01,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Air India Express",
+      "observations": 639,
+      "mean": 7454.35,
+      "median": 6644.0,
+      "minimum": 4473.0,
+      "maximum": 21299.0,
+      "std": 2729.99,
+      "collection_dates": 20,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Star Air",
+      "observations": 16,
+      "mean": 9604.06,
+      "median": 9600.0,
+      "minimum": 6194.0,
+      "maximum": 15000.0,
+      "std": 2433.45,
+      "collection_dates": 13,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Alliance Air",
+      "observations": 48,
+      "mean": 6908.65,
+      "median": 5820.5,
+      "minimum": 4284.0,
+      "maximum": 18421.0,
+      "std": 2769.88,
+      "collection_dates": 19,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "SriLankan",
+      "observations": 14,
+      "mean": 27558.93,
+      "median": 26906.0,
+      "minimum": 23366.0,
+      "maximum": 37015.0,
+      "std": 4027.29,
+      "collection_dates": 10,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Emirates",
+      "observations": 10,
+      "mean": 32023.9,
+      "median": 32165.5,
+      "minimum": 28890.0,
+      "maximum": 37920.0,
+      "std": 2840.1,
+      "collection_dates": 6,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Etihad",
+      "observations": 15,
+      "mean": 37063.53,
+      "median": 37209.0,
+      "minimum": 30510.0,
+      "maximum": 45336.0,
+      "std": 4883.28,
+      "collection_dates": 10,
+      "comparable": true
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Akasa Air",
+      "observations": 2,
+      "mean": 38599.0,
+      "median": 38599.0,
+      "minimum": 35692.0,
+      "maximum": 41506.0,
+      "std": 4111.12,
+      "collection_dates": 2,
+      "comparable": false
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Air India",
+      "observations": 1,
+      "mean": 15951.0,
+      "median": 15951.0,
+      "minimum": 15951.0,
+      "maximum": 15951.0,
+      "std": null,
+      "collection_dates": 1,
+      "comparable": false
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "Oman Air",
+      "observations": 1,
+      "mean": 32073.0,
+      "median": 32073.0,
+      "minimum": 32073.0,
+      "maximum": 32073.0,
+      "std": null,
+      "collection_dates": 1,
+      "comparable": false
+    },
+    {
+      "route": "BLR-HYD",
+      "airline": "THAI",
+      "observations": 2,
+      "mean": 35093.0,
+      "median": 35093.0,
+      "minimum": 34811.0,
+      "maximum": 35375.0,
+      "std": 398.81,
+      "collection_dates": 2,
+      "comparable": false
+    }
+  ],
+  "data_quality": {
+    "raw_rows": 21305,
+    "cleaned_rows": 17121,
+    "duplicates_removed": 4119,
+    "invalid_removed": 65,
+    "missing_values_raw": {
+      "collection_date": 0,
+      "collection_time": 0,
+      "airline": 0,
+      "origin": 0,
+      "destination": 0,
+      "travel_date": 0,
+      "advance_days": 0,
+      "flight_number": 0,
+      "aircraft": 55,
+      "departure_time": 0,
+      "arrival_time": 0,
+      "duration_minutes": 0,
+      "stops": 0,
+      "total_fare": 65,
+      "currency": 0,
+      "source": 0
+    },
+    "steps": [
+      {
+        "step": "invalid_provenance",
+        "rule": "data_type/source do not match (real vs synthetic)",
+        "rows_before": 21305,
+        "removed": 0,
+        "rows_after": 21305
+      },
+      {
+        "step": "missing_critical_fields",
+        "rule": "a critical field is empty: collection_date, collection_time, airline, origin, destination, travel_date, advance_days, total_fare, currency, source (airline/collection_time: real rows only)",
+        "rows_before": 21305,
+        "removed": 65,
+        "rows_after": 21240
+      },
+      {
+        "step": "invalid_dates",
+        "rule": "collection_date/travel_date not YYYY-MM-DD or time not HH:MM:SS",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "inconsistent_advance_days",
+        "rule": "advance_days is not travel_date - collection_date",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "non_numeric_fare",
+        "rule": "total_fare is not a number",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "nonpositive_fare",
+        "rule": "total_fare is zero or negative",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "unsupported_currency",
+        "rule": "currency not in INR (never converted)",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "invalid_airport_code",
+        "rule": "origin/destination not a 3-letter IATA code",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "route_not_configured",
+        "rule": "route not in config.ROUTES",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "window_not_configured",
+        "rule": "advance_days not in config.BOOKING_WINDOWS",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "departure_date_mismatch",
+        "rule": "departure date differs from travel_date",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "duplicate_observation_id",
+        "rule": "same stored observation appears twice",
+        "rows_before": 21240,
+        "removed": 0,
+        "rows_after": 21240
+      },
+      {
+        "step": "same_day_snapshot_duplicate",
+        "rule": "same flight, travel date and fare already observed that day",
+        "rows_before": 21240,
+        "removed": 4119,
+        "rows_after": 17121
+      }
+    ]
+  },
+  "collection": {
+    "runs": [
+      {
+        "run_id": "20260927T135820",
+        "collection_timestamp": "2026-09-27 13:58:20",
+        "observations": 55,
+        "cells_covered": 1,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+7"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20260927T140235",
+        "collection_timestamp": "2026-09-27 14:02:35",
+        "observations": 98,
+        "cells_covered": 2,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+7"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20260927T140402",
+        "collection_timestamp": "2026-09-27 14:04:02",
+        "observations": 702,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20260927T141316",
+        "collection_timestamp": "2026-09-27 14:13:16",
+        "observations": 702,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20260927T142405",
+        "collection_timestamp": "2026-09-27 14:24:05",
+        "observations": 702,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20260927T145310",
+        "collection_timestamp": "2026-09-27 14:53:10",
+        "observations": 702,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261004T192008",
+        "collection_timestamp": "2026-10-04 19:20:08",
+        "observations": 707,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261005T133523",
+        "collection_timestamp": "2026-10-05 13:35:23",
+        "observations": 699,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261006T215559",
+        "collection_timestamp": "2026-10-06 21:55:59",
+        "observations": 706,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261006T221909",
+        "collection_timestamp": "2026-10-06 22:19:09",
+        "observations": 706,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261006T222147",
+        "collection_timestamp": "2026-10-06 22:21:47",
+        "observations": 706,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261010T140258",
+        "collection_timestamp": "2026-10-10 14:02:58",
+        "observations": 399,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261016T133926",
+        "collection_timestamp": "2026-10-16 13:39:26",
+        "observations": 415,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261017T133005",
+        "collection_timestamp": "2026-10-17 13:30:05",
+        "observations": 408,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261018T163633",
+        "collection_timestamp": "2026-10-18 16:36:33",
+        "observations": 453,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261018T164727",
+        "collection_timestamp": "2026-10-18 16:47:27",
+        "observations": 453,
+        "cells_covered": 20,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30"
+        ],
+        "collector_version": "1-legacy"
+      },
+      {
+        "run_id": "20261018T185505",
+        "collection_timestamp": "2026-10-18 18:55:05",
+        "observations": 234,
+        "cells_covered": 24,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261019T132838",
+        "collection_timestamp": "2026-10-19 13:28:38",
+        "observations": 562,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261020T142545",
+        "collection_timestamp": "2026-10-20 14:25:45",
+        "observations": 524,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261021T091844",
+        "collection_timestamp": "2026-10-21 09:18:44",
+        "observations": 537,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261021T140834",
+        "collection_timestamp": "2026-10-21 14:08:34",
+        "observations": 129,
+        "cells_covered": 24,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261023T194254",
+        "collection_timestamp": "2026-10-23 19:42:54",
+        "observations": 894,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261024T001727",
+        "collection_timestamp": "2026-10-24 00:17:27",
+        "observations": 896,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261025T101811",
+        "collection_timestamp": "2026-10-25 10:18:11",
+        "observations": 920,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261025T230944",
+        "collection_timestamp": "2026-10-25 23:09:44",
+        "observations": 262,
+        "cells_covered": 24,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261025T235638",
+        "collection_timestamp": "2026-10-25 23:56:38",
+        "observations": 47,
+        "cells_covered": 18,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261026T002737",
+        "collection_timestamp": "2026-10-26 00:27:37",
+        "observations": 932,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261026T141909",
+        "collection_timestamp": "2026-10-26 14:19:09",
+        "observations": 392,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261101T214013",
+        "collection_timestamp": "2026-11-01 21:40:13",
+        "observations": 902,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261117T091734",
+        "collection_timestamp": "2026-11-17 09:17:34",
+        "observations": 895,
+        "cells_covered": 24,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261117T140508",
+        "collection_timestamp": "2026-11-17 14:05:08",
+        "observations": 259,
+        "cells_covered": 24,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261123T125039",
+        "collection_timestamp": "2026-11-23 12:50:39",
+        "observations": 933,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261124T120007",
+        "collection_timestamp": "2026-11-24 12:00:07",
+        "observations": 948,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      },
+      {
+        "run_id": "20261208T120144",
+        "collection_timestamp": "2026-12-08 12:01:44",
+        "observations": 861,
+        "cells_covered": 25,
+        "cells_expected": 25,
+        "windows_collected": [
+          "T+1",
+          "T+7",
+          "T+15",
+          "T+30",
+          "T+45"
+        ],
+        "collector_version": "2.0"
+      }
+    ],
+    "last_successful_collection": "2026-12-08 12:01:44",
+    "latest_run_status": "success",
+    "requests": {
+      "requests_logged": 675,
+      "status_counts": {
+        "success": 574,
+        "network_error": 75,
+        "quota_exceeded": 25,
+        "no_results": 1
+      },
+      "success_rate_pct": 85.0,
+      "runs_logged": 27
+    }
+  },
+  "price_changes": {
+    "comparable_pairs": 3886,
+    "flights_compared": 3327,
+    "median_change": 68.0,
+    "median_percentage_change": 0.89,
+    "mean_percentage_change": 20.99,
+    "increased": 2015,
+    "decreased": 1562,
+    "unchanged": 309,
+    "by_route": [
+      {
+        "route": "DEL-BOM",
+        "pairs": 1300,
+        "median_change": 133.5,
+        "median_percentage_change": 1.75,
+        "increased": 733,
+        "decreased": 453,
+        "unchanged": 114
+      },
+      {
+        "route": "DEL-BLR",
+        "pairs": 894,
+        "median_change": 216.0,
+        "median_percentage_change": 2.16,
+        "increased": 468,
+        "decreased": 329,
+        "unchanged": 97
+      },
+      {
+        "route": "BOM-BLR",
+        "pairs": 806,
+        "median_change": -315.0,
+        "median_percentage_change": -4.67,
+        "increased": 273,
+        "decreased": 480,
+        "unchanged": 53
+      },
+      {
+        "route": "DEL-CCU",
+        "pairs": 518,
+        "median_change": 108.0,
+        "median_percentage_change": 1.1,
+        "increased": 264,
+        "decreased": 215,
+        "unchanged": 39
+      },
+      {
+        "route": "BLR-HYD",
+        "pairs": 368,
+        "median_change": 1376.5,
+        "median_percentage_change": 22.35,
+        "increased": 277,
+        "decreased": 85,
+        "unchanged": 6
+      }
+    ],
+    "definition": "Same flight, route and travel date observed on two different collection dates (consecutive observations)."
+  }
+}

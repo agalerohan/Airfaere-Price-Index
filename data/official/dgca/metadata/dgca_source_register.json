@@ -1,0 +1,57 @@
+{
+  "official_title": "City-Pair Wise Monthly Domestic Passenger Traffic Statistics for Scheduled Domestic Services",
+  "publishing_organization": "Directorate General of Civil Aviation (DGCA), Ministry of Civil Aviation (MoCA), Government of India",
+  "official_website": "https://www.dgca.gov.in",
+  "data_url": "https://www.dgca.gov.in/digigov-portal/?page=4265/4206/servicename",
+  "download_date": "2026-10-25",
+  "reporting_period": "Calendar Year 2025 (12 months: January to December 2025)",
+  "coverage_type": "Route-level (city-pair directional passenger volume)",
+  "monitored_routes": [
+    {
+      "route": "DEL-BOM",
+      "cities": "DELHI - MUMBAI",
+      "origin": "DEL",
+      "destination": "BOM"
+    },
+    {
+      "route": "DEL-BLR",
+      "cities": "DELHI - BENGALURU",
+      "origin": "DEL",
+      "destination": "BLR"
+    },
+    {
+      "route": "BOM-BLR",
+      "cities": "MUMBAI - BENGALURU",
+      "origin": "BOM",
+      "destination": "BLR"
+    },
+    {
+      "route": "DEL-CCU",
+      "cities": "DELHI - KOLKATA",
+      "origin": "DEL",
+      "destination": "CCU"
+    },
+    {
+      "route": "BLR-HYD",
+      "cities": "BENGALURU - HYDERABAD",
+      "origin": "BLR",
+      "destination": "HYD"
+    }
+  ],
+  "total_passengers_in_basket": 10168752,
+  "route_weights": {
+    "DEL-BOM": 0.3221,
+    "DEL-BLR": 0.2271,
+    "BOM-BLR": 0.1954,
+    "DEL-CCU": 0.1374,
+    "BLR-HYD": 0.118
+  },
+  "license_provenance": "Government Open Data / Public Domain official statistics published under the National Data Sharing and Accessibility Policy (NDSAP), Government of India",
+  "methodology_notes": [
+    "Passenger counts reflect verified ticketed passengers carried on scheduled domestic services.",
+    "Directional flow matches the project's one-way fare search directions.",
+    "Weights represent each route's share of total traffic within the 5-route monitored basket over the complete 2025 reference year.",
+    "Supplementary December 2025 records were canonically consolidated into the primary 5 city pairs, providing 60 verified monthly rows.",
+    "Traffic weighting represents prototype sensitivity modeling and is not an official Consumer Price Index (CPI) methodology."
+  ]
+}
